@@ -1,0 +1,173 @@
+Microeconomia III
+Aula 12
+Jogos Dinâmicos: Indução retoroativa
+Insper.edu.br
+Isabela Brandão Furtado
+Objetivos de Aprendizagem
+Resolver jogos dinâmicos de informação perfeita usando indução retroativa
+Logo Insper
+2
+Aplicação: representando jogos na forma extensiva
+Batalha dos sexos sequencial:
+Imagine que Alex termina o trabalho às 15:00, enquanto Chris termina às 17:00. Isso dá a
+Alex bastante tempo para ir tanto ao jogo de futebol quanto ao teatro e depois ligar para
+Chris às 16:45 e anunciar: “Estou aqui.”
+1) Como representar esse jogo na forma extensiva?
+2) Represente também o jogo de batalha dos sexos simultâneo na forma extensiva
+Lembrando a matrix de payoffs do jogo:
+Chis
+T F
+2,1 0,0
+T
+Alex
+F
+0,0 1,2
+Logo Insper
+3
+Conjuntos de informação
+Info PERFEITA (Chris observa Alex) Info IMPERFEITA (Chris NÃO observa)
+A A
+O F O F
+C C C C
+o f o f o f o f
+2,1 0,0 0,0 1,2 2,1 0,0 0,0 1,2
+Logo Insper
+4
+Aplicação: estratégias em jogos na forma extensiva
+Considere o jogo de batalha dos sexos sequencial e simultâneo,
+ambos representados na forma extensiva.
+Indique, para cada jogo:
+• O conjunto de jogadores (𝐼)
+• O conjunto de nós (𝑋 )
+𝑖
+• O conjunto de ações de cada jogador (𝐴 )
+𝑖
+• O conjunto de conjuntos de informação(𝐻 )
+𝑖
+• As estratégias de cada jogador (𝑆 )
+𝑖
+Logo Insper
+5
+Estratégias
+Info PERFEITA (Chris observaAlex) Info IMPERFEITA (Chris NÃO observa)
+Jogadores:
+𝐼 = 1,2
+A 𝑿 A 𝑿
+𝟎 𝟎
+Conjunto de nós:
+O F O F
+𝑋 = 𝑋
+1 0
+𝑋 = 𝑋 𝑋
+ℎ
+𝑿 2 1, 2 𝑿 1
+𝟏 C C 𝑿 𝟏 C C 𝑿
+𝟐
+𝟐
+Conjunto de ações:
+o f o f o f o f
+𝐴 = 𝑂, 𝐹
+1
+𝐴 = 𝑜, 𝑓
+2
+2,1 0,0 0,0 1,2 2,1 0,0 0,0 1,2
+Conjunto de conjuntos de informação:
+Conjunto de conjuntos de informação:
+𝐻 = 𝑋 = 𝑋
+1 1 0
+𝐻 = 𝑋 = 𝑋
+1 1 0
+𝐻 = 𝑋 = 𝑋 𝑋
+2 2 1, 2 𝐻 = ℎ , 𝑡𝑎𝑙 𝑞𝑢𝑒 ℎ = {𝑋 , 𝑋 }
+2 1 1 1 2
+Estratégias:
+Estratégias:
+𝑆 = 𝑂, 𝐹
+1 𝑆 = 𝑂, 𝐹
+1
+𝑆 = {𝒐𝒐,𝒐𝒇,𝒇𝒐,𝒇𝒇}
+2 𝑆 = {𝑜𝑓}
+2
+Logo Insper
+6
+Indução Retroativa (Backward Induction)
+Como solucionar um jogo?
+Procedimento:
+1. Encontre os nós que precedem imediatamente os nós terminais.
+Em cada um, selecione a ação ÓTIMA do jogador ativo.
+2. Trate esses nós como terminais (com payoffs ótimos). Repita.
+3. Continue até chegar à raiz.
+Vamos aplicar essa solução apenas em jogos de informação PERFEITA
+Logo Insper
+7
+Indução Retroativa (Backward Induction)
+Logo Insper
+8
+Indução Retroativa: aplicando
+Logo Insper
+9
+Indução retroativa: Battle of the Sexes sequencial
+Passo 1 — Chris:
+Alex
+A
+• Após O: Chris prefere o (1 > 0) ✓
+• Após F: Chris prefere f (2 > 0) ✓
+O F
+Chris Chris
+Passo 2 — Alex:
+C C
+• Alex → O ⟹ payoff = 2
+o f f o • Alex → F ⟹ payoff = 1
+• Alex prefere O ✓
+(2,1) (0,0) (1,2) (0,0)
+Solução: (O, of)
+Logo Insper
+10
+Indução retroativa: Duopólio de Stackelberg
+Um mercado é composto por duas empresas: Empresa Líder e Empresa Seguidora que competem por quantidade
+• Empresa 1 e Empresa 2: duopólio (𝐼 = {1,2})
+• Escolhem quantidade (S = 𝑞 ∈ [0, ∞))
+i 𝑖
+As empresas fabricam produtos homogêneos
+• Os consumidores não percebem diferenças na qualidade dos produtos
+• Os consumidores tomam sua decisão de aquisição com base somente no preço (determinado de acordo com a
+curva de demanda)
+• O preço é o mesmo para ambas empresas, elas definirão a quantidade a produzir
+• 𝑃 𝑞 + 𝑞 = 𝑎 − 𝑏 𝑞 + 𝑞 → 𝐸𝑥: 𝑃 𝑞 + 𝑞 = 100 − 𝑞 − 𝑞
+1 2 1 2 1 2 𝑖 𝑗
+O objetivo de cada empresa é maximizar seu próprio lucro
+• Payoff: Π = 𝑅𝑇 − 𝐶𝑇 = 𝑃(𝑞 + 𝑞 ). 𝑞 − 𝑐 𝑞 , em que 𝑐 é o custo marginal de cada firma (ex: 𝑐 = 10)
+𝑖 𝑖 𝑖 1 2 𝑖 𝑖 𝑖 𝑖 𝑖
+• A empresa Líder decidirá a quantidade primeiro (liderança em quantidade)
+• A empresa Seguidora vai se ajustar à escolha da empresa Líder
+Logo Insper
+11
+Indução retroativa: Duopólio de Stackelberg
+Passo 1 — Melhor Resposta da Firma 2
+Firma 2 maximiza lucro dado q₁ já observado:
+max (𝟏𝟎𝟎 − 𝒒₂ − 𝒒₁) 𝒒₂ − 𝟏𝟎𝒒₂
+CPO: 100 − 2q₂ − q₁ − 10 = 0
+𝒒₂(𝒒₁) = (𝟗𝟎 − 𝒒₁) / 𝟐
+Logo Insper
+12
+Indução retroativa: Duopólio de Stackelberg
+Passo 2 — O problema da Firma 1, líder no mercado
+Firma 1 sabe que Firma 2 jogará q₂(q₁) = (90 − q₁)/2 — substitui no lucro:
+max [100 − q₁ − (90 − q₁)/2] q₁ − 10q₁
+CPO: 100 − 2q₁ − 45 + q₁ − 10 = 0
+∗
+𝒒 ₁ = 𝟒𝟓
+Logo Insper
+13
+Indução retroativa: Duopólio de Stackelberg
+q₁* = 45 q₂* = 22,5 Q* = 67,5
+Líder (Firma 1) Seguidora (Firma 2) Quantidade total
+p* = 100 − 67,5 = 32,5
+q₁ q₂ π₁ π₂
+Cournot 30 30 900 900
+Stackelberg 45 22,5 1.012,5 506,25
+Logo Insper
+14
+Indução retroativa
+Logo Insper
+15

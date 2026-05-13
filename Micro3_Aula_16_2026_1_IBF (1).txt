@@ -1,0 +1,366 @@
+Microeconomia III
+Aula 16
+Jogos na forma estendida vs. Jogos na forma normal.
+Insper.edu.br
+Isabela Brandão Furtado
+Objetivos de Aprendizagem
+• Como representar um jogo sequencial na forma normal
+• Jogos de informação perfeita: Equilíbrio de Nash vs. Indução Retroativa
+• Subjogos
+• Equilíbrio de Nash perfeito em subjogos
+Logo Insper
+2
+Recapitulando: Jogos dinâmicos...
+Logo Insper
+3
+Partindo do exercício da prova
+Jogo na forma estendida Jogo na forma normal
+Jogador 2
+𝐼 = {1,2}
+(2, 2)
+b
+𝑆 = 𝑎, 𝑏, 𝑐
+1
+𝑆 = 𝑏𝑎𝑎, 𝑏𝑎𝑏, 𝑏𝑐𝑎, 𝑏𝑐𝑏, 𝑐𝑎𝑎, 𝑐𝑎𝑏, 𝑐𝑐𝑎, 𝑐𝑐𝑏
+2
+c (1, 3)
+𝑢 = 𝑢 𝑎 ,𝑒𝑚 𝑞𝑢𝑒 𝑎 é 𝑎 𝑎çã𝑜 𝑑𝑜 𝑗𝑜𝑔𝑎𝑑𝑜𝑟 2,
+𝑖 𝑠 ,𝑠 𝑖 2 2
+Veta a 𝑖 −𝑖
+Veja matriz:
+(3, 1)
+a
+Veta b
+Jogador 1
+(1, 3)
+c 𝑏𝑎𝑎 𝑏𝑎𝑏 𝑏𝑐𝑎 𝑏𝑐𝑏 𝑐𝑎𝑎 𝑐𝑎𝑏 𝑐𝑐𝑎 𝑐𝑐𝑏
+Veta c a 2,2 2,2 2,2 2,2 1,3 1,3 1,3 1,3
+a (3, 1)
+b 3,1 3,1 1,3 1,3, 3,1 3,1 1,3 1,3
+c 3,2 2,2 3,1 2,2 3,1 2,2 3,1 2,2
+b
+(2, 2)
+𝑆 = 𝑎, 𝑏, 𝑐
+1
+𝑆 = {𝑏𝑎𝑎, 𝑏𝑎𝑏, 𝑏𝑐𝑎, 𝑏𝑐𝑏, 𝑐𝑎𝑎, 𝑐𝑎𝑏, 𝑐𝑐𝑎, 𝑐𝑐𝑏}
+2
+Logo Insper
+4
+Partindo do exercício da prova
+Jogo na forma estendida Jogo na forma normal
+Jogador 2
+𝐼 = {1,2}
+(2, 2)
+b
+𝑆 = 𝑎, 𝑏, 𝑐
+1
+𝑆 = 𝑏𝑎𝑎, 𝑏𝑎𝑏, 𝑏𝑐𝑎, 𝑏𝑐𝑏, 𝑐𝑎𝑎, 𝑐𝑎𝑏, 𝑐𝑐𝑎, 𝑐𝑐𝑏
+2
+c (1, 3)
+𝑢 = 𝑢 𝑎 ,𝑒𝑚 𝑞𝑢𝑒 𝑎 é 𝑎 𝑎çã𝑜 𝑑𝑜 𝑗𝑜𝑔𝑎𝑑𝑜𝑟 2,
+𝑖 𝑠 ,𝑠 𝑖 2 2
+Veta a 𝑖 −𝑖
+Veja matriz:
+(3, 1)
+a
+Veta b
+Jogador 1 BR de 2
+(1, 3)
+c 𝑏𝑎𝑎 𝑏𝑎𝑏 𝑏𝑐𝑎 𝑏𝑐𝑏 𝑐𝑎𝑎 𝑐𝑎𝑏 𝑐𝑐𝑎 𝑐𝑐𝑏
+Veta c a 2,2 2,2 2,2 2,2 1,3 1,3 1,3 1,3
+a (3, 1)
+b 3,1 3,1 1,3 1,3 3,1 3,1 1,3 1,3
+c 3,1 2,2 3,1 2,2 3,1 2,2 3,1 2,2
+b
+(2, 2)
+𝑆 = 𝑎, 𝑏, 𝑐
+1
+𝑆 = {𝑏𝑎𝑎, 𝑏𝑎𝑏, 𝑏𝑐𝑎, 𝑏𝑐𝑏, 𝑐𝑎𝑎, 𝑐𝑎𝑏, 𝑐𝑐𝑎, 𝑐𝑐𝑏}
+2
+Logo Insper
+5
+Partindo do exercício da prova
+Jogo na forma estendida Jogo na forma normal
+Jogador 2
+𝐼 = {1,2}
+(2, 2)
+b
+𝑆 = 𝑎, 𝑏, 𝑐
+1
+𝑆 = 𝑏𝑎𝑎, 𝑏𝑎𝑏, 𝑏𝑐𝑎, 𝑏𝑐𝑏, 𝑐𝑎𝑎, 𝑐𝑎𝑏, 𝑐𝑐𝑎, 𝑐𝑐𝑏
+2
+c (1, 3)
+𝑢 = 𝑢 𝑎 ,𝑒𝑚 𝑞𝑢𝑒 𝑎 é 𝑎 𝑎çã𝑜 𝑑𝑜 𝑗𝑜𝑔𝑎𝑑𝑜𝑟 2,
+𝑖 𝑠 ,𝑠 𝑖 2 2
+Veta a 𝑖 −𝑖
+Veja matriz:
+(3, 1)
+a
+Veta b
+Jogador 1 BR de 1, BR de 2
+(1, 3)
+c 𝑏𝑎𝑎 𝑏𝑎𝑏 𝑏𝑐𝑎 𝑏𝑐𝑏 𝑐𝑎𝑎 𝑐𝑎𝑏 𝑐𝑐𝑎 𝑐𝑐𝑏
+Veta c a 2,2 2,2 2,2 2,2 1,3 1,3 1,3 1,3
+a (3, 1)
+b 3,1 3,1 1,3 1,3 3,1 3,1 1,3 1,3
+c 3,1 2,2 3,1 2,2 3,1 2,2 3,1 2,2
+b
+(2, 2)
+𝑆 = 𝑎, 𝑏, 𝑐
+1
+𝑆 = {𝑏𝑎𝑎, 𝑏𝑎𝑏, 𝑏𝑐𝑎, 𝑏𝑐𝑏, 𝑐𝑎𝑎, 𝑐𝑎𝑏, 𝑐𝑐𝑎, 𝑐𝑐𝑏}
+2
+Logo Insper
+6
+Partindo do exercício da prova
+Jogo na forma extensiva Jogo na forma normal
+Jogador 2
+𝐼 = {1,2}
+(2, 2)
+b
+𝑆 = 𝑎, 𝑏, 𝑐
+1
+𝑆 = 𝑏𝑎𝑎, 𝑏𝑎𝑏, 𝑏𝑐𝑎, 𝑏𝑐𝑏, 𝑐𝑎𝑎, 𝑐𝑎𝑏, 𝑐𝑐𝑎, 𝑐𝑐𝑏
+2
+c (1, 3)
+𝑢 = 𝑢 𝑎 ,𝑒𝑚 𝑞𝑢𝑒 𝑎 é 𝑎 𝑎çã𝑜 𝑑𝑜 𝑗𝑜𝑔𝑎𝑑𝑜𝑟 2,
+𝑖 𝑠 ,𝑠 𝑖 2 2
+Veta a 𝑖 −𝑖
+Veja matriz:
+(3, 1)
+a
+Veta b
+Jogador 1 BR de 1, BR de 2
+(1, 3)
+c 𝑏𝑎𝑎 𝑏𝑎𝑏 𝑏𝑐𝑎 𝑏𝑐𝑏 𝑐𝑎𝑎 𝑐𝑎𝑏 𝑐𝑐𝑎 𝑐𝑐𝑏
+Veta c a 2,2 2,2 2,2 2,2 1,3 1,3 1,3 1,3
+a (3, 1)
+b 3,1 3,1 1,3 1,3 3,1 3,1 1,3 1,3
+c 3,1 2,2 3,1 2,2 3,1 2,2 3,1 2,2
+b
+(2, 2)
+𝑁𝐸 = 𝑐, 𝑏𝑐𝑏 , (𝑐, 𝑐𝑐𝑏)
+𝑆 = 𝑎, 𝑏, 𝑐
+1
+𝑆 = {𝑏𝑎𝑎, 𝑏𝑎𝑏, 𝑏𝑐𝑎, 𝑏𝑐𝑏, 𝑐𝑎𝑎, 𝑐𝑎𝑏, 𝑐𝑐𝑎, 𝑐𝑐𝑏}
+2
+Logo Insper
+7
+Partindo do exercício da prova
+Os NE são críveis?
+𝑁𝐸 = 𝑐, 𝑏𝑐𝑏
+𝑵𝑬 = 𝒄, 𝒄𝒄𝒃
+Jogador 2 Jogador 2
+b (2, 2) b (2, 2)
+c (1, 3) c (1, 3)
+Veta a Veta a
+a (3, 1) a (3, 1)
+Veta b Veta b
+Jogador 1 Jogador 1
+(1, 3) (1, 3)
+c c
+Veta c Veta c
+a (3, 1) a (3, 1)
+b b
+(2, 2) (2, 2)
+Logo Insper
+8
+O jogo do monopólio
+F
+(-2, -1)
+Pepsi
+In
+(1, 2)
+Ac
+Forma estendida Coca
+Out
+(0, 5)
+Pepsi
+Coca F Ac
+In -2, -1 1,2
+Matriz da Forma normal
+Out 0, 5 0, 5
+Logo Insper
+9
+O jogo do monopólio
+F
+(-2, -1)
+Dominante
+In
+(1, 2)
+Ac 𝑠∗ = (𝐼𝑛, 𝐴𝑐)
+Forma estendida Coca
+Out
+(0, 5)
+Pepsi
+F Ac
+Coca
+In -2, -1 1,2
+Matriz da Forma normal
+Out 0, 5 0, 5
+Logo Insper
+10
+O jogo do monopólio
+F
+(-2, -1)
+Dominante
+In
+(1, 2)
+Ac 𝑠∗ = (𝐼𝑛, 𝐴𝑐)
+Forma estendida Coca
+Out
+(0, 5)
+Pepsi
+F Ac
+Coca
+𝑁𝐸 = { 𝐼𝑛, 𝐴𝑐 , 𝑂𝑢𝑡, 𝐹 }
+In -2, -1 1,2
+Matriz da Forma normal
+Out 0, 5 0, 5
+Logo Insper
+11
+O jogo do monopólio
+O equilíbrio de Nash {Out, F} é razoável?
+F
+(-2, -1)
+Pepsi
+In
+(1, 2)
+Ac
+Coca
+Out
+(0, 5)
+Quando será adotada {Guerra}?
+▪ Nunca. Isso ocorre porque não estamos considerando a ordem das decisões
+▪ Em jogos sequenciais de informação perfeita, há um excesso de equilíbrios de nash
+Precisamos de um conceitro de solução melhor!
+Logo Insper
+12
+Subjogo
+Qualquer parte de um jogo na forma extensiva que obedece as
+Subjogo
+condições abaixo
+Inicia-se em um único nó de decisão
+Contém todos os nós sucessores ao qual se iniciou
+Contém todos os nós de um conjunto de informação
+Determinaremos os subjogos sempre avaliando do nó terminal ao nó inicial
+Os subjogos que não são o próprio jogo são chamados de subjogos próprios
+Logo Insper
+13
+Subjogo
+Quantos subjogos existem no jogo do monopólio?
+Guerra de Preços
+(-1, 2)
+Dominante
+SJ 1
+Entra
+(3, 7)
+Acomoda
+Desafiante
+SJ 2
+Não entra
+(0, 10)
+Com esse conceito, conseguimos resolver o jogo?
+Vamos restringir o conceito de equilíbrio de Nash com base em cada subjogo
+Logo Insper
+14
+Subjogo
+E
+B
+F
+C
+A
+D
+Quantos subjogos existem nesse jogo?
+Logo Insper
+15
+Subjogo
+E
+B
+F
+C
+A
+D
+Quantos subjogos existem nesse jogo?
+Logo Insper
+16
+Equilíbrio Perfeito em Subjogos (SPE)
+Combinação de estratégias que seja simultaneamente (i)
+Equilíbrio de
+Nash perfeito
+equilíbrio de Nash para o jogo na sua totalidade e (ii) equilíbrio
+em subjogos
+de Nash para cada subjogo
+Melhor resposta em todas as situações
+Nem todo equilíbrio de Nash é um equilíbrio perfeito
+Todo equilíbrio perfeito é um equilíbrio de Nash
+Logo Insper
+18
+Equilíbrio Perfeito em Subjogos (SPE)
+• Generalização de indução retroativa
+• Mas será aplicável para para jogos de informação imperfeita
+• Todo equilíbrio perfeito em subjogos é um equilíbrio de Nash. No entanto, nem
+todos os equilíbrios de Nash são necessariamente equilíbrios perfeitos em
+subjogos;
+• Equilíbrio perfeito em subjogos refina o conjunto de equilíbrios de Nash, gerando
+previsões mais precisas sobre o comportamento.
+Fato: para qualquer jogo finito de informação perfeita, o conjunto de equilíbrios de
+Nash perfeitos em subjogos coincide com o conjunto de equilíbrios de Nash que
+sobrevivem à indução retroativa.
+Logo Insper
+19
+Equilíbrio Perfeito em Subjogos (SPE)
+Qual é o equilíbrio de Nash perfeito em subjogos?
+F
+(-2, -1)
+Pepsi
+SJ 1
+In
+(1, 2)
+Ac
+Coca
+SJ 2
+Out
+(0, 5)
+▪ No subjogo 2, temos os equilíbrios de Nash {Entra, Acomoda} e {Não entra, Guerra}
+▪ No subjogo 1, temos o equilíbrio de Nash {Entra, Acomoda}
+▪ Portanto, {Entra, Acomoda} é um equilíbrio de Nash perfeito em subjogos
+Logo Insper
+20
+Ameaças ou promessas críveis
+Ameaças ou
+Combinação de estratégias que são equilíbrios de Nash
+promessas
+críveis perfeito em subjogos
+Adotar o conjunto de estratégias precisa ser a
+melhor resposta ao jogador naquela situação
+Há interesse em cumprir a ameaça ou promessa
+Se não for equilíbrio perfeito, não será crível
+Logo Insper
+21
+De volta ao jogo da Batalha dos Sexos
+Considere o jogo de Batalha dos sexos sequencial que vimos na última aula. Represente esse jogo na
+forma normal.
+a) Faça a matriz de payoffs. Quais são os equilíbrios de Nash?
+b) Obtenha os SPE?
+c) O que há de diferente no resultado desses conceitos de equilíbrios?
+A
+T F
+C C
+t f t f
+2,1 0,0 0,0 1,2
+Logo Insper
+22
+De volta ao jogo da Batalha dos Sexos
+Considere o jogo de Batalha dos sexos sequencial que vimos na última aula. Represente esse jogo na
+forma normal.
+a) Faça a matriz de payoffs. Quais são os equilíbrios de Nash?
+b) Obtenha os SPE?
+c) O que há de diferente no resultado desses conceitos de equilíbrios?
+A
+T F
+C C
+t f t f
+2,1 0,0 0,0 1,2
+Logo Insper
+23

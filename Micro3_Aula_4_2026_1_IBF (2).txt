@@ -1,0 +1,91 @@
+Micro III
+2026/S1
+Aula 3: Eliminação Iterada de Estratégias
+Estritamente Dominadas
+Insper.edu.br
+Isabela Furtado
+Objetivos da aula
+• Novo conceito de equilíbrio: eliminação iterada de estratégias
+estritamente dominadas
+• Aplicação para dupólio de cournot
+• Reconhecer a importância das hipóteses de racionalidade e
+conhecimento comum para o conceito de equilíbrio
+Logo Insper
+Recapitulando...
+Estratégias estritamente dominadas
+Logo Insper
+Eliminação iterada de estratégias estritamente dominadas
+Logo Insper
+Eliminação iterada de estratégias estritamente dominadas
+Logo Insper
+Eliminação iterada de estratégias estritamente dominadas
+Logo Insper
+Eliminação iterada de estratégias estritamente dominadas
+Logo Insper
+Eliminação iterada de estratégias estritamente dominadas
+Logo Insper
+Eliminação iterada de estratégias estritamente dominadas
+Definição – equilíbrio por eliminação iterada:
+Chamaremos de equilíbrio por eliminação iterada qualquer perfil de
+𝐸𝑆 𝐸𝑆 𝐸𝑆
+estratégias 𝑠 = 𝑠 . . . 𝑠 que sobreviva ao processo de EIEED
+1 𝑛
+(eliminação iterada de estratégias estritamente dominadas).
+Proposição:
+D
+Se, em um jogo, 𝑠 é um equilíbrio em estratégias estritamente
+D
+dominantes, então 𝑠 é o único perfil que sobrevive ao processo de
+IESDS.
+Logo Insper
+Aplicando o conceito
+O jogo das montadoras:
+Considere o jogo a seguir. Indique se há algum equilíbrio em EIEED
+Montadora Nacional
+Lançar nova
+Manter preço Reduzir preço
+Montadora Global versão
+Lançar modelo
+1, 4 4, 1 1, 3
+próprio
+Importar da matriz 2, 2 2, 1 2, 3
+Não competir 1, 1 0, 6 1, 0
+Logo Insper
+Aplicação: Duopólio de Cournot
+Logo Insper
+Aplicação: Duopólio de Cournot
+Logo Insper
+Aplicação: Duopólio de Cournot
+Logo Insper
+Aplicação: Duopólio de Cournot
+Logo Insper
+Aplicação: Duopólio de Cournot
+Logo Insper
+Aplicação: Duopólio de Cournot
+Logo Insper
+Aplicação: Duopólio de Cournot
+Logo Insper
+Aplicação: Duopólio de Cournot
+Logo Insper
+Aplicação: Duopólio de Cournot
+Logo Insper
+Aplicação: Duopólio de Cournot
+Logo Insper
+Aplicação: Duopólio de Cournot
+Logo Insper
+Aplicação: Duopólio de Cournot
+Logo Insper
+Crença comum em racionalidade
+Logo Insper
+Crença comum em racionalidade
+Logo Insper
+Crença comum em racionalidade
+Logo Insper
+Crença comum em racionalidade
+Logo Insper
+Próxima aula...
+Vamos aplicar o equilíbrio em eliminação Iterada de estratégias
+estritamente dominadas em outros contextos
+Introduzir o conceito de melhor resposta
+Vamos nos aproximar do conceito de equilíbrio de Nash
+Logo Insper

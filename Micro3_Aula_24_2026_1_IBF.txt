@@ -1,0 +1,362 @@
+Micro III
+Micro III
+Aula24: Jogosdedinâmicosdeinformaçãoincompleta
+Prof. Isabela Furtado
+2026
+insper.edu.br
+1 MicroIII INSPER
+Hoje
+Jogo simultâneo com informação incompleta: Seleção adversa no mercado de
+trabalho.
+2 MicroIII INSPER
+Jogos simultâneos com informação incompleta
+• Um jogo de informação incompleta é tal que o payoff de cada jogador
+pode ser informação privada.
+• Abordagem bayesiana: transformar o jogo de informação incompleta em um
+jogo de informação impefeita. Como?
+• Umagenteexterno(natureza)fazarandomizaçãodo“tipo”decadaagentee
+suafunçãopayoffcorrespondente(Harsanyi,1967-68).
+• Vamos ver um exemplo...
+3 MicroIII INSPER
+Jogos simultâneos com informação incompleta
+4 MicroIII INSPER
+Jogos simultâneos com informação incompleta
+• Como definimos um equilíbrio de Nash bayesiano em um jogo simultâneo
+de dois jogadores em que o jogador 1 tem informação privada?
+5 MicroIII INSPER
+Jogos simultâneos com informação incompleta
+Um equilíbrio de Nash bayesiano é um pefil de estratégias (s∗(t),s∗) tal que
+1 2
+s∗(t) é uma BR para s∗, para todo tipo t ∈ T do jogador 1; ou seja:
+1 2
+U (s∗(t),s∗,t) ≥ U (s′,s∗,t),∀s′ ∈ S ,
+1 1 2 1 1 2 1 1
+onde s∗ é uma BR para s∗(t), dada a crença do jogador 2 Pr(t ) sobre o tipo do
+2 1 k
+jogador 1:
+(cid:88) (cid:88)
+Pr(t )U (s∗,s∗(t ),t ) ≥ Pr(t )U (s′,s∗(t ),t ),
+k 2 2 1 k k k 2 2 1 k k
+tk ∈T tk ∈T
+(cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125)
+payoffesperadoquandojogas 2 ∗ payoffesperadoquandojogas 2 ′
+∀s′ ∈ S
+2 2
+6 MicroIII INSPER
+Jogos simultâneos com informação incompleta
+• Os cálculos envolvidos aqui são similares àqueles feitos para achar a
+estratégia mista no jogo de informação completa.
+• Todos os resultados relacionados a um equilíbrio de Nash que vimos,
+incluindo aquele sobre a existência de um equilíbrio, se aplicam ao
+equilíbrio de Nash bayesiano.
+7 MicroIII INSPER
+Seleção adversa no mercado de trabalho
+• Vamos olhar para um exemplo do módulo de jogo bayesiano.
+• Vamos utilizar o conceito de equilíbrio baysiano perfeito.
+• Jogo de sinalização no mercado de trabalho: Modelo de Michael Spence.
+• Jogador 1: trabalhador; possui dois tipos.
+(cid:40)
+H, habilidade alta (“high-skilled”)
+t =
+L, habilidade baixa (“low-skilled”)
+• Jogador 2: firma contratante.
+8 MicroIII INSPER
+Seleção adversa no mercado de trabalho
+• O jogador 1 (trabalhador) decide se obtêm um diploma (se estuda) ou não
+(se não estuda); ou seja, escolhe entre E (estudar) ou NE (não estudar).
+• O jogador 2 (firma) decide se oferece um trabalho ou não para o jogador 1;
+ou seja, escolhe entre J (ofertar o “job”) ou NJ (não ofertar o “job”).
+9 MicroIII INSPER
+Seleção adversa no mercado de trabalho
+• Receita da firma:
+(cid:40)
+π, se t = H
+receita =
+0, se t = L
+• Salário: w.
+• Assumimos que π > w > 0.
+• Para o trabalhador, obter uma educação é custoso.
+• CustodeobterumaeducaçãoparaotipoH: c .
+H
+• CustodeobterumaeducaçãoparaotipoL: c .
+L
+• Assumimosqueocustodeobterumaeducaçãoémaisaltoparaotrabalhado
+menoshabilidoso: c < c .
+H L
+10 MicroIII INSPER
+Seleção adversa no mercado de trabalho
+• Importante: educação não aumenta a produtividade diretamente, é apenas
+uma ferramenta de sinalização.
+• O trabalhador do tipo L é completamente improdutivo, não importa se ele
+escolhe estudar ou não.
+• O trabalhador do tipo H é produtivo e gera receita π para a firma.
+11 MicroIII INSPER
+Seleção adversa no mercado de trabalho
+08_figura10.png
+Fonte:Nicholson&Snyder.
+12 MicroIII INSPER
+Seleção adversa no mercado de trabalho
+• Olhando a figura, note que:
+• Pr(L)ePr(H): correspondemàcrençadojogador2(firma)antesde
+observarasaçõesdojogador1(trabalhador)–crençasanterioresou“prior
+beliefs”.
+• Pr(H|E)ePr(H|NE): correspondemàcrençadojogador2(firma)depoisde
+observarasaçõesdojogador1(trabalhador)–crençasposterioresou
+“posteriorbeliefs”.
+• Como o jogador 2 computa as suas crenças posteriores?
+• Insumos(crençasanteriores+estratégiadojogador1)→RegradeBayes→
+produtos(crençasposteriores)
+13 MicroIII INSPER
+Seleção adversa no mercado de trabalho
+• Regra de Bayes:
+Pr(E|H)·Pr(H)
+Pr(H|E) =
+Pr(E|H)Pr(H)+Pr(E|L)Pr(L)
+Pr(NE|H)·Pr(H)
+Pr(H|NE) =
+Pr(NE|H)Pr(H)+Pr(NE|L)Pr(L)
+14 MicroIII INSPER
+Seleção adversa no mercado de trabalho
+• Se o jogador 1 joga uma estratégia pura, a Regra de Bayes nos dá uma
+solução simples.
+• Suponha que Pr(E|H) = 1 e Pr(E|L) = 0, então:
+Pr(H)
+Pr(H|E) = = 1 ⇒
+Pr(H)+0
+jogador 2 acredita que jogador 1 é H se o jogador 1 escolhe E.
+• Suponha que Pr(E|H) = Pr(E|L) = 1, então:
+Pr(H)
+Pr(H|E) = = Pr(H) ⇒
+Pr(H)+Pr(L)
+ação do jogador 1 não adiciona nenhuma informação ao jogador 2.
+• Note que Pr(H)+Pr(L) = 1.
+15 MicroIII INSPER
+Seleção adversa no mercado de trabalho
+• De um modo geral, se o jogador 1 joga uma estratégia mista Pr(E|H) = p e
+Pr(E|L) = q, então:
+p·Pr(H)
+Pr(H|E) =
+p·Pr(H)+q ·Pr(L)
+16 MicroIII INSPER
+Seleção adversa no mercado de trabalho
+Equilíbrio bayesiano perfeito elimina a possibilidade de ameaças não-críveis
+em jogos bayesianos dinâmicos. Os jogadores jogam racionalmente em cada
+conjunto de informação; i.e., os jogadores incorporam as informações obtidas ao
+observar as jogadas dos demais de maneira racional.
+• Temos 3 possíveis tipos de equilíbrio:
+1. Equilíbrioseparador;
+2. Equilíbriojuntador(“pooling”);e
+3. Equilíbriohíbrido(anexo)
+17 MicroIII INSPER
+Equilíbrio separador
+• Suponha que:
+• OtipoH sinalizeseuníveldehabilidadeaoescolherE.
+• OtipoLsinalizeseuníveldehabilidadeaoescolherNE.
+• De acordo com a Regra de Bayes, as crenças do jogador 2 devem ser:
+• Pr(H|E) = Pr(L|NE) = 1;e
+• Pr(H|NE) = Pr(L|E) = 0.
+• Portanto:
+• Seojogador2observarqueojogador1escolheuE,deveserqueojogador1
+édotipoH eamelhorrespostadojogador2seráJ (oferecero“job”),porque
+π−w > 0.
+• Seojogador2observarqueojogador1escolheuNE,deveserqueojogador
+1édotipoLeamelhorrespostadojogador2seráNJ (nãooferecero“job”),
+porque0 > −w.
+18 MicroIII INSPER
+Equilíbrio separador
+• Agora, precisamos verificar se o jogador 1 tem incentivos para desviar,
+sabendo que o jogador 2 joga (J|E,NJ|NE).
+• Se o jogador 1 é do tipo L, ele vai querer desviar se w −c > 0.
+L
+• Portanto, para que o tipo L não queira desviar, precisamos que w −c < 0;
+L
+ou seja, precisamos que o custo de obter uma edução para o tipo de baixa
+habilidade seja alto o suficiente.
+19 MicroIII INSPER
+Equilíbrio separador
+• Considerando essas condições, notamos que existe um equilíbrio separador
+em que o trabalhador escolhe E se e somente se ele é do tipo H
+(“high-skilled”), e a firma escolhe J (oferecer o “job”) somente para
+candidatos com diploma se e somente se c < w < c .
+H L
+20 MicroIII INSPER
+Equilíbrio separador
+• Outra possibilidade de equilíbrio separador é:
+• Jogador1escolheE seesomenteseeleédotipoL(“low-skilled”).
+• Esseéumresultadobizzaro,poisesperamosqueeducaçãosejauma
+sinalizaçãodealtahabilidade,nãodebaixahabilidade.
+• Felizmente, podemos eliminar essa possibilidade como um Equilíbrio
+Bayesiano Perfeito. Por quê?
+• Amelhorrespostadojogador2(firma)seriaescolherJ (oferecero“job”)see
+somenteseojogador1escolhesseNE.
+• Mas,daí,otipoLteriapayoff−c seescolhesseE ew seescolhesseNE;
+L
+portanto,iriadesviar.
+21 MicroIII INSPER
+Equilíbrio separador
+Agora, vocês já sabem responder:
+• Por que um trabalhador obtém um diploma mesmo quando isso não
+aumenta seu nível de habilidade?
+• Um equilíbrio separador existiria se um tipo L pudesse obter um diploma
+mais facilmente do que um tipo H; i.e., se c > c ?
+H L
+22 MicroIII INSPER
+Equilíbrio juntador
+• No caso do equilíbrio juntador, podemos ter que os dois tipos de jogador 1
+(trabalhador) escolhem E.
+• Neste caso, para que o jogador 1 não tenha incentivo para desviar,
+precisamos ter que o jogador 2 oferece o “job” se, e somente se, o jogador 1
+escolhe E.
+• Então, a estratégia do jogador 2 será: (J|E,NJ|NE).
+• Crenças posteriores = crenças anteriores (do jogador 2) ⇐⇒ ações do
+jogador 1 não adicionam informações para o jogador 2.
+23 MicroIII INSPER
+Equilíbrio juntador
+• Vamos checar quando (J|E,NJ|NE) é uma melhor resposta (BR) para o
+jogador 2.
+• O payoff esperado do jogador 2 ao escolher J é:
+Pr(H|E)(π −w)+Pr(L|E)(−w) =
+Pr(H)(π −w)+Pr(L)(−w) =
+Pr(H)π −Pr(H)w −Pr(L)w =
+Pr(H)π −w
+• O payoff esperado do jogador 2 ao escolher NJ é: 0.
+24 MicroIII INSPER
+Equilíbrio juntador
+• Para que J seja a BR do jogador 2, precisamos que:
+w
+Pr(H)π −w ≥ 0 ⇒ Pr(H)π ≥ w ⇒ Pr(H) ≥ .
+π
+25 MicroIII INSPER
+Equilíbrio juntador
+• Para que NJ seja a BR do jogador 2, precisamos ter que
+lucro esperado de escollher NJ, dado NE≥
+lucro esperado de escolher J, dado NE,ouseja :
+0 ≥ Pr(H|NE)(π −w)+Pr(L|NE)(−w) ⇒
+0 ≥ Pr(H|NE)π −w ⇒
+w
+Pr(H|NE) ≤
+π
+• Note que, na primeira implicação, usamos o fato de que
+Pr(H|NE)+Pr(L|NE) = 1.
+26 MicroIII INSPER
+Equilíbrio juntador
+• Conclusão:
+• ParaquetenhamosumequilíbrioemqueH eLambosjogamE,eafirmajoga
+J,precisamosquePr(H|NE) ≤ w ≤ Pr(H).
+π
+• Istoé,afirmaprecisaestarotimistasobreaprobabilidadedotipodo
+trabalhadorserH;i.e.,Pr(H)precisasersuficientementealta.
+• Eafirmaprecisaserpessimistasobreoníveldehabilidadedotrabalhador
+nãoeducado.
+27 MicroIII INSPER
+Equilíbrio juntador
+• Outra possibilidade seria os dois tipos de trabalhadores escolherem NE.
+• Neste caso, poderíamos ter muitos equilíbrios, a depender das crenças
+posteriores do jogador 2 fora do caminho de equilíbrio (isto é, quando 2
+observa que 1 jogou E).
+• A Regra de Bayes não impõe restrições nessas crenças posteriores; i.e.,
+não nos dá nenhuma dica!
+• Teríamos que usar um critério intuitivo para ajudar na eliminação de
+crenças não razoáveis fora do caminho de equilíbrio.
+28 MicroIII INSPER
+Equilíbrio juntador: fora do caminmho do equilíbrio
+• Suponha que ambos os tipos de trabalhadores jogam NE.
+• A firma, então, joga NJ após observar NE (consistente com o equilíbrio).
+• Mas o que ela faria se observasse E? Isso nunca acontece em equilíbrio,
+então a Regra de Bayes não se aplica: as crenças são livres nesse ponto
+fora do caminho.
+• Assim, a firma pode escolher qualquer crença posterior se observar E. Por
+exemplo:
+• ElapodeacreditarquesomenteotipoLdesviariaparaE,eassimresponder
+comNJ;
+• OupodeacreditarquesomenteotipoH desviaria,erespondercomJ.
+• Isso cria infinitos equilíbrios possíveis. Precisamos de critérios de
+refinamento (como o critério intuitivo) para selecionar quais desses
+equilíbrios são razoáveis.
+29 MicroIII INSPER
+Equilíbrio híbrido
+• Um possível equilíbrio híbrido consiste no caso em que o jogador 1 do tipo
+H sempre escolhe E e o do tipo L randomiza entre E e NE, com
+probabilidade e e (1−e), respectivamente.
+• Neste caso, a BR do jogador 2 seria escolher J com probabilidade j se o
+jogador 1 escolher E e escolher NJ se o jogador 1 escolher NE.
+• Precisamos, então, encontrar os valores de equilíbrio possíveis e∗ e j∗
+que sejam consistentes com um equilíbrio bayesiano perfeito.
+30 MicroIII INSPER
+Equilíbrio híbrido
+• Temos que:
+Pr(H) Pr(H)
+Pr(H|E) = =
+Pr(H)+e·Pr(L) Pr(H)+e·[1−Pr(H)]
+Pr(H|NE) = 0
+• Para que o jogador 1 do tipo L jogue uma estratégia mista, ele precisa obter
+o mesmo payoff esperado ao jogar E (jw −c ) e ao jogar NE (0), dada a
+L
+estratégia mista do jogador 2:
+c
+j∗w −c = 0 ⇒ j∗w = c ⇒ j∗ = L
+L L
+w
+31 MicroIII INSPER
+Equilíbrio híbrido
+• O jogador 2, por sua vez, vai jogar uma estratégia estritamente mista,
+condicional a observar E, somente se ele obter o mesmo payoff esperado
+ao jogar J e ao jogar NJ.
+• Payoff esperado ao jogar J:
+Pr(H|E)(π −w)+Pr(L|E)(−w) = Pr(H|E)π −w
+• Payoff esperado ao jogar NJ: 0.
+32 MicroIII INSPER
+Equilíbrio híbrido
+• Então:
+Pr(H|E)π −w = 0 ⇒
+Pr(H)
+π −w = 0 ⇒
+Pr(H)+e∗[1−Pr(H)]
+Pr(H)π = wPr(H)+we∗[1−Pr(H)] ⇒
+we∗[1−Pr(H)] = Pr(H)(π −w) ⇒
+Pr(H)(π −w)
+e∗ =
+w[1−Pr(H)]
+33 MicroIII INSPER
+Equilíbrio híbrido
+• Em equilíbrio, o tipo H obtém um payoff esperado de j∗w −c = c −c ,
+H L H
+que é mais alto do que o payoff que seria obtido ao desviar de NE: zero.
+• Portanto o jogador 1 do tipo H joga E.
+• O jogador 1 do tipo L se junta ao tipo H – jogando E – com probabilidade e∗.
+• No entanto, de∗ = π−w > 0 ⇒ o tipo L precisa aumentar sua
+dPr(H) π
+probabilidade de jogar E para compensar um aumento em Pr(H) e ainda
+assim manter o jogador 2 indiferente entre J e NJ.
+34 MicroIII INSPER
+Resumo: equilíbrio híbrido
+• O tipo H sempre escolhe educação (E):
+• Custodeeducaçãoc ébaixo.
+H
+• Sabequereceberáosaláriow comprobabilidadej∗.
+• Seupayoffé: j∗w −c = c −c > 0.
+H L H
+• O tipo L joga uma estratégia mista:
+• Estudacomprobabilidadee∗ enãoestudacom1−e∗.
+• Eleéindiferenteentreestudarenãoestudar.
+• Suaindiferençaimplica: j∗w = c ⇒ j∗ = cL.
+L w
+• A firma também joga uma estratégia mista:
+• Contratacomprobabilidadej∗ apósobservarE.
+• Elaéindiferenteentrecontratarenãocontratar.
+• Suaindiferençaimplica: e∗ = Pr(H)(π−w) .
+w(1−Pr(H))
+• Conclusão: o equilíbrio é sustentado pela indiferença mútua entre os
+jogadores.
+35 MicroIII INSPER
+Equilíbrios e a crença sobre o tipo H
+Tipo de equilíbrio
+Separador Híbrido Juntador
+H: E H: E H: E
+L: NE L: mistura L: E
+Pr(H)
+w valorqueseparae∗=1ee∗=0
+π
+Cadatipodeequilíbriodependedacrençadafirmasobreachancedeotrabalhadorserdotipo
+H. Oequilíbriohíbridosurgequandoháincertezasuficienteparajustificarestratégiasmistas.
+36 MicroIII INSPER

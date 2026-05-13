@@ -1,0 +1,156 @@
+Micro III
+2026/S1
+Aula 6: Melhor resposta e Equilíbrio de
+Nash
+Insper.edu.br
+Isabela Furtado
+Objetivos da aula
+• Revisar o conceitos de melhor resposta
+• Aplicar o conceito para obtenção do equilíbrio de Nash
+Logo Insper
+Melhor Resposta
+Logo Insper
+Atividade
+▪ Considere o jogo abaixo
+Entrante Global Potencial
+Não exporta Exporta em Exporta em
+Dominante Local para o Brasil pequena escala grande escala
+Investe 2, 1 1, 0 0,-1
+Não investe 1, 0 2, 1 -1, 2
+▪ Qual(is) é(são) a(s) estratégia(s) estritamente dominada(s) da Entrante?
+▪ Não há
+▪ Qual(is) é(são) a(s) estratégia(s) estritamente dominada(s) da Dominante?
+▪ Não há
+Logo Insper
+Atividade
+▪ Considere o jogo abaixo
+Entrante Global Potencial
+Não exporta Exporta em Exporta em
+Dominante Local para o Brasil pequena escala grande escala
+Investe 2, 1 1, 0 0,-1
+Não investe 1, 0 2, 1 -1, 2
+▪ Há alguma estratégia que não seja a melhor resposta em nenhuma situação?
+▪ {Exporta em pequena escala}
+▪ Há alguma estratégia que seja a melhor resposta para um jogador e vice-versa?
+▪ Vamos ao conceito de equilíbrio de Nash
+Logo Insper
+Atividade
+▪ Considere novamente o jogo abaixo
+Entrante Global Potencial
+Não exporta Exporta em Exporta em
+Dominante Local para o Brasil pequena escala grande escala
+Investe 2, 1 1, 0 0,-1
+Não investe 1, 0 2, 1 -1, 2
+▪ Identifique as melhores respostas às estratégias do Dominante
+▪ Identifique as melhores respostas às estratégias do Entrante
+▪Qual é o equilíbrio de Nash?
+▪ {Investe; Não exporta para o Brasil}
+Logo Insper
+Equilíbrio de Nash
+Combinação de estratégias em que cada estratégia é a melhor
+Equilíbrio de
+resposta à estratégia dos demais jogadores e isso é verdade
+Nash
+para todos os jogadores
+Método de identificação do equilíbrio de Nash
+Vamos checar as melhores respostas às estratégias do jogador na linha
+Vamos checar as melhores respostas às estratégias do jogador na coluna
+A combinação resultante será o equilíbrio de Nash
+Logo Insper
+Equilíbrio de Nash
+Logo Insper
+Equilíbrio de Nash
+Logo Insper
+Batalha dos Sexos
+Alex e Chris devem escolher um lugar para se encontrar sem se comunicar.
+Ambos preferem estar juntos, mas Alex prefere a ópera e Chris prefere
+futebol. O melhor resultado para cada um é estarem juntos em seu próprio
+lugar favorito, seguido de estarem juntos em qualquer lugar, e o pior é ficarem
+sozinhos.
+Chis
+O F
+2,1 0,0
+O
+Alex
+F
+0,0 1,2
+Logo Insper
+Batalha dos Sexos
+Chis
+O F
+2,1 0,0
+O
+Alex
+F
+0,0 1,2
+Equilíbrios de Nash: (O,O) e (F,F)
+Quais das normas sociais abaixo são viáveis?
+• Escolhe sempre o programa preferido do jogador mais velho.
+• Escolha sempre o programa preferido do jogador mais novo.
+• Escolha sempre o seu concerto preferido
+Logo Insper
+Ponto Focal
+Elemento que se destaca de um contexto e que permite que os
+Ponto focal
+jogadores coordenem suas decisões dentre vários equilíbrios
+Cidade com 100 casas, 2 escolas e 1 igreja. Em qual lugar você
+suporia encontrar alguém se não tivesse combinado nada?
+Compartilhamento de experiências permitem que ambos
+jogadores avaliem a situação da mesma forma
+Logo Insper
+Dilema dos Prisioneiros
+A polícia só pode provar um crime menor, a menos que um dos suspeitos
+confesse. Cada suspeito é interrogado separadamente e recebe uma
+proposta: confessar (cooperar, C) para obter uma pena reduzida, ou
+permanecer em silêncio (Desertar, D). O resultado final depende da
+combinação das escolhas de ambos os suspeitos
+2
+C D
+2,2 -1,3
+C
+1
+D
+3,-1 0,0
+Logo Insper
+Dilema dos Prisioneiros
+2
+C D
+2,2 -1,3
+C
+1
+D
+3,-1 0,0
+Único equilíbrio de Nash é (D,D)
+Tensão entre eficiência e equilíbrio: (C,C) Pareto-domina (D,D).
+Logo Insper
+Ótimo de Paret o
+Definição – Otimalidade de Pareto:
+Um perfil de estratégias 𝑠 ∈ 𝑆 domina no sentido de Pareto o perfil de
+estratégias 𝑠′∈ 𝑆se
+𝑢 𝑠 ≥ 𝑢 𝑠′ para todo 𝑖 ∈ 𝑁
+𝑖 𝑖
+𝑢 𝑠 > 𝑢 𝑠′ para pelo menos um 𝑖 ∈ 𝑁.
+𝑖 𝑖
+Um perfil de estratégias é Pareto ótimo se não é dominado no sentido de
+Pareto por nenhum outro perfil de estratégias.
+Logo Insper
+Ótimo de Paret o
+Situação na qual não é mais possível melhorar a situação de um
+Ótimo de Pareto
+agente sem piorar a de outro
+Ganhos de eficiência não são mais possíveis
+Melhoria no sentido de Pareto: a situação de pelo menos
+um agente melhora sem que outros piorem
+Logo Insper
+Duopólio de Cournot
+Logo Insper
+Duopólio de Cournot
+Logo Insper
+Duopólio de Cournot
+Logo Insper
+Duopólio de Cournot
+Logo Insper
+Melhor Resposta
+Quiz: 5 de março
+Mais aplicações do conceito de equilíbrio de Nash
+Logo Insper

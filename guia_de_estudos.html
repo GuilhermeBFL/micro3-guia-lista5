@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guia de Estudos — Micro III | Lista 5</title>
+<style>
+  :root {
+    --azul: #1a6bb5;
+    --azul-claro: #dbeafe;
+    --verde: #166534;
+    --verde-claro: #dcfce7;
+    --laranja: #9a3412;
+    --laranja-claro: #ffedd5;
+    --roxo: #5b21b6;
+    --roxo-claro: #ede9fe;
+    --cinza: #374151;
+    --cinza-claro: #f9fafb;
+    --amarelo: #92400e;
+    --amarelo-claro: #fef3c7;
+    --vermelho: #991b1b;
+    --vermelho-claro: #fee2e2;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; color: #1f2937; background: #f3f4f6; line-height: 1.7; }
+  .topo { background: linear-gradient(135deg, #1e3a5f 0%, #1a6bb5 100%); color: white; padding: 2rem 2.5rem; }
+  .topo h1 { font-size: 2rem; font-weight: 800; }
+  .topo p { opacity: 0.85; margin-top: 0.4rem; font-size: 1.05rem; }
+  .indice { background: white; margin: 1.5rem 2.5rem; border-radius: 12px; padding: 1.5rem 2rem; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+  .indice h2 { color: var(--azul); font-size: 1.1rem; margin-bottom: 1rem; }
+  .indice ol { padding-left: 1.4rem; }
+  .indice li { margin: 0.35rem 0; }
+  .indice a { color: var(--azul); text-decoration: none; font-weight: 500; }
+  .indice a:hover { text-decoration: underline; }
+  .secao { margin: 1.5rem 2.5rem; }
+  .card { background: white; border-radius: 12px; padding: 1.8rem 2rem; margin-bottom: 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+  h2.titulo-secao { font-size: 1.6rem; color: var(--azul); border-bottom: 3px solid var(--azul); padding-bottom: 0.5rem; margin-bottom: 1.2rem; }
+  h3.subtitulo { font-size: 1.2rem; font-weight: 700; margin: 1.2rem 0 0.7rem; color: var(--cinza); }
+  h4 { font-size: 1rem; font-weight: 700; margin: 1rem 0 0.5rem; }
+  p { margin-bottom: 0.8rem; }
+  .caixa { border-radius: 10px; padding: 1.2rem 1.5rem; margin: 1rem 0; }
+  .caixa-azul { background: var(--azul-claro); border-left: 4px solid var(--azul); }
+  .caixa-verde { background: var(--verde-claro); border-left: 4px solid #16a34a; }
+  .caixa-laranja { background: var(--laranja-claro); border-left: 4px solid #ea580c; }
+  .caixa-roxo { background: var(--roxo-claro); border-left: 4px solid #7c3aed; }
+  .caixa-amarelo { background: var(--amarelo-claro); border-left: 4px solid #d97706; }
+  .caixa-vermelho { background: var(--vermelho-claro); border-left: 4px solid #dc2626; }
+  .caixa-cinza { background: #f1f5f9; border-left: 4px solid #64748b; }
+  .badge { display: inline-block; padding: 0.2rem 0.7rem; border-radius: 99px; font-size: 0.78rem; font-weight: 700; margin-bottom: 0.7rem; }
+  .badge-azul { background: var(--azul); color: white; }
+  .badge-verde { background: #16a34a; color: white; }
+  .badge-laranja { background: #ea580c; color: white; }
+  .badge-roxo { background: #7c3aed; color: white; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+  th { background: var(--azul); color: white; padding: 0.6rem 0.9rem; text-align: center; }
+  td { padding: 0.5rem 0.9rem; text-align: center; border: 1px solid #e5e7eb; }
+  tr:nth-child(even) td { background: #f8fafc; }
+  td.dest { background: #fef9c3; font-weight: 700; }
+  td.ne { background: #dcfce7; font-weight: 700; border: 2px solid #16a34a; }
+  td.desvio { background: #fee2e2; font-weight: 700; }
+  .formula { background: #1e293b; color: #e2e8f0; border-radius: 8px; padding: 1rem 1.5rem; font-family: 'Courier New', monospace; font-size: 0.95rem; margin: 1rem 0; overflow-x: auto; }
+  .formula .destaque { color: #fbbf24; font-weight: bold; }
+  .arvore { font-family: monospace; font-size: 0.9rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.2rem 1.5rem; margin: 1rem 0; line-height: 1.9; white-space: pre; overflow-x: auto; }
+  .exercicio { border: 2px solid #e5e7eb; border-radius: 10px; padding: 1.2rem 1.5rem; margin: 1rem 0; }
+  .exercicio.facil { border-color: #16a34a; }
+  .exercicio.medio { border-color: #d97706; }
+  .exercicio.dificil { border-color: #dc2626; }
+  .tag-ex { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 0.5rem; }
+  .tag-facil { color: #16a34a; }
+  .tag-medio { color: #d97706; }
+  .tag-dificil { color: #dc2626; }
+  .gabarito-bloco { background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 1.2rem 1.5rem; margin: 0.8rem 0; }
+  .gabarito-bloco h4 { color: #166534; margin-bottom: 0.6rem; }
+  .cola { background: #1e293b; color: #f1f5f9; border-radius: 12px; padding: 1.8rem 2rem; }
+  .cola h3 { color: #fbbf24; margin-bottom: 1rem; font-size: 1.2rem; }
+  .cola-item { margin: 0.5rem 0; }
+  .cola code { background: #334155; color: #86efac; padding: 0.15rem 0.4rem; border-radius: 4px; font-family: 'Courier New', monospace; font-size: 0.9rem; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  @media (max-width: 700px) { .grid2 { grid-template-columns: 1fr; } .secao, .indice { margin: 1rem; } }
+  .secao-revisao { background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%); border: 1px solid #bae6fd; }
+  .num-secao { display: inline-block; background: var(--azul); color: white; width: 2rem; height: 2rem; border-radius: 50%; text-align: center; line-height: 2rem; font-weight: 800; margin-right: 0.5rem; font-size: 0.9rem; }
+  hr.sep { border: none; border-top: 2px solid #e5e7eb; margin: 1.5rem 0; }
+  .seta { color: var(--azul); font-weight: bold; }
+  ul, ol { padding-left: 1.5rem; margin-bottom: 0.8rem; }
+  li { margin-bottom: 0.3rem; }
+  .eq-destaque { font-size: 1.1rem; font-weight: 700; color: var(--azul); }
+  .passo { counter-increment: passo; }
+  .passo::before { content: "Passo " counter(passo) ": "; font-weight: 700; color: #1a6bb5; }
+  ol.passos { list-style: none; padding: 0; counter-reset: passo; }
+  ol.passos li { padding: 0.5rem 0 0.5rem 0; border-bottom: 1px dashed #e5e7eb; }
+  .aviso { background: #fffbeb; border: 1.5px solid #fcd34d; border-radius: 8px; padding: 0.8rem 1.2rem; margin: 0.8rem 0; font-size: 0.93rem; }
+  .lista5-resp { background: white; border-radius: 12px; padding: 1.8rem 2rem; margin-bottom: 2rem; box-shadow: 0 2px 12px rgba(0,0,0,.1); border-top: 4px solid var(--azul); }
+  .lista5-resp h3 { color: var(--azul); font-size: 1.25rem; border-bottom: 1px solid #e5e7eb; padding-bottom: 0.5rem; margin-bottom: 1rem; }
+  .passo-lista { background: #f8fafc; border-radius: 8px; padding: 0.8rem 1.2rem; margin: 0.6rem 0; border-left: 3px solid var(--azul); }
+  .passo-lista strong { display: block; color: #1a6bb5; margin-bottom: 0.2rem; }
+</style>
+</head>
+<body>
+
+<div class="topo">
+  <h1>Guia de Estudos — Microeconomia III</h1>
+  <p>Focado na Lista 5 &nbsp;|&nbsp; Jogos Repetidos · Barganha · Equilíbrio Perfeito Bayesiano</p>
+</div>
+
+<div class="indice">
+  <h2>Índice</h2>
+  <ol>
+    <li><a href="#revisao">Revisão Geral — Base Necessária</a></li>
+    <li><a href="#t1">Tópico 1: Jogos Repetidos Finitos e EPS</a></li>
+    <li><a href="#t2">Tópico 2: Jogos Infinitamente Repetidos e Fator de Desconto</a></li>
+    <li><a href="#t3">Tópico 3: Barganha (Ultimatum Game)</a></li>
+    <li><a href="#t4">Tópico 4: Equilíbrio Perfeito Bayesiano (EPB)</a></li>
+    <li><a href="#gabarito">Gabarito Completo da Lista 5</a></li>
+    <li><a href="#cola">Cola Rápida</a></li>
+  </ol>
+</div>
+
+<!-- ===================== REVISÃO GERAL ===================== -->
+<div class="secao" id="revisao">
+<div class="card secao-revisao">
+<h2 class="titulo-secao">Revisão Geral — O que você precisa saber antes</h2>
+
+<h3 class="subtitulo">Equilíbrio de Nash (EN)</h3>
+<p>Um perfil de estratégias em que <strong>nenhum jogador quer desviar unilateralmente</strong>. É encontrado marcando a melhor resposta (BR) de cada jogador para cada estratégia do adversário — o EN fica onde as BRs se cruzam.</p>
+<div class="caixa caixa-azul">
+  <strong>Como achar na matriz:</strong> sublinhe o maior valor de cada coluna (BR do jogador linha) e de cada linha (BR do jogador coluna). Células com <em>dois sublinhados</em> são EN.
+</div>
+
+<h3 class="subtitulo">Estratégia Dominante e Dominada</h3>
+<ul>
+  <li><strong>Dominante:</strong> sempre é a melhor resposta, independente do que o adversário faz.</li>
+  <li><strong>Dominada:</strong> nunca é a melhor resposta — pode ser eliminada.</li>
+</ul>
+
+<h3 class="subtitulo">Jogos Dinâmicos: Forma Extensiva e Subjogos</h3>
+<p>Jogos sequenciais são representados em <strong>árvore de decisão</strong>. Um <strong>subjogo</strong> é qualquer parte da árvore que:</p>
+<ul>
+  <li>Começa em um único nó de decisão;</li>
+  <li>Contém todos os sucessores desse nó;</li>
+  <li>Não quebra conjuntos de informação.</li>
+</ul>
+
+<h3 class="subtitulo">Indução Retroativa</h3>
+<p>Resolvemos da direita para a esquerda: primeiro o último período, depois os anteriores, "dobrando" a árvore. Garante que ameaças e promessas sejam críveis.</p>
+
+<h3 class="subtitulo">Equilíbrio Perfeito em Subjogos (EPS / SPE)</h3>
+<div class="caixa caixa-verde">
+  <strong>Definição:</strong> perfil de estratégias que é EN (i) no jogo como um todo e (ii) em cada subjogo. <br>
+  → Todo EPS é EN, mas nem todo EN é EPS. O EPS elimina ameaças não-críveis.
+</div>
+<p>Para verificar se um perfil é EPS: use o <strong>princípio do desvio em uma instância (PDUI)</strong> — basta garantir que nenhum jogador lucre desviando em <em>um único período</em>.</p>
+
+<hr class="sep">
+<div class="aviso">
+  <strong>Ponto crítico para a Lista 5:</strong> O resultado fundamental de jogos repetidos é que, se o jogo-base tem apenas um EN, o único EPS do jogo finitamente repetido é jogar esse EN em todos os períodos. Mas se há mais de um EN, é possível "recompensar" e "punir" usando esses equilíbrios diferentes — o que permite sustentar cooperação.
+</div>
+</div>
+</div>
+
+<!-- ===================== TÓPICO 1 ===================== -->
+<div class="secao" id="t1">
+<div class="card">
+<h2 class="titulo-secao"><span class="num-secao">1</span> Jogos Repetidos Finitos e EPS</h2>
+
+<div class="badge badge-azul">Explicação Simplificada</div>
+<h3 class="subtitulo">A analogia do colega de apartamento</h3>
+<p>Imagine que você vai morar com alguém por <strong>2 meses</strong>. Cada mês, vocês decidem se limpam a cozinha (cooperar) ou não (trapacear). Limpar é chato, mas deixar sujo para o outro também é ruim para todos.</p>
+<p>Se vocês morassem juntos para sempre, daria para criar uma regra: "se você não limpar, nunca mais limpo". Mas como é só 2 meses, no segundo mês (último) vocês já sabem que não há punição futura — então ambos trapaceiam. E se no segundo mês todos trapaceiam de qualquer jeito, não faz diferença o que acontece no primeiro mês... então no primeiro mês também trapassam. Isso é o <strong>efeito fim-de-jogo</strong>.</p>
+
+<div class="caixa caixa-azul">
+  <strong>Regra fundamental:</strong> se o jogo-base tem <em>apenas 1 EN</em>, o único EPS do jogo repetido finito é jogar esse EN em todos os períodos (independente de quantas vezes se repete).
+</div>
+
+<p>Mas e se o jogo-base tem <strong>2 ou mais EN</strong>? Aí surgem possibilidades! Um EN "bom" pode servir de recompensa e um EN "ruim" de punição. Assim, é possível sustentar cooperação no período 1 com a ameaça de punir no período 2.</p>
+
+<h3 class="subtitulo">Como verificar se a cooperação é sustentável</h3>
+<p>Estratégia típica: "No período 1, todos jogam (cooperação X). No período 2: se X ocorreu, todos jogam o EN bom; se houve desvio, todos jogam o EN ruim."</p>
+
+<div class="formula">
+<span class="destaque">Condição de não-desvio (sem desconto):</span>
+
+payoff(cooperar P1) + payoff(EN bom P2) ≥ payoff(melhor desvio P1) + payoff(EN ruim P2)
+</div>
+
+<hr class="sep">
+<div class="badge badge-verde">Exercício Fácil</div>
+<div class="exercicio facil">
+<div class="tag-ex tag-facil">Conceitual — Nível Fácil</div>
+<p>Considere o jogo simultâneo abaixo, repetido por 2 períodos (sem desconto).</p>
+<table>
+  <tr><th></th><th>E</th><th>F</th></tr>
+  <tr><td><strong>A</strong></td><td class="ne">3, 3</td><td>0, 4</td></tr>
+  <tr><td><strong>B</strong></td><td>4, 0</td><td class="ne">1, 1</td></tr>
+</table>
+<p><strong>(a)</strong> Quais são os EN do jogo-base?<br>
+<strong>(b)</strong> O que acontece no EPS do jogo repetido 2 vezes?<br>
+<strong>(c)</strong> É possível sustentar (A, E) no período 1?</p>
+</div>
+
+<hr class="sep">
+<div class="badge badge-laranja">Aprofundamento</div>
+<h3 class="subtitulo">Com fator de desconto δ</h3>
+<p>Quando há desconto, o payoff do período 2 vale <strong>δ</strong> vezes menos. A condição de não-desvio fica:</p>
+<div class="formula">
+payoff(cooperar P1) + δ · payoff(EN bom P2) ≥ payoff(melhor desvio P1) + δ · payoff(EN ruim P2)
+</div>
+<p>Isolando δ para achar o <strong>mínimo de desconto</strong> necessário:</p>
+<div class="formula">
+δ · [payoff(EN bom) − payoff(EN ruim)] ≥ payoff(melhor desvio) − payoff(cooperar P1)
+
+δ ≥  [payoff(desvio) − payoff(cooperação)] / [payoff(EN bom) − payoff(EN ruim)]
+       \_________________________/   \_________________________________/
+              ganho do desvio                   custo da punição
+</div>
+<p>Intuitivamente: o desconto mínimo é a razão entre o <em>quanto você ganha traindo</em> e o <em>quanto você perde de recompensa futura</em>.</p>
+
+<h3 class="subtitulo">Jogo com múltiplos NE — o mecanismo carrot-and-stick</h3>
+<div class="caixa caixa-roxo">
+  <strong>Cenoura e castigo (carrot-and-stick):</strong><br>
+  • Se cooperou → recompensa com o EN bom (payoffs maiores)<br>
+  • Se desviou → punição com o EN ruim (payoffs menores)<br>
+  A diferença entre os dois EN cria o espaço para sustentar cooperação.
+</div>
+
+<hr class="sep">
+<div class="badge badge-roxo">Exercícios Difíceis</div>
+
+<div class="exercicio dificil">
+<div class="tag-ex tag-dificil">Conceitual — Nível Difícil</div>
+<p>Considere o jogo repetido por 2 períodos:</p>
+<table>
+  <tr><th></th><th>L</th><th>C</th><th>R</th></tr>
+  <tr><td><strong>T</strong></td><td>8,8</td><td>2,9</td><td>0,10</td></tr>
+  <tr><td><strong>M</strong></td><td>9,2</td><td>5,5</td><td>0,0</td></tr>
+  <tr><td><strong>B</strong></td><td>10,0</td><td>0,0</td><td>1,1</td></tr>
+</table>
+<p><strong>(a)</strong> Encontre todos os EN do jogo-base.<br>
+<strong>(b)</strong> Existe EPS com cooperação em (T,L) no período 1? Justifique.<br>
+<strong>(c)</strong> Qual o δ mínimo necessário para sustentar (T,L) no período 1?</p>
+</div>
+
+<div class="exercicio dificil">
+<div class="tag-ex tag-dificil">Aplicado/Numérico — Nível Difícil</div>
+<p>No exercício anterior (com o mesmo jogo), suponha agora que o jogo se repete <strong>3 vezes</strong> (T=3) com desconto δ.</p>
+<p><strong>(a)</strong> No EPS, o que acontece nos períodos 2 e 3?<br>
+<strong>(b)</strong> Construa uma estratégia que sustente (T,L) no período 1. Qual o δ mínimo?<br>
+<strong>(c)</strong> Compare com o caso T=2. O δ mínimo é maior ou menor? Por quê?</p>
+</div>
+
+</div>
+</div>
+
+<!-- ===================== TÓPICO 2 ===================== -->
+<div class="secao" id="t2">
+<div class="card">
+<h2 class="titulo-secao"><span class="num-secao">2</span> Jogos Infinitamente Repetidos e Fator de Desconto</h2>
+
+<div class="badge badge-azul">Explicação Simplificada</div>
+<h3 class="subtitulo">A analogia do colega para sempre</h3>
+<p>Agora imagine que você vai morar com alguém <strong>por tempo indeterminado</strong>. Aí as coisas mudam: se você trapaceasse hoje, o vizinho nunca mais cooperaria — e você perderia cooperação para sempre. Essa ameaça pode ser suficiente para você se comportar bem hoje.</p>
+<p>O <strong>fator de desconto δ</strong> (entre 0 e 1) representa o quanto você valoriza o futuro:</p>
+<ul>
+  <li>δ próximo de 1: você é <em>paciente</em> — o futuro importa muito</li>
+  <li>δ próximo de 0: você é <em>impaciente</em> — só o presente importa</li>
+</ul>
+
+<h3 class="subtitulo">Payoff do jogo infinito</h3>
+<div class="formula">
+<span class="destaque">Se recebe k todo período:</span>
+U = k + δk + δ²k + ... = k / (1 − δ)
+
+<span class="destaque">Geral:</span>
+U = u₁ + δu₂ + δ²u₃ + ...
+</div>
+
+<h3 class="subtitulo">Estratégia Grim Trigger</h3>
+<div class="caixa caixa-laranja">
+  <strong>Grim Trigger (gatilho total):</strong> "Coopero enquanto todos cooperarem. Se alguém desviar, puno para sempre (jogo o EN do jogo-base em todo período futuro)."<br><br>
+  É a punição mais severa possível — mas às vezes é excessiva.
+</div>
+
+<div class="formula">
+<span class="destaque">Condição de não-desvio com Grim Trigger:</span>
+
+U(cooperar) ≥ U(desviar)
+
+  cooperação        δ · (payoff EN)
+——————————  ≥  payoff(melhor desvio) + ——————————
+  1 − δ                                 1 − δ
+
+→ Simplificando:
+
+δ ≥ (payoff desvio − payoff cooperação) / (payoff desvio − payoff EN)
+</div>
+
+<h3 class="subtitulo">Punição por T períodos</h3>
+<p>Em vez de punir para sempre, puna por <strong>T períodos</strong> e depois volte a cooperar. A condição de não-desvio fica mais complexa, mas a lógica é a mesma:</p>
+<div class="formula">
+<span class="destaque">U(cooperar) ≥ U(desviar), onde:</span>
+
+U(cooperar) = coop/(1−δ)
+
+U(desviar)  = desvio + δ·EN + δ²·EN + ... + δᵀ·EN + δᵀ⁺¹·coop/(1−δ)
+            = desvio + EN·δ(1−δᵀ)/(1−δ) + δᵀ⁺¹·coop/(1−δ)
+
+<span class="destaque">Intuitivo:</span> punição longa → ameaça maior → δ mínimo menor
+</div>
+
+<div class="caixa caixa-verde">
+  <strong>Intuição fundamental:</strong> quanto maior T (mais longa a punição), mais fácil sustentar cooperação — porque o custo de desviar é maior. Portanto, δ_T > δ_{T+1}: com punição mais longa, é preciso menos paciência.
+</div>
+
+<hr class="sep">
+<div class="badge badge-verde">Exercício Fácil</div>
+<div class="exercicio facil">
+<div class="tag-ex tag-facil">Conceitual — Nível Fácil</div>
+<p>No Dilema dos Prisioneiros clássico com payoffs:</p>
+<table>
+  <tr><th></th><th>Cooperar</th><th>Trair</th></tr>
+  <tr><td><strong>Cooperar</strong></td><td>3,3</td><td>−1,5</td></tr>
+  <tr><td><strong>Trair</strong></td><td>5,−1</td><td>0,0</td></tr>
+</table>
+<p>Usando Grim Trigger, qual é o δ mínimo para sustentar (Cooperar, Cooperar) no jogo infinitamente repetido?</p>
+</div>
+
+<hr class="sep">
+<div class="badge badge-laranja">Aprofundamento</div>
+<h3 class="subtitulo">Tit-for-Tat</h3>
+<p>"Começo cooperando. Depois, faço o que o adversário fez na última rodada." Parece razoável, mas matematicamente é difícil de sustentar: exige verificar incentivos tanto no caminho de equilíbrio quanto fora dele.</p>
+<div class="caixa caixa-amarelo">
+  <strong>Resultado da Aula 20:</strong> Tit-for-Tat não é EPS exceto quando δ = 1/3 (para o dilema padrão da aula). Em geral, tit-for-tat cria um ciclo que é difícil de sustentar como EPS.
+</div>
+
+<h3 class="subtitulo">Qual δ usar: grim trigger vs. punição finita?</h3>
+<table>
+  <tr><th>Estratégia</th><th>Punição</th><th>δ mínimo</th><th>Característica</th></tr>
+  <tr><td>Grim Trigger</td><td>Para sempre</td><td>Menor</td><td>Mais severa, mais fácil de sustentar</td></tr>
+  <tr><td>Punição T=1</td><td>1 período</td><td>Maior que T=∞</td><td>Mais branda</td></tr>
+  <tr><td>Punição T=2</td><td>2 períodos</td><td>Entre T=1 e T=∞</td><td>Intermediária</td></tr>
+</table>
+
+<hr class="sep">
+<div class="badge badge-roxo">Exercícios Difíceis</div>
+
+<div class="exercicio dificil">
+<div class="tag-ex tag-dificil">Conceitual — Nível Difícil</div>
+<p>Retome o dilema do prisioneiro da Lista 5:</p>
+<table>
+  <tr><th></th><th>m</th><th>f</th></tr>
+  <tr><td><strong>M</strong></td><td>4,4</td><td>−1,5</td></tr>
+  <tr><td><strong>F</strong></td><td>5,−1</td><td>1,1</td></tr>
+</table>
+<p><strong>(a)</strong> Qual o δ mínimo com Grim Trigger (T→∞) para sustentar (M,m)?<br>
+<strong>(b)</strong> Qual o δ mínimo com punição de T=1 período?<br>
+<strong>(c)</strong> O que acontece ao δ mínimo conforme T aumenta? Qual a intuição?</p>
+</div>
+
+<div class="exercicio dificil">
+<div class="tag-ex tag-dificil">Aplicado/Numérico — Nível Difícil</div>
+<p>Uma empresa e um consumidor interagem repetidamente. A empresa pode produzir qualidade <strong>Alta</strong> (custo 5, valor 10 ao consumidor) ou <strong>Baixa</strong> (custo 0, valor 3 ao consumidor). O preço é fixo em p = 7. O consumidor decide comprar (antes de saber a qualidade) ou não.</p>
+<p><strong>(a)</strong> Monte a matriz e ache o EN do jogo-base.<br>
+<strong>(b)</strong> No jogo infinitamente repetido com Grim Trigger, qual δ mínimo para a empresa usar qualidade Alta?<br>
+<strong>(c)</strong> Se o preço cair para p = 5, o que acontece ao δ mínimo? E com p = 5.1?</p>
+</div>
+
+</div>
+</div>
+
+<!-- ===================== TÓPICO 3 ===================== -->
+<div class="secao" id="t3">
+<div class="card">
+<h2 class="titulo-secao"><span class="num-secao">3</span> Barganha — O Jogo do Ultimato</h2>
+
+<div class="badge badge-azul">Explicação Simplificada</div>
+<h3 class="subtitulo">Dividindo a pizza</h3>
+<p>Imagine que você tem uma pizza inteira e propõe a divisão para alguém: "Você fica com 20%, eu fico com 80%". A pessoa pode aceitar ou recusar. <strong>Se recusar, ninguém come pizza</strong>.</p>
+<p>A lógica econômica (via indução retroativa) diz: o Jogador 2 aceita qualquer fatia maior que zero, pois algo é melhor que nada. Então o Jogador 1 propõe ficar com quase tudo.</p>
+
+<div class="caixa caixa-verde">
+  <strong>EPS do Ultimato:</strong> Jogador 1 propõe (1, 0) — fica com tudo. Jogador 2 aceita qualquer oferta ≥ 0.
+</div>
+
+<h3 class="subtitulo">Árvore do jogo</h3>
+<div class="arvore">Jogador 1
+├── Propõe x ∈ [0, 1]  (ficando com x, dando 1−x ao J2)
+│
+└── Jogador 2
+    ├── Aceita → payoffs: (x, 1−x)
+    └── Rejeita → payoffs: (0, 0)
+</div>
+
+<h3 class="subtitulo">Raciocínio por indução retroativa</h3>
+<ol class="passos">
+  <li class="passo">No nó do Jogador 2: ele aceita se 1−x > 0 (ou seja, x < 1). Se x = 1, por convenção assume-se que aceita (indiferente).</li>
+  <li class="passo">Sabendo isso, Jogador 1 propõe x = 1 para maximizar seu payoff.</li>
+  <li class="passo">Resultado: J1 fica com 1 (tudo), J2 fica com 0. Jogador 2 aceita.</li>
+</ol>
+
+<h3 class="subtitulo">Barganha com 2 períodos (ofertas alternadas)</h3>
+<p>Se J2 pode rejeitar e fazer uma contra-oferta no período 2 (mas com desconto δ₂):</p>
+<div class="formula">
+Período 2 (J2 faz oferta): J2 propõe x₂=1 (para si). J1 aceita qualquer coisa.
+J1 recebe δ₂·(1) no período 2 se o jogo chegar até lá.
+
+Período 1 (J1 faz oferta): J2 aceita se 1−x₁ ≥ δ₂·1
+→ J1 oferece 1−x₁ = δ₂  →  x₁ = 1 − δ₂
+
+EPS: J1 propõe (1−δ₂, δ₂). J2 aceita.
+</div>
+
+<hr class="sep">
+<div class="badge badge-verde">Exercício Fácil</div>
+<div class="exercicio facil">
+<div class="tag-ex tag-facil">Conceitual — Nível Fácil</div>
+<p>No jogo do ultimato (1 período), o Jogador 1 propõe (x, 1−x).</p>
+<p><strong>(a)</strong> Qual é a estratégia do Jogador 2 no EPS?<br>
+<strong>(b)</strong> Qual a proposta ótima do Jogador 1?<br>
+<strong>(c)</strong> Por que a proposta (0.5, 0.5) NÃO é o único EPS?</p>
+</div>
+
+<hr class="sep">
+<div class="badge badge-laranja">Aprofundamento</div>
+<h3 class="subtitulo">Barganha com T finito e T infinito</h3>
+<p>Com T períodos alternando ofertas e mesmo δ para ambos:</p>
+<div class="formula">
+T finito — J1 começa:
+  x₁* = (1 + δᵀ) / (1 + δ)    (parcela de J1 no período 1)
+
+T → ∞:
+  x₁* → 1/(1+δ),   x₂* → δ/(1+δ)
+
+Quando δ → 1 (jogadores pacientes):
+  x₁* → 1/2,  x₂* → 1/2  (divisão justa!)
+</div>
+
+<div class="caixa caixa-roxo">
+  <strong>Intuição:</strong> quem propõe primeiro tem vantagem (poder de barganha). Mas quanto mais paciente o outro jogador (δ grande), menor essa vantagem. Com paciência infinita (δ→1), a divisão converge para 50-50.
+</div>
+
+<hr class="sep">
+<div class="badge badge-roxo">Exercícios Difíceis</div>
+
+<div class="exercicio dificil">
+<div class="tag-ex tag-dificil">Conceitual — Nível Difícil</div>
+<p>Dois países negociam a divisão de um tratado comercial (excedente = 1).</p>
+<p><strong>(a)</strong> No jogo do ultimato (1 período), país 1 propõe. Qual o EPS?<br>
+<strong>(b)</strong> Agora com 2 períodos alternados e δ₁ = δ₂ = δ = 0,8. País 1 propõe no período 1. Qual o EPS?<br>
+<strong>(c)</strong> Compare os payoffs dos dois períodos. Qual a intuição por trás da diferença?</p>
+</div>
+
+<div class="exercicio dificil">
+<div class="tag-ex tag-dificil">Aplicado/Numérico — Nível Difícil</div>
+<p>Vendedor (J1) e comprador (J2) negociam o preço de um bem único. O valor do bem para o comprador é 1 e o custo para o vendedor é 0 (excedente total = 1). J1 faz a oferta primeiro. δ = 0,6.</p>
+<p><strong>(a)</strong> T=1: qual o EPS?<br>
+<strong>(b)</strong> T=2 (J2 faz contra-oferta no período 2): qual o EPS? Quais os payoffs finais?<br>
+<strong>(c)</strong> T=3 (J1 propõe novamente no período 3): qual o EPS? Mostre o raciocínio passo a passo.</p>
+</div>
+
+</div>
+</div>
+
+<!-- ===================== TÓPICO 4 ===================== -->
+<div class="secao" id="t4">
+<div class="card">
+<h2 class="titulo-secao"><span class="num-secao">4</span> Equilíbrio Perfeito Bayesiano (EPB)</h2>
+
+<div class="badge badge-azul">Explicação Simplificada</div>
+<h3 class="subtitulo">A analogia do médico desconhecido</h3>
+<p>Você vai a uma clínica e não sabe se o médico é competente ou não. A secretária (que conhece todos os médicos) oferece um convênio. Você decide: aceitar ou recusar — sem saber o tipo do médico.</p>
+<p>Isso é um <strong>jogo de informação incompleta</strong>: um jogador sabe algo sobre si mesmo (seu "tipo") que o outro não sabe. A <strong>"Natureza"</strong> sorteia o tipo com probabilidade conhecida por todos.</p>
+
+<div class="caixa caixa-azul">
+  <strong>Componentes do EPB:</strong><br>
+  1. <strong>Estratégias</strong> de cada tipo — o que cada tipo faz<br>
+  2. <strong>Crenças</strong> do jogador desinformado — probabilidade de estar diante de cada tipo<br>
+  3. <strong>Consistência:</strong> crenças são atualizadas pela <strong>Regra de Bayes</strong> quando possível<br>
+  4. <strong>Racionalidade sequencial:</strong> ações são ótimas dadas as crenças
+</div>
+
+<h3 class="subtitulo">Estrutura do jogo — árvore com Natureza</h3>
+<div class="arvore">NATUREZA
+├── Tipo A (prob. p)
+│   └── Jogador 1 (tipo A): Ação X ou Y
+│       └── Jogador 2 (não sabe o tipo): ação a ou b
+│
+└── Tipo B (prob. 1−p)
+    └── Jogador 1 (tipo B): Ação X ou Y
+        └── Jogador 2 (não sabe o tipo): ação a ou b
+</div>
+
+<h3 class="subtitulo">Regra de Bayes</h3>
+<div class="formula">
+Pr(tipo A | ação X) = Pr(X | tipo A) · Pr(A)
+                     ——————————————————————————————
+                     Pr(X | A) · Pr(A) + Pr(X | B) · Pr(B)
+</div>
+<p>Se um tipo nunca escolhe a ação X (evento fora do caminho de equilíbrio), a Regra de Bayes não se aplica — as crenças são <em>livres</em>, mas devem ser especificadas.</p>
+
+<h3 class="subtitulo">Tipos de equilíbrio</h3>
+<table>
+  <tr><th>Tipo</th><th>Comportamento do J1</th><th>O J2 aprende algo?</th></tr>
+  <tr><td><strong>Separador</strong></td><td>Tipos A e B agem diferente</td><td>Sim — a ação revela o tipo</td></tr>
+  <tr><td><strong>Juntador (Pooling)</strong></td><td>Tipos A e B agem igual</td><td>Não — nenhuma informação nova</td></tr>
+  <tr><td><strong>Híbrido</strong></td><td>Um tipo mistura, outro não</td><td>Parcialmente</td></tr>
+</table>
+
+<hr class="sep">
+<div class="badge badge-verde">Exercício Fácil</div>
+<div class="exercicio facil">
+<div class="tag-ex tag-facil">Conceitual — Nível Fácil</div>
+<p>Uma empresa pode ser do tipo Bom (prob. 0,7) ou Ruim (prob. 0,3). Ambos os tipos podem oferecer um produto ao consumidor. Se o produto for Bom e o consumidor comprar, o consumidor ganha 3. Se for Ruim, o consumidor perde 2. O consumidor não sabe o tipo.</p>
+<p><strong>(a)</strong> Qual o payoff esperado do consumidor se comprar (sem nenhuma informação adicional)?<br>
+<strong>(b)</strong> O consumidor compraria? (assuma que não comprar = 0)<br>
+<strong>(c)</strong> Se a empresa Boa sempre sinaliza e a Ruim nunca sinaliza, qual a crença do consumidor após ver o sinal?</p>
+</div>
+
+<hr class="sep">
+<div class="badge badge-laranja">Aprofundamento</div>
+<h3 class="subtitulo">Encontrando o EPB — passo a passo</h3>
+<ol class="passos">
+  <li class="passo"><strong>Conjecture</strong> um tipo de equilíbrio (pooling, separador, híbrido).</li>
+  <li class="passo"><strong>Derive as crenças</strong> usando a Regra de Bayes (para nós no caminho) ou atribua crenças (fora do caminho).</li>
+  <li class="passo"><strong>Calcule a melhor resposta</strong> do jogador desinformado dadas as crenças.</li>
+  <li class="passo"><strong>Verifique se os tipos têm incentivo para desviar</strong> da estratégia conjecturada.</li>
+  <li class="passo">Se nenhum tipo quer desviar → <strong>EPB encontrado</strong>. Caso contrário, tente outro tipo de equilíbrio.</li>
+</ol>
+
+<h3 class="subtitulo">EPB em jogos dinâmicos: o caso da Prestadora e Contratante</h3>
+<p>Este é exatamente o tipo da Questão 6 da Lista 5. O ponto-chave:</p>
+<div class="caixa caixa-verde">
+  <strong>Em equilíbrio pooling onde ambos os tipos oferecem:</strong><br>
+  → Contratante usa crença prévia: Pr(Confiável | oferta) = p<br>
+  → Contratante contrata se: p · 2 + (1−p) · (−2) > 0  →  4p − 2 > 0  →  <strong>p > 1/2</strong>
+</div>
+
+<hr class="sep">
+<div class="badge badge-roxo">Exercícios Difíceis</div>
+
+<div class="exercicio dificil">
+<div class="tag-ex tag-dificil">Conceitual — Nível Difícil</div>
+<p>No modelo de sinalização: trabalhador tipo H (alta habilidade, prob. q) ou L (baixa). Educação custa c_H ao tipo H e c_L ao tipo L, com c_H &lt; c_L. Salário com diploma = w, sem diploma = 0. Firma paga w apenas se contratar e trabalhador for produtivo (tipo H). Assuma π > w.</p>
+<p><strong>(a)</strong> Encontre o equilíbrio separador (H estuda, L não estuda) e as condições para ele existir.<br>
+<strong>(b)</strong> Encontre o equilíbrio pooling onde ambos estudam. Quais as condições?<br>
+<strong>(c)</strong> O que acontece se c_H > c_L (mais caro para tipo H)?</p>
+</div>
+
+<div class="exercicio dificil">
+<div class="tag-ex tag-dificil">Aplicado/Numérico — Nível Difícil</div>
+<p>Prestadora pode ser Confiável (p = 0,6) ou Não-confiável (p = 0,4). Payoffs: se Contratante aceita → Confiável: (1, 2); Não-confiável: (1, −2). Se recusa o contrato → Prestadora perde 1 independente do tipo; Contratante ganha 0. Se Prestadora não oferece → ambos ganham 0.</p>
+<p><strong>(a)</strong> Qual o payoff esperado da Contratante ao contratar, dado p = 0,6?<br>
+<strong>(b)</strong> Existe um EPB pooling onde ambos os tipos oferecem? Verifique se cada tipo tem incentivo para desviar.<br>
+<strong>(c)</strong> Refaça para p = 0,4. O que muda?</p>
+</div>
+
+</div>
+</div>
+
+<!-- ===================== GABARITO LISTA 5 ===================== -->
+<div class="secao" id="gabarito">
+<div class="card">
+<h2 class="titulo-secao">Gabarito Comentado — Lista 5 Completa</h2>
+<p>Cada questão é resolvida linha por linha, com todas as contas abertas.</p>
+
+<!-- Q1 -->
+<div class="lista5-resp">
+<h3>Questão 1 — Jogo repetido por 2 períodos (sem e com desconto)</h3>
+
+<div class="passo-lista">
+<strong>Passo 1 — Encontrar os EN do jogo-base</strong>
+<p>Matriz (Dani nas linhas, Rafa nas colunas):</p>
+<table>
+  <tr><th>Dani\Rafa</th><th>α</th><th>β</th><th>γ</th></tr>
+  <tr><td><strong>A</strong></td><td>10, 10</td><td>2, 12</td><td>0, 13</td></tr>
+  <tr><td><strong>B</strong></td><td>12, 2</td><td class="ne">5, 5</td><td>0, 0</td></tr>
+  <tr><td><strong>C</strong></td><td>13, 0</td><td>0, 0</td><td class="ne">1, 1</td></tr>
+</table>
+<p><strong>Melhores respostas de Dani:</strong></p>
+<ul>
+  <li>Se Rafa joga α: max(10,12,13) = 13 → Dani joga <strong>C</strong></li>
+  <li>Se Rafa joga β: max(2,5,0) = 5 → Dani joga <strong>B</strong></li>
+  <li>Se Rafa joga γ: max(0,0,1) = 1 → Dani joga <strong>C</strong></li>
+</ul>
+<p><strong>Melhores respostas de Rafa:</strong></p>
+<ul>
+  <li>Se Dani joga A: max(10,12,13) = 13 → Rafa joga <strong>γ</strong></li>
+  <li>Se Dani joga B: max(2,5,0) = 5 → Rafa joga <strong>β</strong></li>
+  <li>Se Dani joga C: max(0,0,1) = 1 → Rafa joga <strong>γ</strong></li>
+</ul>
+<div class="caixa caixa-verde">
+  <strong>Dois EN:</strong> (B, β) com payoffs (5,5) e (C, γ) com payoffs (1,1).
+</div>
+</div>
+
+<div class="passo-lista">
+<strong>Passo 2 — EPS do jogo repetido 2 vezes (sem desconto)</strong>
+<p>Como há 2 EN no jogo-base, podemos usar o mecanismo carrot-and-stick. A estratégia mais interessante é:</p>
+<div class="caixa caixa-azul">
+  <strong>Estratégia:</strong><br>
+  • Período 1: ambos jogam (A, α) — cooperação com payoff (10, 10).<br>
+  • Período 2: se (A, α) foi jogado no período 1, jogam (B, β). Se houve desvio, jogam (C, γ).
+</div>
+<p><strong>Verificação — Dani quer desviar no período 1?</strong></p>
+<ul>
+  <li>Seguindo: Dani ganha 10 (período 1) + 5 (período 2) = <strong>15</strong></li>
+  <li>Desviando: a melhor resposta de Dani quando Rafa joga α é C (payoff 13). Após desvio, recebe 1 em período 2. Total: 13 + 1 = <strong>14</strong></li>
+  <li>15 > 14 ✓ → Dani não quer desviar</li>
+</ul>
+<p><strong>Verificação — Rafa quer desviar no período 1?</strong></p>
+<ul>
+  <li>Seguindo: Rafa ganha 10 + 5 = <strong>15</strong></li>
+  <li>Desviando: melhor resposta quando Dani joga A é γ (payoff 13). Após desvio: 1. Total: 13 + 1 = <strong>14</strong></li>
+  <li>15 > 14 ✓ → Rafa não quer desviar</li>
+</ul>
+<div class="caixa caixa-verde">
+  <strong>EPS encontrados (sem desconto):</strong><br>
+  1. (B,β) em ambos os períodos — payoff total (10, 10). [Trivial — NE repetido]<br>
+  2. (C,γ) em ambos os períodos — payoff total (2, 2). [Trivial — NE repetido]<br>
+  3. (A,α) no período 1 → (B,β) se cooperou / (C,γ) se desviou no período 2 — payoff total (15, 15).
+</div>
+</div>
+
+<div class="passo-lista">
+<strong>Passo 3 — Mínimo δ para sustentar cada equilíbrio</strong>
+<p>Para os equilíbrios triviais (jogar NE em ambos os períodos), não é necessário nenhum desconto — qualquer δ ≥ 0 funciona.</p>
+<p>Para o EPS com cooperação (A,α) no período 1, com desconto δ:</p>
+<div class="formula">
+Condição de não-desvio (por simetria, mesma para Dani e Rafa):
+
+10 + δ · 5  ≥  13 + δ · 1
+
+10 + 5δ  ≥  13 + δ
+
+4δ  ≥  3
+
+<span class="destaque">δ  ≥  3/4</span>
+</div>
+<div class="caixa caixa-verde">
+  <strong>Resultado:</strong> EPS com cooperação em (A,α) requer <strong>δ ≥ 3/4</strong>.<br>
+  EPS triviais (jogar EN em ambos os períodos): qualquer δ.
+</div>
+</div>
+</div>
+
+<!-- Q2 -->
+<div class="lista5-resp">
+<h3>Questão 2 — Jogo repetido 3 vezes e infinitamente</h3>
+
+<div class="passo-lista">
+<strong>Passo 1 — EN do jogo-base</strong>
+<table>
+  <tr><th>J1\J2</th><th>L</th><th>C</th><th>R</th></tr>
+  <tr><td><strong>T</strong></td><td>6, 6</td><td>−1, 7</td><td>−2, 8</td></tr>
+  <tr><td><strong>M</strong></td><td>7, −1</td><td>4, 4</td><td>−1, 5</td></tr>
+  <tr><td><strong>B</strong></td><td>8, −2</td><td>5, −1</td><td class="ne">0, 0</td></tr>
+</table>
+<p><strong>BR de J1:</strong></p>
+<ul>
+  <li>Se J2 joga L: max(6,7,8) = 8 → <strong>B</strong></li>
+  <li>Se J2 joga C: max(−1,4,5) = 5 → <strong>B</strong></li>
+  <li>Se J2 joga R: max(−2,−1,0) = 0 → <strong>B</strong></li>
+</ul>
+<p><strong>B é estratégia estritamente dominante para J1!</strong></p>
+<p><strong>BR de J2 (sabendo que J1 joga B):</strong></p>
+<ul>
+  <li>Se J1 joga B: max(−2,−1,0) = 0 → <strong>R</strong></li>
+</ul>
+<div class="caixa caixa-verde">
+  <strong>Único EN: (B, R) com payoffs (0, 0).</strong>
+</div>
+</div>
+
+<div class="passo-lista">
+<strong>(a) EPS quando repetido 3 vezes</strong>
+<p>O jogo-base tem apenas 1 EN. Pelo teorema: o único EPS de qualquer jogo repetido finito com único EN no jogo-base é jogar esse EN em <em>todos</em> os períodos, independente da história.</p>
+<div class="caixa caixa-verde">
+  <strong>EPS (T=3): (B,R) em todos os três períodos. Payoff total: (0, 0).</strong>
+</div>
+</div>
+
+<div class="passo-lista">
+<strong>(b) δ que sustenta (M, C) no jogo infinitamente repetido</strong>
+<p>(M,C) dá payoffs (4,4). O desvio ótimo (dado que o outro coopera):</p>
+<ul>
+  <li>J1, dado J2 joga C: melhor desvio é B (payoff 5 > 4)</li>
+  <li>J2, dado J1 joga M: melhor desvio é R (payoff 5 > 4)</li>
+</ul>
+<p>Após desvio, Grim Trigger → ambos jogam (B,R) para sempre, payoff = 0.</p>
+<div class="formula">
+Para J1:
+  U(cooperar) = 4/(1−δ)
+  U(desviar)  = 5 + δ·0/(1−δ) = 5
+
+  4/(1−δ) ≥ 5
+  4 ≥ 5 − 5δ
+  5δ ≥ 1
+  <span class="destaque">δ ≥ 1/5</span>
+
+Por simetria, a condição de J2 é idêntica.
+</div>
+<div class="caixa caixa-verde">
+  <strong>(M, C) é sustentado como EPS se e somente se δ ≥ 1/5.</strong>
+</div>
+</div>
+
+<div class="passo-lista">
+<strong>(c) δ que sustenta (T, L) no jogo infinitamente repetido</strong>
+<p>(T,L) dá payoffs (6,6). Desvios ótimos:</p>
+<ul>
+  <li>J1, dado J2 joga L: melhor desvio é B (payoff 8 > 6)</li>
+  <li>J2, dado J1 joga T: melhor desvio é R (payoff 8 > 6)</li>
+</ul>
+<div class="formula">
+Para J1:
+  U(cooperar) = 6/(1−δ)
+  U(desviar)  = 8 + δ·0 = 8
+
+  6/(1−δ) ≥ 8
+  6 ≥ 8 − 8δ
+  8δ ≥ 2
+  <span class="destaque">δ ≥ 1/4</span>
+</div>
+<div class="caixa caixa-verde">
+  <strong>(T, L) é sustentado como EPS se e somente se δ ≥ 1/4.</strong><br>
+  Note que 1/4 > 1/5: sustentar (T,L) exige mais paciência do que (M,C). Isso faz sentido porque o ganho de desviar de (T,L) é maior (8 vs 6 = diferença de 2) do que de (M,C) (5 vs 4 = diferença de 1), tornando o desvio mais tentador e exigindo δ maior.
+</div>
+</div>
+</div>
+
+<!-- Q3 -->
+<div class="lista5-resp">
+<h3>Questão 3 — Dilema do Prisioneiro com punição por T períodos</h3>
+
+<div class="passo-lista">
+<strong>Contexto e EN do jogo-base</strong>
+<table>
+  <tr><th>J1\J2</th><th>m</th><th>f</th></tr>
+  <tr><td><strong>M</strong></td><td>4, 4</td><td>−1, 5</td></tr>
+  <tr><td><strong>F</strong></td><td>5, −1</td><td class="ne">1, 1</td></tr>
+</table>
+<p><strong>F</strong> domina M para ambos os jogadores → único EN: (F, f) com payoffs (1,1).<br>
+Meta: sustentar (M, m) com payoffs (4,4) usando punição de T períodos.</p>
+<p><strong>Estratégia:</strong> jogar (M,m). Se houver desvio, jogar (F,f) por T períodos e depois voltar a (M,m).</p>
+<p><strong>Melhor desvio para J1:</strong> dado J2 joga m, J1 joga F (payoff 5 vs 4).</p>
+</div>
+
+<div class="passo-lista">
+<strong>(a) T = 1: fator de desconto mínimo</strong>
+<div class="formula">
+U(seguir) = 4 + δ·4 + δ²·4 + ... = 4/(1−δ)
+
+U(desviar em t) = 5 + δ·1 + δ²·4 + δ³·4 + ...
+               = 5 + δ·1 + δ²·4/(1−δ)
+
+Condição: 4/(1−δ) ≥ 5 + δ + 4δ²/(1−δ)
+
+Multiplique tudo por (1−δ):
+  4 ≥ 5(1−δ) + δ(1−δ) + 4δ²
+
+  4 ≥ 5 − 5δ + δ − δ² + 4δ²
+
+  4 ≥ 5 − 4δ + 3δ²
+
+  3δ² − 4δ + 1 ≤ 0
+
+Fatorando: (3δ−1)(δ−1) ≤ 0  →  δ ∈ [1/3, 1]
+
+Como 0 < δ < 1:  <span class="destaque">δ_T=1 = 1/3</span>
+</div>
+</div>
+
+<div class="passo-lista">
+<strong>(b) T = 2: fator de desconto mínimo</strong>
+<div class="formula">
+U(desviar em t) = 5 + δ·1 + δ²·1 + δ³·4/(1−δ)
+
+Condição: 4/(1−δ) ≥ 5 + δ + δ² + 4δ³/(1−δ)
+
+Multiplique por (1−δ):
+  4 ≥ 5(1−δ) + δ(1−δ) + δ²(1−δ) + 4δ³
+
+  4 ≥ 5 − 5δ + δ − δ² + δ² − δ³ + 4δ³
+
+  4 ≥ 5 − 4δ + 3δ³
+
+  3δ³ − 4δ + 1 ≤ 0
+
+Analisando numericamente:
+  f(δ) = 3δ³ − 4δ + 1
+  f(1/4) = 3/64 − 1 + 1 = 3/64 > 0
+  f(1/3) = 3/27 − 4/3 + 1 = 1/9 − 4/3 + 1 = 1/9 − 12/9 + 9/9 = −2/9 < 0
+
+Solução: 3δ² + 3δ − 1 = 0  (após fatorar o (δ−1) no polinômio)
+
+Usando Bhaskara:
+  δ = [−3 + √(9 + 12)] / 6 = (−3 + √21) / 6 ≈ (−3 + 4,583) / 6 ≈ 0,264
+
+<span class="destaque">δ_T=2 ≈ 0,264</span>
+</div>
+</div>
+
+<div class="passo-lista">
+<strong>(c) Comparação e intuição</strong>
+<div class="caixa caixa-verde">
+  <strong>δ_T=1 = 1/3 ≈ 0,333  &gt;  δ_T=2 ≈ 0,264</strong><br><br>
+  Com T=2, o δ mínimo necessário é <em>menor</em> do que com T=1.<br><br>
+  <strong>Intuição:</strong> uma punição mais longa é uma ameaça mais severa. Se você sabe que desviar resulta em 2 períodos de punição (em vez de 1), o custo esperado do desvio é maior. Assim, mesmo jogadores menos pacientes (com δ menor) são dissuadidos da traição. Em outras palavras: ameaças mais fortes tornam a cooperação mais fácil de sustentar, diminuindo o requisito de paciência.
+</div>
+</div>
+</div>
+
+<!-- Q4 -->
+<div class="lista5-resp">
+<h3>Questão 4 — Medicamento patenteado</h3>
+
+<div class="passo-lista">
+<strong>Estrutura do jogo e payoffs</strong>
+<p>Preço fixo p = 8. Processo Bom (B): custo 5, valor 10. Processo Ruim (R): custo 0, valor 5.</p>
+<p>Payoffs (Firma, Consumidor):</p>
+<table>
+  <tr><th>Firma\Consumidor</th><th>Comprar</th><th>Não Comprar</th></tr>
+  <tr><td><strong>B (bom)</strong></td><td>3, 2</td><td>−5, 0</td></tr>
+  <tr><td><strong>R (ruim)</strong></td><td>8, −3</td><td>0, 0</td></tr>
+</table>
+</div>
+
+<div class="passo-lista">
+<strong>(a) Árvore, matriz e EN</strong>
+<div class="arvore">Firma (não sabe se consumidor vai comprar)
+├── B
+│   └── Consumidor (não sabe qual processo)
+│       ├── Compra → (3, 2)
+│       └── Não Compra → (−5, 0)
+└── R
+    └── Consumidor
+        ├── Compra → (8, −3)
+        └── Não Compra → (0, 0)</div>
+<p><strong>Análise de dominância:</strong></p>
+<ul>
+  <li>Firma: R domina B (8 > 3 se compra; 0 > −5 se não compra). <strong>R é dominante.</strong></li>
+  <li>Consumidor: dado que a firma joga R, Não Comprar (0 > −3). <strong>Não Comprar é BR.</strong></li>
+</ul>
+<div class="caixa caixa-verde">
+  <strong>Único EN: (R, Não Comprar) com payoffs (0, 0).</strong><br>
+  Notar: (B, Comprar) = (3, 2) é Pareto-superior, mas não é EN — a firma sempre tem incentivo para desviar para R.
+</div>
+</div>
+
+<div class="passo-lista">
+<strong>(b) Jogo repetido 2 vezes — EPS</strong>
+<p>O jogo-base tem <strong>único EN: (R, Não Comprar)</strong>. Pelo teorema dos jogos repetidos finitos com EN único:</p>
+<div class="caixa caixa-verde">
+  <strong>EPS: (R, Não Comprar) em ambos os períodos.</strong><br>
+  Payoff total: (0, 0) para ambos.<br>
+  Não há cooperação sustentável em 2 períodos.
+</div>
+<p><em>Intuição:</em> No período 2 (último), a firma sempre joga R e o consumidor não compra. Sabendo disso, no período 1 a firma também joga R — não há recompensa futura capaz de induzi-la a jogar B.</p>
+</div>
+
+<div class="passo-lista">
+<strong>(c) Jogo infinitamente repetido — intervalo de δ para processo Bom</strong>
+<p>Estratégia Grim Trigger: consumidor compra enquanto firma usar B; se firma usar R, consumidor nunca mais compra.</p>
+<div class="formula">
+Payoffs no caminho de equilíbrio (B, Compra): firma = 3, consumidor = 2.
+
+U_firma(seguir B) = 3/(1−δ)
+
+U_firma(desviar para R) = 8 + δ·0 + δ²·0 + ...
+                        = 8     [após desvio, consumidor nunca mais compra]
+
+Condição de não-desvio da firma:
+  3/(1−δ) ≥ 8
+  3 ≥ 8 − 8δ
+  8δ ≥ 5
+  <span class="destaque">δ ≥ 5/8</span>
+
+Verificação do consumidor:
+  U(comprar dado B) = 2 > 0 ✓
+  U(não comprar dado R) = 0 > −3 ✓
+  O consumidor nunca tem incentivo para desviar da estratégia.
+</div>
+<div class="caixa caixa-verde">
+  <strong>O processo Bom será usado como parte de um EPS para δ ∈ [5/8, 1).</strong>
+</div>
+</div>
+
+<div class="passo-lista">
+<strong>(d) Argumento formal sobre redução de preço para p = 5</strong>
+<p><strong>Novos payoffs com p = 5:</strong></p>
+<table>
+  <tr><th>Firma\Consumidor</th><th>Comprar</th><th>Não Comprar</th></tr>
+  <tr><td><strong>B</strong></td><td>0, 5</td><td>−5, 0</td></tr>
+  <tr><td><strong>R</strong></td><td>5, 0</td><td>0, 0</td></tr>
+</table>
+<div class="formula">
+Para a firma usar B no jogo infinito:
+  U(seguir B) = 0/(1−δ) = 0
+  U(desviar para R) = 5 + 0 = 5
+
+  Condição: 0 ≥ 5 → IMPOSSÍVEL para qualquer δ!
+</div>
+<div class="caixa caixa-amarelo">
+  <strong>Argumento da firma:</strong> com p = 5, o lucro com processo Bom é zero. A firma nunca tem incentivo para produzir com qualidade, independente do δ. Isso resulta em falha de mercado total: o consumidor nunca compra (pois a firma sempre usa R), e nenhuma transação ocorre. A redução de preço prejudica ambas as partes.<br><br>
+  <strong>Argumento dos consumidores:</strong> com p = 5 e qualidade garantida (B), o consumidor teria excedente de 10−5=5 (mais que os 2 com p=8). Se houvesse como garantir qualidade (por contrato, regulação, etc.), o preço menor seria melhor para o consumidor. O problema não é o preço, mas a falta de mecanismo de enforcement — o que o governo deveria prover ao invés de só regular o preço.
+</div>
+</div>
+</div>
+
+<!-- Q5 -->
+<div class="lista5-resp">
+<h3>Questão 5 — Divisão da pizza (Ultimatum Game)</h3>
+
+<div class="passo-lista">
+<strong>Estrutura do jogo</strong>
+<p>Jogador 1 propõe a divisão (x, 1−x), com x ∈ [0,1]. Jogador 2 aceita (A) ou rejeita (R).</p>
+<ul>
+  <li>Se A: payoffs (x, 1−x)</li>
+  <li>Se R: payoffs (0, 0)</li>
+</ul>
+</div>
+
+<div class="passo-lista">
+<strong>Resolução por Indução Retroativa</strong>
+<p><strong>Nó de J2 (último a agir):</strong></p>
+<ul>
+  <li>Se 1−x &gt; 0: J2 prefere aceitar (1−x &gt; 0)</li>
+  <li>Se 1−x = 0 (x = 1): J2 é indiferente. Por convenção (ou: pela regra de que J2 aceita em caso de indiferença), J2 aceita.</li>
+</ul>
+<p>Portanto, a estratégia de equilíbrio de J2 no EPS é: <strong>aceitar qualquer oferta (1−x) ≥ 0</strong>, ou seja, aceitar tudo.</p>
+
+<p><strong>Nó de J1 (sabendo que J2 aceita tudo):</strong></p>
+<p>J1 maximiza x sujeito a J2 aceitar. Como J2 aceita qualquer x ≤ 1, J1 propõe <strong>x = 1</strong> (fica com a pizza toda).</p>
+</div>
+
+<div class="passo-lista">
+<strong>EPS e justificativa</strong>
+<div class="caixa caixa-verde">
+  <strong>EPS único:</strong><br>
+  • Estratégia de J1: propor x = 1<br>
+  • Estratégia de J2: aceitar qualquer oferta x ∈ [0, 1]<br>
+  • Payoffs de equilíbrio: (1, 0) — J1 fica com a pizza toda, J2 recebe nada.<br><br>
+  <strong>Justificativa:</strong> pela indução retroativa, J2 sabe que se rejeitar recebe 0. Qualquer fatia, mesmo zero, é tão boa quanto rejeitar. Antecipando isso, J1 não deixa nada para J2. Este é o único perfil de estratégias que é EN em cada subjogo (o único subjogo próprio é o nó de J2).
+</div>
+<div class="aviso">
+  <strong>Atenção:</strong> o EPS do jogo do ultimato é (x=1, J2 aceita tudo). Existem outros EN (ex: J2 só aceita se receber pelo menos metade, e J1 propõe x=0.5), mas eles <em>não são EPS</em> porque a ameaça de J2 de "rejeitar se receber pouco" não é crível — na hora H, J2 prefere aceitar qualquer coisa a receber nada.
+</div>
+</div>
+</div>
+
+<!-- Q6 -->
+<div class="lista5-resp">
+<h3>Questão 6 — EPB: Prestadora e Contratante</h3>
+
+<div class="passo-lista">
+<strong>Estrutura do jogo</strong>
+<p>Payoffs (Prestadora, Contratante):</p>
+<div class="arvore">NATUREZA
+├── Confiável (prob. p)
+│   └── Prestadora: Oferecer (O) ou Não Oferecer (NO)
+│       └── [Se O] Contratante: Contratar (C) ou Não Contratar (NC)
+│           ├── C  → Prestadora = +1 ; Contratante = +2
+│           └── NC → Prestadora = −1 ; Contratante = 0
+│       └── [Se NO] → ambos = 0
+│
+└── Não-confiável (prob. 1−p)
+    └── Prestadora: O ou NO
+        └── [Se O] Contratante: C ou NC
+            ├── C  → Prestadora = +1 ; Contratante = −2
+            └── NC → Prestadora = −1 ; Contratante = 0
+        └── [Se NO] → ambos = 0</div>
+</div>
+
+<div class="passo-lista">
+<strong>Análise das estratégias da Prestadora</strong>
+<p>Independente do tipo, se a Contratante contratar (C), a Prestadora ganha +1 &gt; 0 (não oferecer). Se a Contratante não contratar (NC), a Prestadora perde −1 &lt; 0 (não oferecer = 0). Portanto:</p>
+<ul>
+  <li>Se a Contratante contratar: ambos os tipos preferem <strong>Oferecer</strong></li>
+  <li>Se a Contratante não contratar: ambos os tipos preferem <strong>Não Oferecer</strong></li>
+</ul>
+</div>
+
+<div class="passo-lista">
+<strong>Análise da Contratante ao receber uma oferta</strong>
+<p>Se recebe uma oferta, a Contratante usa a crença Pr(Confiável | oferta) para calcular o payoff esperado de contratar:</p>
+<div class="formula">
+E[payoff(Contratar)] = Pr(Conf | oferta) · 2 + Pr(Não-conf | oferta) · (−2)
+                     = p' · 2 + (1−p') · (−2)
+                     = 4p' − 2
+
+E[payoff(Não Contratar)] = 0
+
+Contratar é preferível se:  4p' − 2 > 0  →  p' > 1/2
+</div>
+</div>
+
+<div class="passo-lista">
+<strong>Encontrando o EPB — caso p &gt; 1/2</strong>
+<p><strong>Conjectura:</strong> equilíbrio pooling — ambos os tipos oferecem.</p>
+<ul>
+  <li>Regra de Bayes: Pr(Confiável | oferta) = p (a oferta não traz informação nova, pois ambos oferecem)</li>
+  <li>Como p &gt; 1/2 → 4p − 2 &gt; 0 → Contratante <strong>contrata</strong></li>
+  <li>Dado que Contratante contrata, ambos os tipos ganham +1 ao oferecer vs 0 ao não oferecer → ambos preferem oferecer ✓</li>
+</ul>
+<div class="caixa caixa-verde">
+  <strong>EPB para p &gt; 1/2:</strong> ambos os tipos oferecem; Contratante contrata.<br>
+  Crenças: Pr(Conf | oferta) = p.
+</div>
+</div>
+
+<div class="passo-lista">
+<strong>Encontrando o EPB — caso p &lt; 1/2</strong>
+<p><strong>Conjectura:</strong> equilíbrio pooling — nenhum tipo oferece.</p>
+<ul>
+  <li>Fora do caminho de equilíbrio (nenhum oferece, mas Contratante recebe oferta): Regra de Bayes não se aplica. Contratante pode assumir Pr(Conf | oferta) = p &lt; 1/2.</li>
+  <li>Dado p &lt; 1/2 → Contratante <strong>não contratar</strong> se receber oferta</li>
+  <li>Dado que Contratante não contrata, qualquer Prestadora que oferecer recebe −1 &lt; 0 → preferem não oferecer ✓</li>
+</ul>
+<div class="caixa caixa-verde">
+  <strong>EPB para p &lt; 1/2:</strong> nenhum tipo oferece; Contratante não contrataria se recebesse oferta.<br>
+  Resultado: nenhuma transação, payoffs (0, 0).
+</div>
+</div>
+
+<div class="passo-lista">
+<strong>Verificação: existe equilíbrio separador?</strong>
+<p><strong>Conjectura A:</strong> Confiável oferece, Não-confiável não oferece.</p>
+<ul>
+  <li>Crença: Pr(Conf | oferta) = 1 → Contratante contrata (payoff 2 &gt; 0) ✓</li>
+  <li>Não-confiável: desviar para oferecer daria +1 &gt; 0. <strong>Quer desviar! ✗</strong></li>
+  <li>→ Não é EPB.</li>
+</ul>
+<p><strong>Conjectura B:</strong> Não-confiável oferece, Confiável não oferece.</p>
+<ul>
+  <li>Crença: Pr(Conf | oferta) = 0 → Contratante não contrata (−2 &lt; 0) ✓</li>
+  <li>Não-confiável: Contratante não contrata, então Não-confiável perde −1. Prefere não oferecer. <strong>Quer desviar! ✗</strong></li>
+  <li>→ Não é EPB.</li>
+</ul>
+<div class="caixa caixa-amarelo">
+  <strong>Conclusão geral:</strong> não existe equilíbrio separador. Os únicos EPB são os dois pooling descritos acima, com a probabilidade p = 1/2 servindo como limiar crítico.
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ===================== GABARITOS DOS EXERCÍCIOS DOS TÓPICOS ===================== -->
+<div class="secao">
+<div class="card">
+<h2 class="titulo-secao">Gabarito — Exercícios dos Tópicos</h2>
+
+<div class="gabarito-bloco">
+<h4>Tópico 1 — Exercício Fácil</h4>
+<p><strong>(a)</strong> NA tabela: BR de J1: se J2 joga E → B (4&gt;3); se J2 joga F → B (1&gt;0). <strong>B domina A.</strong><br>
+BR de J2: se J1 joga A → E (3&gt;0); se J1 joga B → F (1&gt;0). Mas B domina para J1, então J2 joga F dado J1 joga B.<br>
+<strong>Dois EN: (A,E) com (3,3) e (B,F) com (1,1).</strong></p>
+<p><strong>(b)</strong> Como há dois EN, a repetição abre espaço para cooperação. Mas mesmo sem cooperação, qualquer sequência de EN é EPS.</p>
+<p><strong>(c)</strong> Sim! (A,E) pode ser sustentado no período 1. Estratégia: período 1 = (A,E); período 2 = (A,E) se cooperou, (B,F) se desviou. Verificação para J1: seguir = 3+3=6; desviar (jogando B) = 4+1=5. 6 &gt; 5 ✓. Simétrico para J2.</p>
+</div>
+
+<div class="gabarito-bloco">
+<h4>Tópico 1 — Exercícios Difíceis</h4>
+<p><strong>Exercício 1(a):</strong> BR de J1: B domina (8≥6, 5≥−1, 1≥−2). BR de J2: dada J1 joga B: max(0,−1,1)=1 → R. <strong>EN: (B,R) com (1,1) e (M,C) com (5,5).</strong></p>
+<p><strong>Exercício 1(b):</strong> Sim. Estratégia carrot-and-stick: (T,L) no período 1; (M,C) se cooperou, (B,R) se desviou. Verificação J1: seguir = 8+5=13; desviar (B,dado L) = 8+1=9 → erro, recalcular: (8 no período 1 = desviar para B, mas J2 joga L: payoff 8) + (1 no período 2, punição via (B,R)) = 9 &lt; 13 ✓. J2: seguir = 8+5=13; desviar (R, dado T joga T) = 10+1=11 &lt; 13 ✓.</p>
+<p><strong>Exercício 1(c):</strong> Condição J1: 8+δ·5 ≥ 8+δ·1 → 5δ ≥ 5δ → sempre? Não. Recalcule: desviar (B, dado L) = 8+δ·1; seguir (T,L) = 8+δ·5 → mesmos payoffs no período 1 (8=8)... Espera: desvio de J1 dado J2 joga L é B com payoff 8. Mas J1 também ganha 8 jogando T dado L (payoff = 8). Verificar: T,L dá J1=8; desviar para B dado L: J1=8 também! Então J1 é indiferente em período 1. Precisa verificar J2: seguir T=8, desviar para R dado T: J2 ganha 10. Então J2 quer desviar! Para T=2: 8+δ·5 vs 10+δ·1 → 5δ−δ &gt; 10−8 → 4δ &gt; 2 → δ &gt; 1/2.</p>
+</div>
+
+<div class="gabarito-bloco">
+<h4>Tópico 2 — Exercício Fácil (Dilema dos Prisioneiros)</h4>
+<div class="formula">
+Cooperar: payoff = 3/(1−δ)
+Desviar: 5 + δ·0/(1−δ) = 5
+Condição: 3/(1−δ) ≥ 5 → 3 ≥ 5−5δ → δ ≥ 2/5 = 0,4
+</div>
+</div>
+
+<div class="gabarito-bloco">
+<h4>Tópico 3 — Exercício Fácil (Ultimato)</h4>
+<p><strong>(a)</strong> J2 aceita qualquer x ≤ 1 (aceita se 1−x ≥ 0).<br>
+<strong>(b)</strong> J1 propõe x=1 (fica com tudo).<br>
+<strong>(c)</strong> (0.5, 0.5) poderia ser sustentada como EN se J2 ameaçasse rejeitar qualquer oferta &lt; 0.5 — mas essa ameaça não é crível (na hora H, J2 prefere 0.3 a 0). O EPS único é x=1.</p>
+</div>
+
+<div class="gabarito-bloco">
+<h4>Tópico 4 — Exercício Fácil (EPB básico)</h4>
+<p><strong>(a)</strong> E[Comprar] = 0,7·3 + 0,3·(−2) = 2,1 − 0,6 = 1,5<br>
+<strong>(b)</strong> Sim, compraria (1,5 &gt; 0).<br>
+<strong>(c)</strong> Pela Regra de Bayes: se apenas Bom sinaliza: Pr(Bom | sinal) = 1. Se vê o sinal, crença = certeza de ser Bom.</p>
+</div>
+
+</div>
+</div>
+
+<!-- ===================== COLA RÁPIDA ===================== -->
+<div class="secao" id="cola">
+<div class="cola">
+<h3>Cola Rápida — Fórmulas e Regras Principais</h3>
+
+<div class="grid2">
+<div>
+<p><strong>Payoff jogo infinito (payoff constante k):</strong><br>
+<code>U = k / (1 − δ)</code></p>
+
+<p><strong>δ mínimo — Grim Trigger (genérico):</strong><br>
+<code>δ ≥ (dev − coop) / (dev − EN)</code></p>
+
+<p><strong>δ mínimo — carrot-and-stick (T=2 finito):</strong><br>
+<code>coop_P1 + δ·EN_bom ≥ dev_P1 + δ·EN_ruim</code><br>
+<code>δ ≥ (dev − coop) / (EN_bom − EN_ruim)</code></p>
+
+<p><strong>Punição T períodos:</strong><br>
+<code>U(dev) = dev + EN·δ(1−δᵀ)/(1−δ) + coop·δᵀ⁺¹/(1−δ)</code></p>
+
+<p><strong>Ultimato (1 período):</strong><br>
+<code>J1 fica com 1; J2 aceita tudo</code></p>
+</div>
+<div>
+<p><strong>Barganha T=2 (J1 primeiro):</strong><br>
+<code>J1 propõe (1−δ₂, δ₂); J2 aceita</code></p>
+
+<p><strong>Barganha T→∞ (δ igual):</strong><br>
+<code>J1 recebe 1/(1+δ)</code><br>
+<code>J2 recebe δ/(1+δ)</code></p>
+
+<p><strong>Regra de Bayes:</strong><br>
+<code>Pr(A|X) = Pr(X|A)·Pr(A) / [Pr(X|A)·Pr(A) + Pr(X|B)·Pr(B)]</code></p>
+
+<p><strong>Contratante contrata se:</strong><br>
+<code>p·payoff_bom + (1−p)·payoff_ruim ≥ 0</code></p>
+
+<p><strong>Limiar crítico (Questão 6):</strong><br>
+<code>p > 1/2 → contrata (pooling com oferta)</code><br>
+<code>p < 1/2 → não contrata (pooling sem oferta)</code></p>
+</div>
+</div>
+
+<hr style="border-color: #475569; margin: 1.5rem 0;">
+<h3 style="color: #fbbf24; margin-bottom: 0.8rem;">Resultados-chave para decorar</h3>
+<ul style="list-style: none; padding: 0;">
+  <li class="cola-item">• Jogo finito, 1 EN no base → <code>único EPS = jogar EN em todo período</code></li>
+  <li class="cola-item">• Jogo finito, 2+ EN no base → <code>pode ter EPS com cooperação usando carrot-and-stick</code></li>
+  <li class="cola-item">• Jogo infinito + Grim Trigger → <code>δ ≥ ganho do desvio / custo do desvio</code></li>
+  <li class="cola-item">• Punição mais longa T → <code>δ mínimo menor</code> (mais fácil sustentar)</li>
+  <li class="cola-item">• Ultimato → <code>quem propõe fica com tudo</code></li>
+  <li class="cola-item">• EPB pooling: <code>crença = prior p</code>; separador: <code>crença atualizada via Bayes</code></li>
+  <li class="cola-item">• Desvio nunca acontece em EPS → <code>acordo na 1ª rodada sempre (barganha)</code></li>
+</ul>
+</div>
+</div>
+
+<div style="text-align:center; padding: 2rem; color: #6b7280; font-size: 0.85rem;">
+  Guia gerado para Micro III — Lista 5 | Insper 2026/S1 | Prof. Isabela Brandão Furtado
+</div>
+
+</body>
+</html>

@@ -1,0 +1,331 @@
+Microeconomia III
+Aula 20
+Jogos (infinitamente) repetidos
+Insper.edu.br
+Isabela Brandão Furtado
+Objetivos de aprendizagem
+• Apresentar conceito de jogos infinitamente repetidos
+• Obter o SPE e discutir algumas estratégias
+Logo Insper
+2
+Retomando aula passada...
+Você tem um colega de quarto que irão morar juntos por apenas duas noites.
+Em cada noite, vocês decidem simultaneamente:
+Cozinhar (C): exige esforço, é mais barato e melhor
+Pedir delivery (D): mais fácil, mais caro e comida não fica tão boa
+Se apenas um cozinhar, o outro pode se aproveitar da comida boa sem
+contribuir. Os payoffs representam bem-estar (quanto maior, melhor).
+Qual estratégia sustenta um equilíbrio perfeito em subjogos?
+Cozinhar Delivery
+Cozinhar 2,2 -1,3
+Delivery 3, -1 0,0
+Logo Insper
+3
+Conclusão:
+Qual estratégia sustenta um equilíbrio perfeito em subjogos?
+Cozinhar Delivery
+Cozinhar 2,2 -1,3
+Delivery 3, -1 0,0
+Em jogos finitamente (jogado T vezes) repetidos com apenas um Equilíbrio de
+Nash no jogo base, há apenas um único equilíbrio perfeito-em-subjogos: os
+jogadores jogam o Equilíbrio de Nash em todos os períodos independente da
+história.
+A mesma lógica se aplica para qualquer T finito.
+Efeito fim-de-jogo “se propaga” e incentiuos para cooperação não são
+possíueis.
+Logo Insper
+4
+Retomando aula passada...
+Você tem um colega de quarto que irão morar juntos por apenas duas noites.
+Em cada noite, vocês decidem simultaneamente:
+Cozinhar rápido (CR): exige pouco esforço, e a comida dá apenas para o jantar.
+Cozinhar muito (CM): exige muito esforço, e a comida dá para almoçar no dia seguinte
+Pedir delivery (D): mais fácil, mais caro e comida não fica tão boa
+Os payoffs representam bem-estar (quanto maior, melhor).
+Na residência onde vocês irão morar é uma boa prática que os colegas devem cozinhar
+muito na primeira noite e depois devem cozinhar rápido na segunda noite. Caso alguém
+decida não cozinhar muito na primeira noite, na segunda noite deve-se pedir delivery. Essa
+estratégia é um equilíbrio perfeito em subjogos? Há desvios lucrativos?
+Delivery Cozinhar Cozinhar
+Muito rápido
+Delivery 1,1 5,0 1,0
+Cozinhar Muito 0,5 4,4 0,0
+Cozinhar rápido 0,1 0,0 3,3 Logo Insper
+5
+Retomando aula passada...
+Na ótica do jogador 1, mas como jogo é simétrico uale o mesmo pra o jogador 2
+Payoff de seguir a
+estratégia:
+T=1
+T=2
+Total
+Delivery Cozinhar Cozinhar
+Muito rápido
+Delivery 1,1 5,0 1,0
+Cozinhar Muito 0,5 4,4 0,0
+Cozinhar rápido 0,1 0,0 3,3
+Logo Insper
+6
+Retomando aula passada...
+Na ótica do jogador 1, mas como jogo é simétrico uale o mesmo pra o jogador 2
+Payoff de seguir a
+estratégia:
+T=1
+T=2 𝑈 (𝐶𝑅, 𝐶𝑅) = 3
+1
+Total
+Deliuery Cozinhar Cozinhar
+Muito rápido
+Em T=2, dado que
+Deliuery 1,1 5,0 1,0 J2 escolhe CR,
+melhor é CR
+Cozinhar Muito 0,5 4,4 0,0
+também.
+Cozinhar rápido 0,1 0,0 3,3
+Logo Insper
+7
+Retomando aula passada...
+Na ótica do jogador 1, mas como jogo é simétrico uale o mesmo pra o jogador 2
+Payoff de seguir a Payoff se desuia
+estratégia: em T=1: Em T=1, dado que
+J2 escolhe M, tem
+incentivo para
+T=1 𝑈 (𝐶𝑀, 𝐶𝑀) = 4 𝑈 (𝐷, 𝐶𝑀) = 5
+1 1
+desviar?
+T=2 𝑈 (𝐶𝑅, 𝐶𝑅) = 3 𝑈 (𝐷, 𝐷) = 1
+1 1
+Se jogador 1 mantém
+Total 𝑈 (𝑡𝑜𝑡𝑎𝑙) = 7 𝑈 (𝑡𝑜𝑡𝑎𝑙) = 6
+1 1
+estratégia, joga M
+Deliuery Cozinhar Cozinhar
+Se jogador 1 desvia,
+Muito rápido
+joga D
+Deliuery 1,1 5,0 1,0
+Cozinhar Muito 0,5 4,4 0,0
+Cozinhar rápido 0,1 0,0 3,3
+Logo Insper
+8
+Retomando aula passada...
+Na ótica do jogador 1, mas como jogo é simétrico uale o mesmo pra o jogador 2
+Payoff de seguir a Payoff se desuia
+estratégia: em T=1: Em T=1, dado que
+J2 escolhe M, tem
+incentivo para
+T=1 𝑈 (𝐶𝑀, 𝐶𝑀) = 4 𝑈 (𝐷, 𝐶𝑀) = 5
+1 1
+desviar?
+Não há desvio T=2 𝑈 (𝐶𝑅, 𝐶𝑅) = 3 𝑈 (𝐷, 𝐷) = 1
+1 1
+lucrativo, logo Se jogador 1 mantém
+Total 𝑈 (𝑡𝑜𝑡𝑎𝑙) = 7 𝑈 (𝑡𝑜𝑡𝑎𝑙) = 6
+1 1
+é um SPE! estratégia, joga M
+Delivery Cozinhar Cozinhar
+Se jogador 1 desvia,
+Muito rápido
+joga D
+Delivery 1,1 5,0 1,0
+Mas se jogador 1
+Cozinhar Muito 0,5 4,4 0,0
+escolhe D em T=1
+Cozinhar rápido 0,1 0,0 3,3 jogador 2 escolhe D
+em T=2
+Logo Insper
+9
+Conclusão:
+Podem haver SPE que sustentam a cooperação?
+Delivery Cozinhar Cozinhar
+Muito rápido
+Delivery 1,1 5,0 1,0
+Cozinhar Muito 0,5 4,4 0,0
+Cozinhar rápido 0,1 0,0 3,3
+Em jogos finitamente (jogado T vezes) repetidos com mais de um Equilíbrio de
+Nash no jogo base, pode haver um equilíbrio perfeito em subjogos em que a
+cooperação é sustentada e se joga o NE com maior payoff na última rodada.
+Mas caso alguém desvie da cooperação, o jogador é punido jogando-se NE com
+pior payoff até o final do jogo
+Logo Insper
+10
+Jogos infinitamente
+repetidos
+Incerteza sobre quando será o fim
+Jogos infinitamente repetidos são, na verdade, para representar a incerteza sobre quando
+se dará o fim do jogo.
+Precisamos inserir um fator de desconto do payoff futuro.
+1
+=
+Taxa de desconto (r): taxa de juros
+1+ r
+Pode ser interpretado como a probabilidade de um jogo continuar sendo repetido
+Se fator é grande, há muita probabilidade do jogo continuar, na próxima rodada
+Também representa a paciência dos jogadores.
+• 𝛿 grande indica jogadores pacientes, que valorizam o futuro.
+• 𝛿 pequeno indica que os jogadores valorizam pouco o futuro, são por tanto curto-
+prazistas
+Analiticamente fundamental para garantir a conuergência da soma dos payoffs
+Logo Insper
+12
+Payoff
+Dado o fator de desconto ( 0 < δ < 1 ), o valor presente de uma
+sequência finita de payoffs para o jogador 𝑖 é:
+∞
+1 2 2 3 𝑡−1 𝑡
+𝑢 = 𝑢 + 𝛿𝑢 + 𝛿 𝑢 + ⋯ = ෍ 𝛿 𝑢
+𝑖 𝑖 𝑖 𝑖 𝑖
+𝑡=1
+Se um jogador recebe um payoff k em todo período, o seu payoff no
+jogo repetido é:
+𝑘
+𝑘 + 𝛿𝑘 + 𝛿2𝑘 + 𝛿3𝑘 +···=
+1 − 𝛿
+Logo Insper
+13
+Payoff médio
+Podemos definir o payoff médio de um jogo como sendo:
+∞
+1 2 2 3 𝑡−1 𝑡
+(1 − δ) 𝑢 = 𝑢 + 𝛿𝑢 + 𝛿 𝑢 + ⋯ = (1 − δ) ෍ 𝛿 𝑢
+𝑖 𝑖 𝑖 𝑖 𝑖
+𝑡=1
+𝑘
+(1 − δ)(𝑘 + 𝛿𝑘 + 𝛿2𝑘 + 𝛿3𝑘 +···) = (1 − δ) = 𝑘
+1 − 𝛿
+Logo Insper
+14
+Equilíbrio Perfeito em Subjogos
+Em um jogo infinitamente repetido (𝐺 𝛿 ), um perfil de estratégias puras
+∗ ∗ ∗
+𝑠 ⋅ 𝑠 ⋅ … 𝑠 ⋅ ,onde 𝑠 : 𝐻 → 𝑆 para todo 𝑖 ∈ 𝑁, é um equilíbrio
+1 2 𝑛 𝑖 𝑖
+perfeito em subjogos se para qualquer história do jogo ℎ ,o jogo de
+𝑡
+∗ ∗ ∗
+continuação determinado por 𝑠 ⋅ 𝑠 ⋅ … 𝑠 ⋅ constitui um equilíbrio
+1 2 𝑛
+de Nash.
+Interpretação:
+Para verificar que um perfil de estratégias é um SPE, basta garantir que
+nenhum jogador tenha um desvio unilateral lucrativo em um único
+período, em qualquer ponto do jogo.
+Logo Insper
+15
+One-Stage Deviation Principle
+Princípio dos desvios de uma instância (PDUI) estabelece que:
+Um perfil de estratégias é um SPE se nenhum jogador ganha ao desviar em
+qualquer história individual.
+Isso simplifica bastante a verificação de equilíbrios — em vez de considerar
+todos os possíveis desvios futuros, verificamos apenas desvios de um único
+período.
+Implicação principal: mesmo havendo infinitas histórias, a condição de
+equilíbrio se reduz a verificações locais (em um único estágio).
+Interpretação: para verificar que um perfil de estratégias é um SPE, basta
+garantir que nenhum jogador tenha um desvio unilateral lucrativo em um único
+período, em qualquer ponto do jogo.
+Logo Insper
+16
+Voltando ao jogo...
+Você tem um colega de quarto que irão morar juntos por tempo indeterminado.
+Em cada período o jogo, há 90% de chances do jogo continuar.
+Em cada noite, vocês decidem simultaneamente:
+Cozinhar (C): exige esforço, é mais barato e melhor
+Pedir delivery (D): mais fácil, mais caro e comida não fica tão boa
+Se apenas um cozinhar, o outro pode se aproveitar da comida boa sem
+contribuir. Os payoffs representam bem-estar (quanto maior, melhor).
+Existe algum perfil de estratégias em que cooperar pode ser um equilíbrio
+perfeito em subjogos?
+Cozinhar Delivery
+Cozinhar 2,2 -1,3
+Delivery 3, -1 0,0
+Logo Insper
+17
+Voltando ao jogo...
+Você tem um colega de quarto que irão morar juntos por tempo indeterminado.
+Em cada período o jogo, há 10% de chances do jogo continuar.
+Em cada noite, vocês decidem simultaneamente:
+Cozinhar (C): exige esforço, é mais barato e melhor
+Pedir delivery (D): mais fácil, mais caro e comida não fica tão boa
+Se apenas um cozinhar, o outro pode se aproveitar da comida boa sem
+contribuir. Os payoffs representam bem-estar (quanto maior, melhor).
+Existe algum perfil de estratégias em que cooperar pode ser um equilíbrio
+perfeito em subjogos?
+Cozinhar Delivery
+Cozinhar 2,2 -1,3
+Delivery 3, -1 0,0
+Logo Insper
+18
+Voltando ao jogo...
+Logo Insper
+19
+Aplicando o princípio de desvio em uma instância
+𝑢(𝑠𝑒𝑔𝑢𝑖𝑟 𝑐𝑜𝑜𝑝𝑒𝑟𝑎çã𝑜) ≥ 𝑢(𝑑𝑒𝑠𝑣𝑖𝑜)
+2 3 2 3
+2 + 𝛿2 + 𝛿 2 + 𝛿 2 + ⋯ ≥ 3 + 𝛿0 + 𝛿 0 + 𝛿 0
+2
+≥ 3 + 0
+1 + δ
+2 ≥ 3 1 + 𝛿
+2 ≥ 3 + 3δ
+δ ≥ 1/3
+Logo Insper
+20
+Dilema dos prisioneiros: grimm trigger vs tit-for-tat
+• Grim trigger é bastante punitivo: se desvia, punição para sempre
+• Podemos sustentar uma estratégia mais ”amigável”como SPE?
+Logo Insper
+21
+Dilema dos prisioneiros: tit-for-tat
+Logo Insper
+22
+Dilema dos prisioneiros: tit-for-tat
+Vamos confirmar se há incentivos para desviar da cooperação:
+𝑢(seguir cooperação) ≥ 𝑢(desvio)
+2 3 2 3 4
+2 + 𝛿2 + 𝛿 2 + 𝛿 2 + ⋯ ≥ 3 − 1𝛿 + 3𝛿 − 1𝛿 + 3𝛿 +. . .
+2
+2 4 2 4
+≥ (3 + 3𝛿 + 3𝛿 + ⋯) − δ(1 + 𝛿 + 𝛿 …)
+1 − 𝛿
+2 3 𝛿
+≥ −
+1 − 𝛿 1 − 𝛿2 1 − 𝛿2
+2 3 − 𝛿
+≥
+1 − 𝛿 1 − 𝛿 1 + 𝛿
+3 − 𝛿
+2 ≥
+1 + 𝛿
+2 + 2𝛿 ≥ 3 − 𝛿
+1
+𝛿 ≥
+3
+Logo Insper
+23
+Dilema dos prisioneiros: tit-for-tat
+Vamos confirmar se há incentivos para seguir estratégia:
+𝑢(seguir estratégia) ≥ 𝑢(voltar cooperação)
+2 3 4 2 3
+3 − 1𝛿 + 3𝛿 − 1𝛿 + 3𝛿 +. . . ≥ 2 + 𝛿2 + 𝛿 2 + 𝛿 2 + ⋯
+3 − 𝛿 2
+≥
+1 + 𝛿 1 − 𝛿
+1
+𝛿 ≤
+3
+Logo Insper
+24
+Dilema dos prisioneiros: tit-for-tat
+• Para ter incentivos a continuar cooperando no caminho do
+equilíbrio: 𝛿 ≥ 1/3
+• Para ter incentivos a não voltar a cooperar se o oponente
+traiu (ou seja, off equilibrium path): 𝛿 ≤ 1/3
+• Concluímos que tit-for-tat não é EPS sempre que 𝛿 ≠ 1/3
+Logo Insper
+25
+Próxima Aula
+Barganha e Quiz 3
+Dica de entretenimento: jogo “The Evolution of Trust”
+Logo Insper
+26

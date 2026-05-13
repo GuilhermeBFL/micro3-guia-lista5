@@ -1,0 +1,227 @@
+Microeconomia III
+Aula 22
+Jogos de informação incompleta
+Insper.edu.br
+Isabela Brandão Furtado
+O jogo da subcontratação: responsabilidade social
+▪ Considere a relação comercial entre duas empresas
+▪ A empresa multinacional de artigos esportivos de um lado
+▪ A empresa potencial fornecedora do outro lado
+▪ A multinacional irá decidir se subcontrata o fornecedor ou produz ela mesma
+▪ A fornecedora pode agir com responsabilidade social ou não
+▪ Ser responsável gera maior custo, mas melhora a reputação da multinacional
+▪ Ser irresponsável aumenta os lucros, mas piora a reputação da multinacional
+▪ O que observamos na prática quanto a essa situação?
+▪ As recompensas dos jogadores são de conhecimento comum?
+▪ Não. Esse jogo é um jogo de informação incompleta
+Logo Insper
+2
+O jogo da subcontratação: responsabilidade social
+▪ Considere a interação estratégica com o fornecedor responsável socialmente
+Multinacional
+Contrata Não contrata
+Fornecedor Responsável
+Age responsavelmente 2, 2 0, -1
+Age irresponsavelmente -1, -2 -1, 0
+▪ Qual é o equilíbrio de Nash?
+▪ (Age responsavelmente, Contrata)
+▪ O que a multinacional deve fazer nesse caso?
+▪ Dado que o fornecedor irá agir responsavelmente, ela deve contratá-lo
+Logo Insper
+3
+O jogo da subcontratação: responsabilidade social
+▪ Considere a interação estratégica com o fornecedor irresponsável socialmente
+Multinacional
+Contrata Não contrata
+Fornecedor Irresponsável
+Age responsavelmente -1, 2 0, -1
+Age irresponsavelmente 2, -2 1, 0
+▪ Qual é o equilíbrio de Nash?
+▪ (Age irresponsavelmente, Não contrata)
+▪ O que a multinacional deve fazer nesse caso?
+▪ Dado que o fornecedor irá agir irresponsavelmente, ela não deve contratá-lo
+Logo Insper
+4
+Jogo de informação incompleta
+Jogo de
+Jogo no qual as recompensas dos jogadores não são de
+informação
+incompleta conhecimento comum
+Os tipos dos jogadores importa
+A natureza será um pseudojogador
+As recompensas são definidas através das características (tipos) dos jogadores
+O pseudojogador definirá a característica do jogador utilizando probabilidades
+Logo Insper
+5
+Jogos Bayesianos
+Um jogo Bayesiano consiste em:
+• 𝐼 = {1, . . . , 𝑛}, o conjunto de jogadores,
+• 𝐴 , o conjunto de ações do jogador 𝑖, 𝑖 ∈ 𝐼,
+𝑖
+• Θ , o conjunto de tipos do jogador 𝑖, 𝑖 ∈ 𝐼,
+𝑖
+• 𝑃 ∈ ∆(Θ), a distribuição conjunta de tipos dos jogadores,
+• 𝑢𝑖 ∶ 𝐴 × Θ → 𝑅, a função payoff do jogador 𝑖, 𝑖 ∈ 𝐼
+Logo Insper
+6
+Jogos Bayesianos
+Timing:
+1. “Natureza” determina o perfil de tipos (𝜃 , . . . , 𝜃 ) de acordo
+1 𝑛
+com a distribuição 𝑃
+2. Cada jogador 𝑖 é informado da realização do seu tipo 𝜃
+𝑖
+privadamente
+3. Simultaneamente, cada um dos jogadores escolhe uma
+ação no seu conjunto de informação
+Logo Insper
+7
+Estratégia
+Uma estratégia (pura) para o jogador 𝑖 é uma função 𝑠 : Θ → 𝐴 .
+𝑖 𝑖 𝑖
+Em palavras, uma estratégia especifica que ação cada tipo de
+cada jogador irá tomar
+Logo Insper
+8
+Payoff esperado
+Suponha que cada Θ é um conjunto discreto. Seja 𝑠 um perfil de estratégias
+𝑖 𝑗
+para os jogadores diferentes de i.
+O payoff esperado de cada tipo 𝜃 ∈ Θ quando ele escolhe uma ação 𝑎 ∈
+𝑖 𝑖 𝑖
+𝐴 e os outros jogadores escolhem suas ações de acordo com o perfil de
+𝑖
+estratégias 𝑠 é:
+𝑗
+𝑈 𝑎 , 𝑠 , 𝜃 = ෍ 𝑢 𝑎 , 𝑠 𝜃 , 𝜃 , 𝜃 𝑃 𝜃 𝜃 )
+𝑖 𝑖 𝑗 𝑖 𝑖 𝑖 𝑗 𝑗 𝑖 𝑗 𝑗 𝑖
+𝜃 ∈Θ
+𝑗 𝑗
+onde 𝑃(𝜃 |𝜃 ) é a probabilidade condicional de 𝜃 dado 𝜃 :
+𝑗 𝑖 𝑗 𝑖
+𝑃(𝜃 , 𝜃 ) 𝑃(𝜃 , 𝜃 )
+𝑖 𝑗 𝑖 𝑗
+𝑃 𝜃 𝜃 ) = = .
+𝑗 𝑖
+𝑃(𝜃 ) σ 𝑃(𝜃 𝑖 , 𝜃′ )
+𝑖 ′ 𝑖 𝑗
+𝜃 Logo Insper
+𝑗∈Θ
+𝑗
+9
+Equilíbrio
+Logo Insper
+10
+O jogo da subcontratação: responsabilidade social
+▪ Podemos transformar o jogo em informação incompleta, obtendo
+Contrata
+(2, 2)
+Multinacional
+Age resp.
+A probabilidade atribuída
+(0, -1)
+Não contrata
+Fornecedor Multinacional Contrata à Natureza é de
+(-1, -2)
+Responsável conhecimento comum
+Age irresp.
+(p)
+(-1, 0)
+Não contrata (crença prévia comum)
+Natureza Contrata
+(-1, 2)
+Multinacional
+Irresponsável
+Age resp.
+(1 – p) (0, -1)
+Não contrata
+Fornecedor Multinacional
+Contrata
+(2, -2)
+Age irresp.
+(1, 0)
+Não contrata
+Logo Insper
+11
+O jogo da subcontratação: responsabilidade social
+▪ Dessa forma, teremos o seguinte conjunto de estratégias
+▪ Multinacional
+▪ {Contrata, Não contrata}
+▪ Fornecedora
+▪ {Age responsavelmente, Age responsavelmente}
+▪ {Age responsavelmente, Age irresponsavelmente}
+▪ {Age irresponsavelmente, Age responsavelmente}
+▪ {Age irresponsavelmente, Age irresponsavelmente}
+▪ Assim, podemos escrever o jogo na forma normal
+▪ Vamos verificar primeiro a recompensa do fornecedor
+▪ Em seguida, verificaremos a recompensa esperada da multinacional
+Logo Insper
+12
+O jogo da subcontratação: responsabilidade social
+▪ Teremos, portanto, as seguintes recompensas para o fornecedor
+Multinacional
+Contrata Não contrata
+Fornecedor
+AR, AR 3p – 1 0
+AR, AI 2 1 – p
+AI, AR –1 –p
+AI, AI –3p + 2 –2p + 1
+▪ Note que as recompensas são os valores esperados utilizando a probabilidade p
+▪ Quais seriam as recompensas da multinacional?
+Logo Insper
+13
+O jogo da subcontratação: responsabilidade social
+▪ Para a multinacional, teríamos
+Multinacional
+Contrata Não contrata
+Fornecedor
+AR, AR 2 –1
+AR, AI 4p – 2 –p
+AI, AR –4p + 2 p – 1
+AI, AI –2 0
+▪ Como representar então o jogo na forma estratégica?
+Logo Insper
+14
+O jogo da subcontratação: responsabilidade social
+▪ O jogo na forma estratégica seria representado conforme abaixo
+Multinacional
+Contrata Não contrata
+Fornecedor
+AR, AR (3p – 1), 2 0, –1
+AR, AI 2, (4p – 2) (1 – p), –p
+AI, AR –1, (–4p + 2) –p, (p – 1)
+AI, AI (–3p + 2), –2 (–2p + 1), 0
+▪ Chamaremos tal representação de forma estratégica bayesiana
+▪ Chamaremos tal jogo de jogo bayesiano simultâneo
+Logo Insper
+15
+O jogo da subcontratação: responsabilidade social
+▪ Adotando p = ½ (ou seja, não há informação quanto ao tipo de fornecedor), temos
+Multinacional
+Fornecedor Contrata Não contrata
+AR, AR ½, 2 0, -1
+AR, AI 2, 0 ½, -½
+AI, AR -1, 0 -½, -½
+AI, AI ½, -2 0, 0
+▪ Qual é o equilíbrio de Nash desse jogo bayesiano simultâneo?
+▪ {(AR, AI), Contrata}: a multinacional contratará a fornecedora
+▪ Chamaremos tal equilíbrio de equilíbrio de Nash bayesiano
+Logo Insper
+16
+O jogo da subcontratação: responsabilidade social
+▪ Considere novamente o jogo bayesiano simultâneo abaixo
+Multinacional
+Contrata Não contrata
+Fornecedor
+AR, AR (3p – 1), 2 0, –1
+AR, AI 2, (4p – 2) (1 – p), –p
+AI, AR –1, (–4p + 2) –p, (p – 1)
+AI, AI (–3p + 2), –2 (–2p + 1), 0
+▪ Qual é o valor mínimo de p para que a multinacional contrate a fornecedora?
+▪ p > 0,4
+Logo Insper
+17
+Próxima aula
+Mais jogos bayesianos
+Logo Insper
+19

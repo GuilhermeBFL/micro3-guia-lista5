@@ -1,0 +1,188 @@
+Microeconomia III
+Aula 19
+Jogos repetidos
+Insper.edu.br
+Isabela Brandão Furtado
+Objetivos de aprendizagem
+• Apresentar conceito de jogos repetidos
+• Obter o SPE quando o jogo base com um único NE
+• Obter o SPE quando o jogo base tem mais de um NE
+Logo Insper
+2
+Jogos Repetidos
+A análise de jogos repetidos provê insights sobre diversos
+fenômenos sociais
+• A maior parte das interações entre pessoas é repetida e não contratada
+• Interações entre nações ocorre sobretudo por preocupações de
+reciprocidade ou medo de retaliação.
+• Compramos produtos sempre da mesma marca, porque acreditamos que
+uma empresa desenvolveu boa reputação
+A promessa de recompensas futuras ou a ameaça de punições
+pode gerar incentivos para o bom comportamento hoje.
+Logo Insper
+3
+Vamos jogar!
+Estão lembrados do jogo dos pontos? Vamos jogá-lo mais
+uma vez!
+Vocês confiam uns nos outros? (Sim ou Não?)
+Todos devem responder.
+Eu vou selecionar aleatoriamente dois alunos para parear nesse
+jogo que vale pontos simbólicos na PF. Regras:
+Esse jogo será jogado 2 vezes. (Vocês podem pensar na jogada
+no começo do semestre e na jogada de hoje). Suponha que o
+resultado do jogo seja público após cada uma das rodadas. O
+payoff final é a soma dos payoffs recebidos em cada período. O
+que você irá escolher?
+Logo Insper
+4
+Dilema dos Prisioneiros
+Logo Insper
+7
+Dilema dos Prisioneiros, T=2
+Como representar este jogo na forma extensiva?
+C
+DD
+c c d
+d
+C D C D C D C D
+c c c c c c c
+d d d d d d d c d
+Logo Insper
+8
+Dilema dos Prisioneiros, T=2
+Como representar este jogo na forma extensiva?
+C
+DD
+c c d
+d
+C D C D C D C D
+c c c c c c c
+d d d d d d d c d
+2+2 2-1 2+3 2+0 -1+2 -1-1 -1+3 -1+0 3+2 3-1 3+3 3+0 0+2 0-1 0+3 0+0
+2+2 2+3 2-1 2+0 3+2 3+3 3-1 3+0 -1+2 -1+3 -1-1 -1+0 0+2 0+3 0 -1 0+0
+Logo Insper
+9
+Dilema dos Prisioneiros, T=2
+Como representar este jogo na forma extensiva?
+C
+DD
+c c d
+d
+C D C D C D C D
+c c c c c c c
+d d d d d d d c d
+2+2 2-1 2+3 2+0 -1+2 -1-1 -1+3 -1+0 3+2 3-1 3+3 3+0 0+2 0-1 0+3 0+0
+2+2 2+3 2-1 2+0 3+2 3+3 3-1 3+0 -1+2 -1+3 -1-1 -1+0 0+2 0+3 0 -1 0+0
+Logo Insper
+10
+Dilema dos Prisioneiros, T=2
+Como representar este jogo na forma normal?
+Definição: uma estratégia pura para o jogador 𝑖 é o plano
+contingente....
+1 2 2 2 2
+𝑠 = (𝑠 , 𝑠 𝐶𝑐 , 𝑠 𝐶𝑑 , 𝑠 𝐷𝑐 , 𝑠 𝐷𝑑 )
+𝑖 𝑖 𝑖 𝑖 𝑖 𝑖
+....que especifica o que o jogador irá fazer em cada rodada dada a
+história do jogo
+Um pouquinho de notação...
+ℎ = a história de outcomes que aconteceram até o período 𝑡
+𝑡−1
+1
+𝐻 = {𝐶𝑐, 𝐶𝑑, 𝐷𝑐, 𝐷𝑑}
+0
+𝐻 = {∅}
+Logo Insper
+11
+Dilema dos Prisioneiros, T=2
+Como representar este jogo na forma normal?
+Definição: uma estratégia pura para o jogador 𝑖 é o plano
+contingente....
+1 2 2 2 2
+𝑠 = (𝑠 , 𝑠 𝐶𝑐 , 𝑠 𝐶𝑑 , 𝑠 𝐷𝑐 , 𝑠 𝐷𝑑 )
+𝑖 𝑖 𝑖 𝑖 𝑖 𝑖
+....que especifica o que o jogador irá fazer em cada rodada dada a
+história do jogo
+Um pouquinho de notação...
+𝑡
+ℎ = a história de outcomes que aconteceram até o período 𝑡
+2 2
+ℎ ∈ 𝐻 = {𝐶𝑐, 𝐶𝑑, 𝐷𝑐, 𝐷𝑑}
+1
+𝐻 = {∅}
+Logo Insper
+12
+Dilema dos Prisioneiros, T=2
+Como representar este jogo na forma normal?
+Definição: uma estratégia pura para o jogador 𝑖 é o plano
+contingente....
+Não vamos focar em como escrever estratégias formalmente
+1 2 2 2 2
+𝑠 = (𝑠 , 𝑠 𝐶𝑐 , 𝑠 𝐶𝑑 , 𝑠 𝐷𝑐 , 𝑠 𝐷𝑑 )
+para jogo𝑖s repeti𝑖dos𝑖, o conjun𝑖 to de es𝑖tratégias𝑖 cresce muito
+rapidamente para cada período adicional de jogo.
+....que especifica o que o jogador irá fazer em cada rodada dada a
+história do jogo
+Importante saber a definição de história, ou seja, a lista de
+todas as jogadas que aconteceram até aquela rodada em
+Um pouquinho de notação... questão.
+𝑡
+ℎ = a história de outcomes que aconteceram até o período 𝑡
+2 2
+ℎ ∈ 𝐻 = {𝐶𝑐, 𝐶𝑑, 𝐷𝑐, 𝐷𝑑}
+1
+𝐻 = {∅}
+Logo Insper
+13
+Dilema dos Prisioneiros, T períodos
+Como representar este jogo na forma normal?
+Para quem quiser entender
+como se pode escrever
+.
+formalmente
+Logo Insper
+14
+Dilema dos Prisioneiros, T=2
+Qual o equilíbrio perfeito em subjogos?
+Concluímos que no dilema dos prisioneiros repetido de T = 2
+períodos, no único equilíbrio perfeito-em-subjogos os jogadores
+desertam em todos os períodos independente da história.
+A mesma lógica se aplica para qualquer T.
+Efeito fim-de-jogo “se propaga” e incentivos para cooperação não
+são possíveis.
+Logo Insper
+15
+Jogo-estágio com múltiplos equilíbrios
+Logo Insper
+18
+Jogo-estágio com múltiplos equilíbrios
+Logo Insper
+19
+Jogo-estágio com múltiplos equilíbrios
+Logo Insper
+20
+Jogo-estágio com múltiplos equilíbrios
+Logo Insper
+21
+Considerações
+Os equilíbrios de Nash perfeito não se alteram com a repetição
+▪ A soma de recompensas não altera as preferências
+▪ Estamos apenas somando constantes
+Resultados:
+Qualquer jogo repetido finito, em que o jogo-base possua apenas um equilíbrio de Nash, possui um único
+equilíbrio de Nash perfeito em subjogos
+Jogar equilíbrio de Nash em todas as etapas
+Em um jogo repetido finito, em que o jogo-base possua mais de um equilíbrio de Nash, qualquer
+sequência de combinações de estratégias que sejam equilíbrios de Nash pode constituir um equilíbrio de
+Nash perfeito em subjogos.
+Neste exemplo, construímos um equilíbrio perfeito-em-subjogos em que os jogadores “cooperam” no
+primeiro período.
+Logo Insper
+22
+Jogos repetidos:
+Logo Insper
+23
+Próxima Aula
+Jogos infinitamente repetidos
+Warm up
+Logo Insper
+24

@@ -1,0 +1,255 @@
+Micro III
+2026/S1
+Aula 8: Equilíbrio de Nash e aplicações
+Insper.edu.br
+Isabela Furtado
+Objetivos da aula
+Cournout:
+1) Revisitar hipóteses do modelo básico
+2) Revisar solução por EIEED
+3) Cooperação pode ser sustentada- conluio
+4) Ocaso muitas firmas
+Bertrand:
+1) Formalização
+2) Diferenciação de produtos
+Logo Insper
+Quiz 1
+Questão 1: olhar para estratégias fracamente
+dominadas
+Questão 3: olhar para funções melhores respostas
+Logo Insper
+Duopólio de Cournot - Hipóteses
+Um mercado é composto por duas empresas que competem por quantidade
+• Empresa 1 e Empresa 2: duopólio (𝐼 = {1,2})
+• Escolhem quantidade (S = 𝑞 ∈ [0, ∞))
+i 𝑖
+As empresas fabricam produtos homogêneos
+• Os consumidores não percebem diferenças na qualidade dos produtos
+• Os consumidores tomam sua decisão de aquisição com base somente no preço (determinado de acordo
+com a curva de demanda)
+• O preço é o mesmo para ambas empresas, elas definirão a quantidade a produzir
+• 𝑃 𝑞 + 𝑞 = 𝑎 − 𝑏 𝑞 + 𝑞 → 𝐸𝑥: 𝑃 𝑞 + 𝑞 = 100 − 𝑞 − 𝑞
+1 2 1 2 1 2 𝑖 𝑗
+O objetivo de cada empresa é maximizar seu próprio lucro
+• O lucro é calculado pela diferença entre a receita e o custo
+• Payoff: Π = 𝑅𝑇 − 𝐶𝑇 = 𝑃(𝑞 + 𝑞 ). 𝑞 − 𝑐 𝑞 , em que 𝑐 é o custo marginal de cada firma (ex: 𝑐 = 10)
+𝑖 𝑖 𝑖 1 2 𝑖 𝑖 𝑖 𝑖 𝑖
+Logo Insper
+Duopólio de Cournot - Hipóteses
+Mercado competitivo, infinitas firmas idênticas:
+Monopólio, apenas uma firma:
+max Π → 𝑅𝑀 𝑞𝑚 = 𝑐 max Π → 𝑝 𝑞𝑐𝑝 = 𝑐
+Caso 𝑃 𝑞 = 100 − 𝑞, 𝑐 = 10 → 𝑞𝑚 = 45 Caso 𝑃 𝑞 = 100 − 𝑞, 𝑐 𝑖 = 10 → 𝑞𝑐𝑝 = 90
+Logo Insper
+Duopólio de Cournot - Hipóteses
+Em duopólio:
+Π = 𝑃 𝑞 + 𝑞 . 𝑞 − 𝑐 . 𝑞 = (100 − 𝑞 − 𝑞 ) 𝑞 − 10. 𝑞
+i 𝑖 𝑗 𝑖 𝑖 𝑖 𝑖 𝑗 𝑖 𝑖
+𝜕Π 90 − 𝑞
+𝑗
+max Π = = 100 − 2𝑞 − 𝑞 − 10 = 0 → 𝑞 =
+𝑖 𝑗 𝑖
+𝜕𝑞 2
+𝑖
+Logo Insper
+Duopólio de Cournot - EIEED vs. Melhor Resposta
+Logo Insper
+Duopólio de Cournot : Cartel
+As empresas formaram uma coalizão
+• As empresas coordenam suas produções ou seus preços
+• Cartel: empresas competidoras que formam uma coalizão, de forma a
+maximizar seus lucros, comportando-se como uma única empresa
+monopolista
+• Como as funções de custo são iguais, o lucro do cartel será o mesmo
+independentemente de qual empresa produzir a maior quantidade
+o Portanto, a quantidade produzida por ambas será a mesma
+o Vamos verificar essa afirmação
+Logo Insper
+Duopólio de Cournot : Cartel
+Empresa 2
+Pratica cartel Desvia do cartel
+Empresa 1
+Pratica cartel 1.012, 1.012 759, 1.139
+Desvia do cartel 1.139, 759 900,900
+Qual jogo que já vimos que apresenta o mesmo tipo de dilema?
+Logo Insper
+Duopólio de Cournot : N empresas
+Intuição:
+Se muitas empresas entram no mercado com produto
+homogêneo e curva de custo igual, esse mercado irá ser
+similar ao mercado perfeitamente competitivo!
+Logo Insper
+Duopólio de Cournot : N empresas
+Saiba mais
+Logo Insper
+Duopólio de Cournot : N empresas
+Saiba mais
+Logo Insper
+Duopólio de Cournot : N empresas
+Saiba mais
+Logo Insper
+Duopólio de Cournot : N empresas
+Saiba mais
+Logo Insper
+Duopólio de Bertrand
+Quais os resultados previstos pelo modelo de Cournot?
+Em diversos mercados, as firmas competem mais em preço que em
+quantidade ofertada.
+Quais os resultados previstos por um modelo de competição oligopolista em
+preços?
+Vamos introduzir hoje o modelo de Bertrand.
+Logo Insper
+Modelo Cournot x Bertrand
+Quando cada um deles deve ser utilizado?
+Considere dois tipos de indústria
+1. É mais difícil ajustar a quantidade produzida do que o preço
+2. É mais difícil ajustar o preço do que a quantidade produzida
+Exemplos de setor “Cournot”
+▪ Automobilística
+▪ A decisão estratégica está na quantidade
+Exemplos de setor “Bertrand”
+▪ Software
+▪ A decisão estratégica está no preço
+Logo Insper
+Duopólio de Bertrand
+Um mercado é composto por duas empresas
+• Empresa 1 e Empresa 2: duopólio (𝐼 = {1,2})
+• Escolhem preço (S = 𝑝 ∈ [0, ∞))
+i 𝑖
+As empresas fabricam produtos homogêneos
+• Os consumidores não percebem diferenças na qualidade dos produtos
+• Os consumidores tomam sua decisão de aquisição com base somente no preço
+• As empresas definirão o preço a praticar e toda a demanda irá para a mais barata (𝑝 = 𝑎 − 𝑏𝑞)
+• Caso o preço seja o mesmo, ambas empresas dividirão a demanda igualmente
+O objetivo de cada empresa é maximizar seu próprio lucro
+• O lucro é calculado pela diferença entre a receita e o custo
+• Payoff: Π = 𝑅𝑇 − 𝐶𝑇 = 𝑝 .𝑞 − 𝑐 𝑞 ,
+𝑖 𝑖 𝑖 𝑖 𝑖 𝑖
+Logo Insper
+Duopólio de Bertrand
+Logo Insper
+Duopólio de Bertrand
+Logo Insper
+Duopólio de Bertrand
+Logo Insper
+Duopólio de Bertrand
+Logo Insper
+Duopólio de Bertrand
+Logo Insper
+Duopólio de Bertrand
+Logo Insper
+Duopólio de Bertrand
+Logo Insper
+Duopólio de Bertrand
+Paradoxo de Bertrand
+Um duopólio se comporta como se estivesse em concorrência perfeita
+Hipóteses: (i) produtos homogêneos; (ii) decisão simultânea; e (iii) capacidade produtiva irrestrita
+Logo Insper
+Duopólio de Bertrand
+Saiba mais
+Logo Insper
+Duopólio de Bertrand
+Saiba mais
+Logo Insper
+Duopólio de Bertrand
+Saiba mais
+Logo Insper
+Duopólio de Bertrand
+Saiba mais
+Logo Insper
+Aplicação: Duopólio de Bertrand com diferenciação
+Qual seria o equilíbrio de Nash se tivéssemos produtos heterogêneos?
+Demanda da empresa 1 e 2
+Receita da empresa 1 e 2
+Custo da empresa 1 e 2
+Logo Insper
+q
+1
+= 1
+R
+R
+C
+0
+1
+2
+0
+2
+=
+=
+−
+=
+2
+p
+p
+1
+1
+2
+
+
+
+
+q
+p
+q
+q
+2
+1
+1
+2
++ p
+2
+C =1 q
+1 1
+q
+2
+= 1 0 0 − 2  p
+2
++ p
+1
+Aplicação: Duopólio de Bertrand com diferenciação
+102 + pe
+p = 2
+1
+4
+Funções de reação
+Qual é o equilíbrio de Nash?
+Nesse caso, o lucro é zero?
+Logo Insper
+p *1 = 3 4
+102 + pe
+p = 1
+2
+4
+p* = 34
+2
+L *1 = L *2 = 2 . 1 7 8
+Aplicação: Duopólio de Bertrand com diferenciação
+Como ficaria o gráfico da função de reação em Cournot (homogêneo) e em Bertrand (com diferenciação)?
+p ( p )
+1 2
+Estratégias substitutas (estratégicas): função de reação negativamente inclinada
+Estratégias complementares (estratégicas): função de reação positivamente inclinada
+Logo Insper
+p
+2
+p
+p
+1
+2
+( p
+1
+) q
+1
+( q
+2
+)
+q
+2
+q (q )
+2 1
+q
+1
+Próxima aula
+Bertrand com restrição de capacidade
+Estratégias mistas
+Logo Insper

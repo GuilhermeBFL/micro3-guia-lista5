@@ -1,0 +1,283 @@
+Microeconomia III
+Aula 11
+Jogos Dinâmicos: Árvore, Informação e Indução retoroativa
+Insper.edu.br
+Isabela Brandão Furtado
+Objetivos de Aprendizagem
+• O que é um jogo dinâmico?
+• Representação de um jogo na forma extensiva: árvore de decisão
+• Estratégias como planos contingentes
+• Informação perfeita vs. imperfeita
+Logo Insper
+2
+De jogos estáticos a dinâmicos
+Jogos estáticos (já vimos):
+• Jogadores escolhem simultaneamente, uma única vez.
+• Exemplo: Cournot, Dilema dos Prisioneiros, Batalha dos Sexos.
+Jogo na forma normal (ou estratégica) é a mais conveniente para modelar
+um jogo simultâneo com dois jogadores
+Muitas situações econômicas são SEQUENCIAIS :
+• Uma empresa entra no mercado; a incumbente decide como reagir.
+• Um líder propõe uma divisão; o outro aceita ou rejeita.
+• Empresa investe em novo tipo de produtos; concorrente observa e reage.
+• Em geral: jogadores movem em sequência e podem observar (parte) das escolhas anteriores
+.
+Forma estendida é a mais conveniente de modelar um jogo simultâneo com mais de
+dois jogadores ou um jogo sequencial Logo Insper
+3
+Jogo na forma estendida
+Logo Insper
+4
+Árvore de decisão: elementos
+Logo Insper
+5
+Árvore de decisão: elementos
+Nó sucessor: escolha provável no futuro, se alcançado
+Nó predecessor: aquele que torna possível o sucessor
+Nomeclatura dos
+nós
+Nó inicial: aquele que não tem predecessor
+Nó terminal: aquele que não tem sucessor (recompensas)
+Logo Insper
+6
+Árvore de decisão: elementos
+Para que seja preservada a coerência, devemos considerar que:
+(i) Todo nó deve ser precedido por, no máximo, um outro nó
+B
+1
+A A
+1 2
+B
+2
+Exemplo da violação da regra acima
+Logo Insper
+7
+Árvore de decisão: elementos
+Para que seja preservada a coerência, devemos considerar que:
+(ii) Nenhuma trajetória pode ligar um nó a ele mesmo
+B
+1
+A
+1
+C
+1
+Exemplo da violação da regra acima
+Logo Insper
+8
+Como montar uma árvore: passo a passo
+1. Identifique os jogadores e a ordem das decisões.
+2. Desenhe a raiz — atribua ao primeiro jogador a agir.
+3. Liste as ações disponíveis → um ramo para cada ação.
+4. Para cada nó filho: repita (quem age? quais ações?).
+5. Quando não há mais decisões: registre os payoffs (u₁, u₂, …) em cada folha.
+Logo Insper
+10
+Jogo na forma extensiva: exemplo
+(i)
+Lança
+Se (i) e (iii) então R$ 4 MM para IN e R$ 1 MM para LÍ
+Inovadora
+Não lança
+Se (i) e (iv) então R$ 2 MM para IN e LÍ
+(ii)
+(iii)
+Mantém Se (ii) e (iii) então R$1 MM para IN e R$ 4 MM para LÍ
+Líder
+Se (ii) e (iv) então R$ 1 MM para IN e R$ 3 MM para LÍ
+Reduz
+(iv)
+Logo Insper
+11
+Jogo na forma extensiva: exemplo
+Mantém
+(4, 1)
+Líder
+Lança
+Reduz (2, 2)
+Inovadora
+Mantém (1, 4)
+Não lança
+Líder
+(1, 3)
+Reduz
+Logo Insper
+12
+Informação perfeita vs. imperfeita
+INFORMAÇÃO PERFEITA INFORMAÇÃO IMPERFEITA
+Todos os jogadores conhecem toda a história do Algum jogador não conhece toda a história do
+jogo antes de tomar sua decisão jogo antes de tomar sua decisão (ex: jogo
+simultâneo)
+Como indicar se um jogo é de informação perfeita ou imperfeita na árvore de decisão?
+Pelos conjuntos de informação!
+Definição: um conjunto de informação para o jogador i é um conjunto de nós de i entre os
+quais ele NÃO PODE DISTINGUIR quando age.
+Logo Insper
+13
+Conjunto de informação
+Conjuntos de informação: unitários
+B
+B
+1
+A
+B
+2
+B
+O jogador tem certeza do nó que poderá alcançar
+Logo Insper
+14
+Conjunto de informação
+Conjuntos de informação: não unitários
+B
+B
+1
+A
+B
+2
+B
+O jogador não tem certeza do nó que poderá alcançar
+Logo Insper
+15
+Conjunto de informação: regras
+Para que seja preservada a coerência, devemos considerar que:
+(i) Conjuntos de informação não podem conter nós que pertençam a jogadores diferentes
+B
+B
+1
+A
+C
+1
+C
+Exemplo da violação da regra acima
+Logo Insper
+16
+Conjunto de informação: regras
+Para que seja preservada a coerência, devemos considerar que:
+(ii) Conjuntos de informação não podem conter nós em sequência
+A
+2
+I
+A
+1
+B
+1
+II
+Exemplo da violação da regra acima
+Logo Insper
+17
+Conjunto de informação: regras
+Para que seja preservada a coerência, devemos considerar que:
+(iii) Os nós de um conjunto de informação não podem apresentar diferentes conjuntos de ação
+I
+B
+B
+1
+II
+A
+III
+B
+2
+B
+IV
+Exemplo da violação da regra acima
+Logo Insper
+18
+Informação perfeita vs. imperfeita
+INFORMAÇÃO PERFEITA INFORMAÇÃO IMPERFEITA
+Todos os jogadores conhecem toda a história do Algum jogador não conhece toda a história do
+jogo antes de tomar sua decisão jogo antes de tomar sua decisão (ex: jogo
+simultâneo)
+Todos os conjuntos de informação são unitários: Há algum conjunto de informação não unitário:
+Cada jogador sabe exatamente em qual nó está O jogador não distingue em qual nó está.
+quando age.
+Logo Insper
+19
+Aplicação: representando jogos na forma extensiva
+Batalha dos sexos sequencial:
+Imagine que Alex termina o trabalho às 15:00, enquanto Chris termina às 17:00. Isso dá a
+Alex bastante tempo para ir tanto ao jogo de futebol quanto ao teatro e depois ligar para
+Chris às 16:45 e anunciar: “Estou aqui.”
+1) Como representar esse jogo na forma extensiva?
+2) Represente também o jogo de batalha dos sexos simultâneo na forma extensiva
+Lembrando a matrix de payoffs do jogo:
+Chis
+T F
+2,1 0,0
+T
+Alex
+F
+0,0 1,2
+Logo Insper
+20
+Conjuntos de informação
+Info PERFEITA (Chris observa Alex) Info IMPERFEITA (Chris NÃO observa)
+A A
+O F O F
+C C C C
+o f o f o f o f
+2,1 0,0 0,0 1,2 2,1 0,0 0,0 1,2
+Logo Insper
+21
+Jogo na forma extensiva: estratégias
+Estratégia
+Plano de ações para adotar em todos os momentos de decisão
+(1)
+Renova; Não renova o empréstimo
+(i) Mantém se Lança; Reduz se Não lança
+(2)
+(ii) Mantém se Lança; Mantém se Não lança
+(iii) Reduz se Lança; Mantém se Não Lança
+(iv) Reduz se Lança; Reduz se Não lança
+No jogo simultâneo, a estratégia de cada jogador coincide com o conjunto de ações
+No jogo sequencial, a estratégia antecipa as ações de todos os momentos de decisão
+Logo Insper
+22
+Jogo na forma extensiva: estratégias
+Uma estratégia pura para o jogador i é um plano completo de jogo que
+descreve qual ação pura o jogador i escolherá em cada um de seus
+conjuntos de informação.
+Definição
+Uma estratégia pura para o jogador i é uma função 𝑠 : 𝐻 → 𝐴 ​ que
+𝑖 𝑖 𝑖
+atribui uma ação 𝑠 (ℎ ) ∈ 𝐴 (ℎ ) para cada conjunto de informação ℎ ∈
+𝑖 𝑖 𝑖 𝑖 𝑖
+𝐻 .
+𝑖
+Denotamos por S o conjunto de todas as funções de estratégia pura
+i
+s ∈ 𝑆
+i 𝑖
+Logo Insper
+23
+Aplicação: estratégias em jogos na forma extensiva
+Considere o jogo de batalha dos sexos sequencial e simultâneo,
+ambos representados na forma extensiva.
+Indique, para cada jogo:
+• O conjunto de jogadores (𝐼)
+• O conjunto de nós (𝑋 )
+𝑖
+• O conjunto de ações de cada jogador (𝐴 )
+𝑖
+• O conjunto de conjuntos de informação(𝐻 )
+𝑖
+• As estratégias de cada jogador (𝑆 )
+𝑖
+Logo Insper
+24
+Exercício: Estratégias em jogos dinâmicos
+Conjunto de estratégias: Sᵢ = ×_{x ∈ Xᵢ} A(x)
+Exemplo — Battle of the Sexes sequencial:
+• S₁ (Alex) = { O, F }
+• S₂ (Chris) = { oo, of, fo, ff }
+onde 'of' = ir a O se Alex foia O; ira F se Alex foia F.
+Exemplo — Battle of the Sexes simultânea:
+• S₁ (Alex) = { O, F }
+• S₂ (Chris) = { o, f }
+Logo Insper
+25
+Próxima aula
+Indução retroativa, Stakelberg e Quiz 2!
+Logo Insper
+26
+Indução retroativa
+Logo Insper
+32

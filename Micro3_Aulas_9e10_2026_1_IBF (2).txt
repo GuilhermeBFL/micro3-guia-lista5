@@ -1,0 +1,143 @@
+• Identificar que modelo de Bertrand com restrição capacidade não tem
+Equilíbrio de Nash em estratégias puras (aula 9)
+• Reconhecer que todo jogo finito tem solução via equilíbrio de Nash
+(aula 9)
+• Computar equilíbrios em estratégias mistas (aula 9)
+• Formalizar o conceito de estratégias mistas e de NE em mistas (aula
+10)
+Qual seria o equilíbrio de Nash se tivéssemos restrição de capacidade?
+Exemplo numérico:Q(p) = 100 − p · Capacidade máxima: q̄ = 60 · Custo marginal: c = 5
+Paradoxo de Edgeworth
+Não há equilíbrio de Nash quando há restrição de capacidade em Bertrand
+L
+1
+=
+ (
+(
+0
+(
+p
+p
+,
+p
+1
+1
+s
+1
+e
+−
+−
+−
+5
+5
+p
+5
+)
+)
+1
+)
+
+
+
+
+M
+(
+2
+(
+1
+p
+1
+í
+0
+2
+0
+n
+0
+e
+0
+( 1
+−
+−
+p
+0 0
+p
+2
+p
+1
+
+1
+−
+)
+−
+,
+4
+p
+6
+s
+0
+1
+e
+0
+, 6
+)
+p
+,
+0
+1
+s
+)
+e
+,
+=
+s
+p
+e
+p
+1
+2
+p
+
+1
+
+p
+2
+p
+e
+2
+p
+2
+ 4 0
+Sempre existe solução de jogo finito via equilíbrio de Nash.
+[Teorema de Existência de Nash, 1950]
+Todo jogo finito em forma estratégica possui um equilíbrio de
+Nash em estratégias mistas
+Um jogador decide alternar entre suas estratégias
+Estratégias mistas
+aleatoriamente, atribuindo uma probabilidade a cada
+estratégia a se escolhida
+Tentar surpreender
+Evitar ser surpreendido
+Quando não há escolha aleatória, o jogador utiliza estratégias puras
+Objetivo: neutralizar os efeitos da escolha dos outros jogadores
+Com estratégias mistas, analisaremos sempre as recompensas esperadas
+Chis
+T F
+2,1 0,0
+T
+Alex
+F
+0,0 1,2
+Há equilíbrios de Nash em estratégias mistas?
+Considere um jogo clássico de par ou ímpar:
+Existem equilíbrios de Nash, de acordo com o que aprendemos?
+É simplesmente uma distribuição de probabilidade sobre as estratégias
+puras.
+Qualquer distribuição de probabilidade σᵢ(·) sobre um conjunto finito de
+elementos — no nosso caso Sᵢ — deve satisfazer duas condições:
+1. 𝜎ᵢ(𝑠ᵢ) ≥ 0 𝑝𝑎𝑟𝑎 𝑡𝑜𝑑𝑜 𝑠ᵢ ∈ 𝑆ᵢ
+2. Σ 𝜎ᵢ(𝑠ᵢ) = 1
+𝑠ᵢ ∈ 𝑆ᵢ
+Observe que toda estratégia pura é uma estratégia mista com distribuição
+degenerada.
+Focaremos tipicamente em jogos com conjuntos de estratégias finitos, mas algumas aplicações interessantes possuem
+conjuntos infinitos e exigirão o uso de distribuições acumuladas e densidades.

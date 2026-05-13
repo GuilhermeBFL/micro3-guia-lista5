@@ -1,0 +1,193 @@
+Microeconomia III
+Aula 23
+Jogos de informação incompleta e seleção adversa
+Insper.edu.br
+Isabela Brandão Furtado
+Objetivos de aprendizagem
+• Jogos estáticos de informação incompleta
+2
+Retomando aula passada
+▪ Podemos transformar o jogo em informação incompleta, obtendo
+Contrata
+(2, 2)
+Multinacional
+Age resp.
+(0, -1)
+Não contrata
+Fornecedor Multinacional Contrata
+(-1, -2)
+Responsável
+Age irresp.
+(p)
+(-1, 0)
+Não contrata
+Natureza Contrata
+(-1, 2)
+Multinacional
+Irresponsável
+Age resp.
+(1 – p) (0, -1)
+Não contrata
+Fornecedor Multinacional
+Contrata
+(2, -2)
+Age irresp.
+(1, 0)
+Não contrata
+3
+Retomando aula passada
+Multinacional
+Contrata Não contrata
+Fornecedor
+AR, AR 2 –1
+AR, AI 4p – 2 –p
+AI, AR –4p + 2 p – 1
+AI, AI –2 0
+4
+Cournot com informação incompleta
+▪ Empresa 1 faz parte de uma população homogênea de empresas
+▪ Todas empregam a mesma tecnologia e apresentam os mesmos custos
+▪ Esses custos são de conhecimento comum (𝐶 = 2𝑞 )
+1 1
+▪ Empresa 2 pertence a uma população que se divide em dois grupos
+▪ Um grupo de custos baixos (𝐶 𝐵 = 2𝑞 𝐵 ), o outro, de custos altos (𝐶 𝐴 = 4𝑞 𝐴 )
+2 2 2 2
+▪ Há 50% de chance de a Empresa 2 ser uma empresa de baixo custo
+▪ A demanda é dada por 𝑝 𝑄 = 100 − 𝑞 − 𝑞
+1 2
+▪ Qual é o lucro esperado da Empresa 1?
+1 1
+▪ 𝐿 = 100 − 𝑞 − 𝑞 𝐴 𝑞 + 100 − 𝑞 − 𝑞 𝐵 𝑞 − 2𝑞
+1 1 2 1 1 2 1 1
+2 2
+5
+Cournot com informação incompleta
+▪ Qual é o lucro da Empresa 2 para cada tipo?
+▪ 𝐿 𝐴 = 100 − 𝑞 − 𝑞 𝐴 𝑞 𝐴 − 4𝑞 𝐴
+2 1 2 2 2
+▪ 𝐿 𝐵 = 100 − 𝑞 − 𝑞 𝐵 𝑞 𝐵 − 2𝑞 𝐵
+2 1 2 2 2
+▪ Maximizando os três lucros, obteremos o Equilíbrio de Nash Bayesiano
+▪ Qual é a quantidade de equilíbrio?
+99 ∗ 94,5 63 ∗ 97,5 65
+▪ 𝑞 ∗ = = 33, 𝑞 𝐴 = = = 31,5 𝑒 𝑞 𝐵 = = = 32,5
+1 2 2
+3 3 2 3 2
+98 98
+▪ Se a Empresa 2 fosse de baixo custo com certeza, 𝑞 ∗ = = 32,67 𝑒 𝑞 ∗ = = 32,67
+1 2
+3 3
+100 94
+▪ Se a Empresa 2 fosse de alto custo com certeza, 𝑞 ∗ = = 33,33 𝑒 𝑞 ∗ = = 31,33
+1 2
+3 3
+6
+Seleção Adversa
+Jogador 1 possui um pomar cujo rendimento depende da qualidade do solo.
+Apenas o jogador 1 conhece a qualidade da terra (informação privada).
+A qualidade pode ser: Baixa (L), Média (M) , Alta (H)
+Cada tipo ocorre com probabilidade igual: 1/3.
+Valor do pomar para o jogador 1:
+10 𝑠𝑒 𝜃 = 𝐿
+1
+𝑣 (𝜃 )ቐ20 𝑠𝑒 𝜃 = 𝑀
+1 1 1
+30 𝑠𝑒 𝜃 = 𝐻
+1
+A qualidade do terreno define o “tipo” do jogador e determina o valor econômico do pomar.
+Jogador 2 considera comprar o terreno.
+Sua lucratividade também depende da qualidade do solo.
+Ele não conhece a qualidade (informação assimétrica).
+Valor do terreno para o jogador 2:
+14 𝑠𝑒 𝜃 = 𝐿
+1
+𝑣 (𝜃 )ቐ24 𝑠𝑒 𝜃 = 𝑀
+2 1 1
+34 𝑠𝑒 𝜃 = 𝐻
+1
+Para qualquer qualidade, o jogador 2 valoriza o terreno mais do que o jogador 1.
+7
+Estrutura do jogo
+Problema de Informação Assimétrica e Negociação
+Jogador 2 não sabe a qualidade exata do terreno, apenas que: L, M ou H têm prob 1/3
+Estrutura do jogo:
+• Jogador 2 faz uma oferta de preço (take-it-or-leave-it).
+• Jogador 1 decide: Aceitar (A) ou Rejeitar (R).
+Resultado:
+• Aceitação → venda pelo preço proposto.
+• Rejeição → não há transação.
+Estratégias:
+• Jogador 2: escolhe um preço 𝑝 ≥ 0.
+• Jogador 1: decide aceitar ou rejeitar dependendo do preço e do seu tipo (L, M, H),
+formalmente: 𝑠 : [0, ∞) × Θ1​→ {𝐴, 𝑅}
+1
+8
+Estrutura do jogo
+9
+Eficiência e Informação Completa
+Se a qualidade do terreno fosse de conhecimento comum, haveria
+muitos preços nos quais tanto o jogador 1 quanto o jogador 2 ficariam
+satisfeitos em realizar a troca.
+Por exemplo, se a qualidade fosse conhecida como baixa, na barganha de
+um período:
+•O único equilíbrio perfeito em subjogos teria o jogador 2 oferecendo ao
+jogador 1 um preço de 10, e o jogador 1 aceitando.
+•Qualquer preço entre 10 e 14 poderia ser sustentado por algum equilíbrio
+de Nash.
+10
+Informação Incompleta
+Jogador 2 não sabe a qualidade exata e calcula valores esperados:
+1 1 1
+• Valor para Jogador 2: . 14 + . 24 + . 34 = 𝟐𝟒
+3 3 3
+1 1 1
+• Valor para jogador 1: . 10 + . 20 + . 30 = 𝟐𝟎
+3 3 3
+Estratégia natural: Oferecer p = 20
+Jogador 1 conhece a qualidade:
+Aceita apenas se tipo = L ou M (𝑣 𝜃 = 𝐿 = 10, 𝑣 𝜃 = 𝐿 = 20)
+1 1 1 1
+Jogador 2 recebe apenas terrenos de qualidade baixa ou média
+Valor esperado:
+1 1
+⋅ 14 + ⋅ 24 = 19
+2 2
+Lucro Esperado:
+19 − 20 < 0
+Não vale a pena comprar
+11
+Falha de Mercado
+Para qualquer preço 𝑝 ∈ 20 30 :
+• Apenas tipos L ou M aceitam
+• Valor esperado do comprador continua 19
+Para garantir todos aceitem:
+Precisa oferecer p = 30
+Valor esperado = 24 → prejuízo
+Conclusão:
+Nenhuma troca ocorre para preços > 20
+12
+Quando ocorre troca?
+Troca só pode ocorrer se p < 20
+Nesse caso:
+Apenas tipo L aceita
+Melhor preço: p ≤ 14
+Proposição:
+Troca ocorre em equilíbrio Bayesiano apenas com tipo mais baixo (L)
+Qualquer preço:
+∗
+𝑝 ∈ 10 14 sustenta equilíbrio
+13
+Seleção Adversa
+14
+Seleção Adversa
+Apenas terrenos de baixa qualidade são vendidos
+Tipos melhores não aceitam vender
+Resultado:
+Qualidade média do mercado cai
+Trocas eficientes não acontecem
+E se o Jogador 1 pudesse dizer: “Meu terreno é de alta qualidade!”?
+Como a comunicação afetaria o equilíbrio?
+15
+Próxima Aula
+Modelos de sinalização
+16

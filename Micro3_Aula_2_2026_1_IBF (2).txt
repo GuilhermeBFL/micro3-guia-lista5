@@ -1,0 +1,135 @@
+Micro III
+2026/S1
+Aula 2: Jogo em forma estratégica.
+Eliminação por dominância.
+Insper.edu.br
+Isabela Furtado
+Objetivos da aula
+• Reconhecer que a interação estratégica entre agentes
+racionais não necessariamente produz resultados
+socialmente desejáveis
+• Identificar e reconhecer os três principais elementos de um
+jogo: jogadores, estratégias e payoff e escrever esses
+elementos com notação formal
+• Identificar estratégias estritamente dominantes e
+dominadas.
+Logo Insper
+Vamos começar jogando um jogo...
+Jogo dos pontos
+Vocês confiam uns nos outros? (Sim ou
+Não?)
+Todos devem responder.
+Despois, eu vou selecionar aleatoriamente
+dois alunos para parear no jogo. Regras:
+• Se os dois disserem sim os dois recebem
+1 ponto na PI.
+• Se um aluno disser não e o outro sim,
+quem disse não ganha 2 pontos e quem
+disse sim perde 1 ponto.
+• Se os dois disserem não, ninguém ganha
+nem perde pontos.
+(pontos simbólicos na PI! Atividade vale apenas pontos de
+participação de hoje!) Logo Insper
+Jogo dos pontos
+O que aconteceu?
+Como possibilidade de coordenação ou
+liderança afetaria os resultados?
+Logo Insper
+Representando um jogo em forma de matriz
+Logo Insper
+Elementos de um jogo
+Logo Insper
+Jogos em forma estratégica
+Logo Insper
+Estratégias: notação e terminologia
+Logo Insper
+Estratégias
+Em um jogo em forma estratégica (ou normal), a escolha de estratégias
+é estática:
+• Cada jogador escolhe uma estratégia no início, sem conhecimento das escolhas
+de estratégia dos outros jogadores.
+• Em seguida, o jogo termina imediatamente.
+• Muitas situações estratégicas são inerentemente dinâmicas, com jogadores
+tomando decisões em vários momentos no tempo.
+• Portanto, à primeira vista, parece que os jogos em forma estratégica são bastante
+restritivos
+Logo Insper
+Estratégias
+Mas, isto não é verdade:
+• Qualquer situação estratégica (seja dinâmica ou estática) pode
+ser representada na forma estratégica.
+• Esse fato só pode ser plenamente compreendido após estudarmos
+jogos em forma extensiva, mas a ideia-chave por trás disso é a
+distinção estratégias e ações.
+• Por enquanto, vamos deixar isso de lado. Apenas assuma, por
+enquanto, que estamos lidando com jogos estáticos.
+Logo Insper
+Estratégias
+Informalmente, uma estratégia é um plano contingente de ação:
+ela prescreve um comportamento em cada contingência que
+possa surgir ao longo de um jogo.
+• Pense em um jogador de xadrez decidindo, no início do jogo, qual
+movimento fazer para cada possível configuração do tabuleiro que ele
+possa enfrentar.
+• Ele poderia, em princípio, programar sua estratégia em um computador e
+depois permitir que o computador implemente a estratégia por ele.
+• A representação em forma estratégica do xadrez é um jogo de um único
+lance em que os jogadores escolhem tais planos de ação contingentes
+simultaneamente, no início do jogo.
+Logo Insper
+Payoff
+Logo Insper
+Praticando
+Considere o Jogo dos pontos e o jogo a
+seguir, para cada um dos jogos:
+identifique os jogadores, os conjuntos de
+estratégias e funções payoff.
+2
+E C D
+A 1, 0 1,2 0,1
+1
+B 0,3 0,1 2,0
+Logo Insper
+Dominância Estrita
+Logo Insper
+Dominância Estrita
+Logo Insper
+Praticando
+Obtenha as estratégias estritamente
+dominantes e dominadas de cada
+jogador em cada jogo a seguir:
+2
+L R
+U 3,5 0,4
+1
+D 4,1 1,1
+2
+E C D
+A 1, 0 1,2 0,1
+1
+B 0,3 0,1 2,0
+Logo Insper
+Dominância Estrita
+• Nem todo jogo precisa ter estratégias estritamente
+dominadas ou dominantes.
+• Existem jogos onde jogadores têm estratégias estritamente
+dominadas, mas não têm estratégias estritamente
+dominantes.
+• Jogadores racionais não jogam estratégias estritamente
+dominadas
+Logo Insper
+Lições
+Lição 1 : jogadores racionais não jogam estratégias estritamente
+dominadas!
+Lição 2 : a interação estratégica entre agentes racionais não
+necessariamente produz resultados socialmente desejáveis.
+Lição 3 : um jogo na forma estratégica (forma normal) é
+composto por três elementos: jogadores, conjuntos de
+estratégias dos jogadores e funções payoffs
+Logo Insper
+Próxima aula...
+Dominância fraca
+Vamos começar a propor formas de obter as soluções em
+alguns tipos de jogos
+(Eliminação Iterada de estratégias estritamente dominadas)
+Logo Insper

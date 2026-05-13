@@ -1,0 +1,537 @@
+Microeconomia III
+Estratégias mistas: tópicos extras
+Equilíbrios de Nash em jogos com mais de 2 jogadores e em jogos com
+conjuntos de estratégias contínuos
+Insper
+Estratégias mistas - três jogadores
+Considere o seguinte jogo com três jogadores:
+E D E D
+A 1,1,1 0,0,0 A 0,0,0 1,2,1
+B 0,0,0 2,1,1 B 1,1,2 0,0,0
+M N
+E.N. estratégias puras: (A,E,M), (A,D,N), (B,D,M), (B,E,N).
+E em estratégias mistas?
+Insper
+Estratégias mistas - três jogadores
+Suponha que
+• 1 jogue A (B) com probabilidade α (1−α);
+• 2 jogue E (D) com probabilidade β (1−β);
+• 3 jogue M (N) com probabilidade γ (1−γ).
+Vamoscomeçarcalculandoopayoff esperadodecadajogador,
+para cada ação.
+Insper
+Estratégias mistas - três jogadores
+Utilidades esperadas do jogador 1:
+u (A,β,γ)=βγu (A,E,M)+(1−β)γu (A,D,M)
+1 1 1
++β(1−γ)u (A,E,N)+(1−β)(1−γ)u (A,D,N),
+1 1
+=βγ+(1−β)(1−γ);
+u (B,β,γ)=βγu (B,E,M)+(1−β)γu (B,D,M)
+1 1 1
++β(1−γ)u (B,E,N)+(1−β)(1−γ)u (B,D,N),
+1 1
+=2(1−β)γ+β(1−γ).
+Insper
+Estratégias mistas - três jogadores
+Utilidades esperadas do jogador 2:
+u (α,E,γ)=αγu (A,E,M)+(1−α)γu (B,E,M)
+2 2 2
++α(1−γ)u (A,E,N)+(1−α)(1−γ)u (B,E,N),
+2 2
+=αγ+(1−α)(1−γ);
+u (α,D,γ)=αγu (A,D,M)+(1−α)γu (B,D,M)
+2 2 2
++α(1−γ)u (A,D,N)+(1−α)(1−γ)u (B,D,N),
+2 2
+=(1−α)γ+2α(1−γ).
+Insper
+Estratégias mistas - três jogadores
+Utilidades esperadas do jogador 3:
+u (α,β,M)=αβu (A,E,M)+(1−α)βu (B,E,M)
+3 3 3
++α(1−β)u (A,D,M)+(1−α)(1−β)u (B,D,M),
+3 3
+=αβ+(1−α)(1−β);
+u (α,β,N)=αβu (A,E,N)+(1−α)βu (B,E,N)
+3 3 3
++α(1−β)u (A,D,N)+(1−α)(1−β)u (B,D,N),
+3 3
+=2(1−α)β+α(1−β).
+Insper
+Estratégias mistas - três jogadores
+Agora, vamos aplicar o princípio da indiferença:
+u (A,β ∗ ,γ ∗ ) = u (B,β ∗ ,γ ∗ ) ⇒ β ∗ (5γ ∗−2) = 3γ ∗−1;
+1 1
+u (α ∗ ,E,γ ∗ ) = u (α ∗ ,D,γ ∗ ) ⇒ γ ∗ (5α ∗−2) = 3α ∗−1;
+2 2
+u (α ∗ ,β ∗ ,M) = u (α ∗ ,β ∗ ,N) ⇒ α ∗ (5β ∗−2) = 3β ∗−1.
+3 3
+Resolvendo este sistema de três equações e três incógnitas:
+
+√
+
+5+ 5 ≈ 0.72,
+α ∗ = β ∗ = γ ∗ = 1√0
+ 5− 5 ≈ 0.28.
+10
+Insper
+Estratégias mistas - três jogadores
+Existem eq. onde apenas um jogador jogue estratégias puras?
+∗
+Por exemplo, suponha que α = 1. Pelo princípio da
+indiferença,
+2
+u (A,E,γ ∗ ) = u (A,D,γ ∗ ) ⇒ 3γ ∗ = 2 ou γ ∗ = ;
+2 2
+3
+1
+u (A,β ∗ ,M) = u (A,β ∗ ,N) ⇒ 5β ∗−2 = 3β ∗−1 ou β ∗ = .
+3 3
+2
+∗ ∗
+Mas dado esses valores de β e γ , 1 tem incentivos para
+desviar:
+( ) ( )
+1 2 1 5 1 2
+u A, , = < = u B, , .
+1 1
+2 3 2 6 2 3
+Insper
+Estratégias mistas - três jogadores
+∗
+Suponha agora que α = 0. Pelo princípio da indiferença,
+1
+u (B,E,γ ∗ ) = u (B,D,γ ∗ ) ⇒ 2γ ∗ = 1 ou γ ∗ = ;
+2 2
+2
+1
+u (B,β ∗ ,M) = u (B,β ∗ ,N) ⇒ 0 = 3β ∗−1 ou β ∗ = .
+3 3
+3
+∗ ∗
+Dado esses valores de β e γ , 1 não tem incentivos para
+desviar:
+( ) ( )
+1 1 5 1 1 1
+u B, , = > = u A, , .
+1 1
+3 2 6 2 3 2
+Insper
+Estratégias mistas - três jogadores
+∗ ∗ ∗
+Pela mesma argumentação para β = 1, β = 0, γ = 1 e
+∗
+γ = 0, temos também os seguintes equilíbrios:
+⊕ ⊕
+1. (B, 1E 2D, 1M 1N),
+3⊕ 3 2 ⊕2
+2. (1A 1B,D, 1M 2N),
+2 ⊕ 2 3⊕ 3
+3. (1A 1B, 2E 1D,N).
+2 2 3 3
+Existem eq. onde apenas um jogador jogue estratégias mistas?
+Insper
+Competição em preços com restrição de capacidade
+Duas firmas competem simultaneamente via preços.
+Por simplicidade, considere demanda inelástica, normalizada
+para 1, sempre que o preço não exceder o valor de reserva
+(também 1).
+Considere também que restrições de curto prazo podem
+impedir firmas de contemplar toda a demanda.
+
+
+0 se q ≤¯q,
+i
+Função custo das firmas: c (q ) = .
+i i 
++∞ se q >¯q.
+i
+Assuma ainda que¯q ∈ (1/2,1).
+Insper
+Competição em preços com restrição de capacidade
+Suponha que p < p (firma i serve a demanda primeiro).
+i j
+• se p > 1, as duas firmas têm demanda zero;
+i
+• se p ≤ 1, firma i serve¯q.
+i
+Suponha que p < p (firma j serve a demanda primeiro).
+j i
+1. se p > 1, duas firmas têm demanda zero.
+j
+2. se p < p e p ≤ 1, j serve¯q e demandaresidual de i é
+j i j
+max{0,Q(p )−¯q}:
+i
+• sep ≤1<p ,itemdemandazero;
+j i
+• sep <p <1,iservedemanda(1−¯q).
+j i
+Insper
+Competição em preços com restrição de capacidade
+Função payoff da firma i é
+
+    p i ¯q se p i < p j ≤ 1,
+
+
+1p se p = p ≤ 1,
+u (p ,p ) = 2 i i j
+i i j 
+   (1−¯q)p i se p j < p i ≤ 1,
+
+
+0 se p > 1.
+i
+Insper
+Competição em preços com restrição de capacidade
+u(p,p)
+i i j
+1−¯q
+¯qpj
+(1/2)pj
+(1−¯q)pj
+pj 1 p i
+Figura 1: caso ¯qp ≤1−¯q
+j
+Insper
+Competição em preços com restrição de capacidade
+• Se cortar p para capturar demanda¯q, vai ficar com lucro
+i
+ainda mais baixo que¯qp ≤ 1−¯q
+j
+• Logo, melhor capturar demanda residual 1−¯q e cobrar
+p = 1
+i
+Insper
+Competição em preços com restrição de capacidade
+u(p,p)
+i i j
+¯qpj
+1−¯q
+(1/2)pj
+(1−¯q)pj
+pj 1 p i
+Figura 2: caso ¯qp >1−¯q
+j
+Insper
+Competição em preços com restrição de capacidade
+• Capturar demanda residual 1−¯q e cobrar p = 1 e pior
+i
+pois¯qp > 1−¯q
+j
+• Se cortar p tal que p = p −ϵ para capturar demanda¯q,
+i i j
+temos problema de indeterminação
+Insper
+Competição em preços com restrição de capacidade
+A melhor resposta de i a cada p é
+j
+
+ 1 se p ≤ 1−¯q,
+p ∗ (p ) = j ¯q
+i j  ∅ se p > 1−¯q.
+j ¯q
+Não existe equilíbrio de Nash em estratégias puras (façam o
+gráfico de melhores respostas).
+Insper
+Como representar uma estratégia mista da firma i?
+Podemos usar a função distribuição acumulada (fda):
+F (x) = Prob(p ≤ x)
+i i
+Competição em Preços com Restrição de Capacidade
+Considere um equilíbrio simétrico em estratégias mistas.
+Insper
+Podemos usar a função distribuição acumulada (fda):
+F (x) = Prob(p ≤ x)
+i i
+Competição em Preços com Restrição de Capacidade
+Considere um equilíbrio simétrico em estratégias mistas.
+Como representar uma estratégia mista da firma i?
+Insper
+Competição em Preços com Restrição de Capacidade
+Considere um equilíbrio simétrico em estratégias mistas.
+Como representar uma estratégia mista da firma i?
+Podemos usar a função distribuição acumulada (fda):
+F (x) = Prob(p ≤ x)
+i i
+Insper
+O lucro da firma i quando ela escolhe preço p = p¯ é
+i
+(1−¯q)p¯.
+Se a firma desviar unilateralmente e escolher p = 1, o lucro
+i
+seria
+1−¯q > (1−¯q)p¯.
+Portanto p¯ = 1.
+Competição em Preços com Restrição de Capacidade
+Considere um equilíbrio misto simétrico em que o preço de
+cada firma i tem distribuição acumulada F.
+Suponha que o suporte de F seja um intervalo [p,p¯].
+É possível p¯ < 1?
+Insper
+Se a firma desviar unilateralmente e escolher p = 1, o lucro
+i
+seria
+1−¯q > (1−¯q)p¯.
+Portanto p¯ = 1.
+Competição em Preços com Restrição de Capacidade
+Considere um equilíbrio misto simétrico em que o preço de
+cada firma i tem distribuição acumulada F.
+Suponha que o suporte de F seja um intervalo [p,p¯].
+É possível p¯ < 1?
+O lucro da firma i quando ela escolhe preço p = p¯ é
+i
+(1−¯q)p¯.
+Insper
+Portanto p¯ = 1.
+Competição em Preços com Restrição de Capacidade
+Considere um equilíbrio misto simétrico em que o preço de
+cada firma i tem distribuição acumulada F.
+Suponha que o suporte de F seja um intervalo [p,p¯].
+É possível p¯ < 1?
+O lucro da firma i quando ela escolhe preço p = p¯ é
+i
+(1−¯q)p¯.
+Se a firma desviar unilateralmente e escolher p = 1, o lucro
+i
+seria
+1−¯q > (1−¯q)p¯.
+Insper
+Competição em Preços com Restrição de Capacidade
+Considere um equilíbrio misto simétrico em que o preço de
+cada firma i tem distribuição acumulada F.
+Suponha que o suporte de F seja um intervalo [p,p¯].
+É possível p¯ < 1?
+O lucro da firma i quando ela escolhe preço p = p¯ é
+i
+(1−¯q)p¯.
+Se a firma desviar unilateralmente e escolher p = 1, o lucro
+i
+seria
+1−¯q > (1−¯q)p¯.
+Portanto p¯ = 1.
+Insper
+Prob(p < p )¯qp +Prob(p > p )(1−¯q)p = 1−¯q,
+i j i i j i
+isto é,
+( )
+1 1−¯q
+(1−F(p ))¯qp +F(p )(1−¯q)p = 1−¯q ∴ F(p ) = ¯q− .
+i i i i i 2¯q−1 p
+i
+Assim,
+1−¯q
+F(p) = 0 ∴ p = .
+¯q
+Note: Prob(p < p ) = (1−F(p )) porque a variável aleatório
+i j i
+aqui é p
+j
+Competição em Preços com Restrição de Capacidade
+Indiferença implica u (p ,F ∗ ) = u (1,F ∗ ) ∀ p ∈ [p,1]. Portanto,
+i i i i
+Insper
+¯qp +Prob(p > p )(1−¯q)p = 1−¯q,
+i i j i
+isto é,
+( )
+1 1−¯q
+(1−F(p ))¯qp +F(p )(1−¯q)p = 1−¯q ∴ F(p ) = ¯q− .
+i i i i i 2¯q−1 p
+i
+Assim,
+1−¯q
+F(p) = 0 ∴ p = .
+¯q
+Note: Prob(p < p ) = (1−F(p )) porque a variável aleatório
+i j i
+aqui é p
+j
+Competição em Preços com Restrição de Capacidade
+Indiferença implica u (p ,F ∗ ) = u (1,F ∗ ) ∀ p ∈ [p,1]. Portanto,
+i i i i
+Prob(p < p )
+i j
+Insper
++Prob(p > p )(1−¯q)p = 1−¯q,
+i j i
+isto é,
+( )
+1 1−¯q
+(1−F(p ))¯qp +F(p )(1−¯q)p = 1−¯q ∴ F(p ) = ¯q− .
+i i i i i 2¯q−1 p
+i
+Assim,
+1−¯q
+F(p) = 0 ∴ p = .
+¯q
+Note: Prob(p < p ) = (1−F(p )) porque a variável aleatório
+i j i
+aqui é p
+j
+Competição em Preços com Restrição de Capacidade
+Indiferença implica u (p ,F ∗ ) = u (1,F ∗ ) ∀ p ∈ [p,1]. Portanto,
+i i i i
+Prob(p < p )¯qp
+i j i
+Insper
+(1−¯q)p = 1−¯q,
+i
+isto é,
+( )
+1 1−¯q
+(1−F(p ))¯qp +F(p )(1−¯q)p = 1−¯q ∴ F(p ) = ¯q− .
+i i i i i 2¯q−1 p
+i
+Assim,
+1−¯q
+F(p) = 0 ∴ p = .
+¯q
+Note: Prob(p < p ) = (1−F(p )) porque a variável aleatório
+i j i
+aqui é p
+j
+Competição em Preços com Restrição de Capacidade
+Indiferença implica u (p ,F ∗ ) = u (1,F ∗ ) ∀ p ∈ [p,1]. Portanto,
+i i i i
+Prob(p < p )¯qp +Prob(p > p )
+i j i i j
+Insper
+1−¯q,
+isto é,
+( )
+1 1−¯q
+(1−F(p ))¯qp +F(p )(1−¯q)p = 1−¯q ∴ F(p ) = ¯q− .
+i i i i i 2¯q−1 p
+i
+Assim,
+1−¯q
+F(p) = 0 ∴ p = .
+¯q
+Note: Prob(p < p ) = (1−F(p )) porque a variável aleatório
+i j i
+aqui é p
+j
+Competição em Preços com Restrição de Capacidade
+Indiferença implica u (p ,F ∗ ) = u (1,F ∗ ) ∀ p ∈ [p,1]. Portanto,
+i i i i
+Prob(p < p )¯qp +Prob(p > p )(1−¯q)p =
+i j i i j i
+Insper
+isto é,
+( )
+1 1−¯q
+(1−F(p ))¯qp +F(p )(1−¯q)p = 1−¯q ∴ F(p ) = ¯q− .
+i i i i i 2¯q−1 p
+i
+Assim,
+1−¯q
+F(p) = 0 ∴ p = .
+¯q
+Note: Prob(p < p ) = (1−F(p )) porque a variável aleatório
+i j i
+aqui é p
+j
+Competição em Preços com Restrição de Capacidade
+Indiferença implica u (p ,F ∗ ) = u (1,F ∗ ) ∀ p ∈ [p,1]. Portanto,
+i i i i
+Prob(p < p )¯qp +Prob(p > p )(1−¯q)p = 1−¯q,
+i j i i j i
+Insper
+( )
+1 1−¯q
+∴ F(p ) = ¯q− .
+i 2¯q−1 p
+i
+Assim,
+1−¯q
+F(p) = 0 ∴ p = .
+¯q
+Note: Prob(p < p ) = (1−F(p )) porque a variável aleatório
+i j i
+aqui é p
+j
+Competição em Preços com Restrição de Capacidade
+Indiferença implica u (p ,F ∗ ) = u (1,F ∗ ) ∀ p ∈ [p,1]. Portanto,
+i i i i
+Prob(p < p )¯qp +Prob(p > p )(1−¯q)p = 1−¯q,
+i j i i j i
+isto é,
+(1−F(p ))¯qp +F(p )(1−¯q)p = 1−¯q
+i i i i
+Insper
+Assim,
+1−¯q
+F(p) = 0 ∴ p = .
+¯q
+Note: Prob(p < p ) = (1−F(p )) porque a variável aleatório
+i j i
+aqui é p
+j
+Competição em Preços com Restrição de Capacidade
+Indiferença implica u (p ,F ∗ ) = u (1,F ∗ ) ∀ p ∈ [p,1]. Portanto,
+i i i i
+Prob(p < p )¯qp +Prob(p > p )(1−¯q)p = 1−¯q,
+i j i i j i
+isto é,
+( )
+1 1−¯q
+(1−F(p ))¯qp +F(p )(1−¯q)p = 1−¯q ∴ F(p ) = ¯q− .
+i i i i i 2¯q−1 p
+i
+Insper
+Note: Prob(p < p ) = (1−F(p )) porque a variável aleatório
+i j i
+aqui é p
+j
+Competição em Preços com Restrição de Capacidade
+Indiferença implica u (p ,F ∗ ) = u (1,F ∗ ) ∀ p ∈ [p,1]. Portanto,
+i i i i
+Prob(p < p )¯qp +Prob(p > p )(1−¯q)p = 1−¯q,
+i j i i j i
+isto é,
+( )
+1 1−¯q
+(1−F(p ))¯qp +F(p )(1−¯q)p = 1−¯q ∴ F(p ) = ¯q− .
+i i i i i 2¯q−1 p
+i
+Assim,
+1−¯q
+F(p) = 0 ∴ p = .
+¯q
+Insper
+Competição em Preços com Restrição de Capacidade
+Indiferença implica u (p ,F ∗ ) = u (1,F ∗ ) ∀ p ∈ [p,1]. Portanto,
+i i i i
+Prob(p < p )¯qp +Prob(p > p )(1−¯q)p = 1−¯q,
+i j i i j i
+isto é,
+( )
+1 1−¯q
+(1−F(p ))¯qp +F(p )(1−¯q)p = 1−¯q ∴ F(p ) = ¯q− .
+i i i i i 2¯q−1 p
+i
+Assim,
+1−¯q
+F(p) = 0 ∴ p = .
+¯q
+Note: Prob(p < p ) = (1−F(p )) porque a variável aleatório
+i j i
+aqui é p
+j
+Insper
+Considerações finais
+Definimos estratégias mistas e princípio da indiferença em
+jogos de intervalo.
+Aplicamos os conceitos em uma extensão ao modelo de
+Bertrand.
+Demonstramosqueemumjogodecompetiçãoempreçoscom
+restrição de capacidades, o equilíbrio de Nash em estratégias
+mistas é tal que preço estratégico difere do preço de mercado.
+Insper
+Considerações finais
+Leituras complementares:
+• Dutta, cap. 8 e 9;
+• Dixit e Skeath, cap. 7 e 8.
+Insper

@@ -1,0 +1,107 @@
+Insper
+Microeconomia III - 1S 2026
+Profa.: Isabela Brand˜ao Furtado
+Monitor: F´abio Rosa
+Lista 5
+Entrega n˜ao obrigat´oria.
+Para regra do bˆonus de nota, entrega escrita via Blackboard at´e 14/05 `as 23:59, com todos os
+exerc´ıcios resolvidos e nome em todas as p´aginas.
+1. Considere o jogo simultaˆneo abaixo, que sera´ jogado por dois per´ıodos. Encontre os
+Equil´ıbrios Perfeitos em Subjogos em estrat´egias puras sem descontos. Em seguida, en-
+contre o menor desconto que sustenta cada equil´ıbrio encontrado.
+Rafa
+α β γ
+A 10, 10 2, 12 0, 13
+Dani B 12, 2 5, 5 0, 0
+C 13, 0 0, 0 1, 1
+2. Considere o jogo abaixo.
+J
+2
+L C R
+T 6, 6 -1, 7 -2, 8
+J M 7, -1 4, 4 -1, 5
+1
+B 8, -2 5, -1 0, 0
+(a) Qual ´e o equil´ıbrio quando esse jogo ´e repetido trˆes vezes?
+(b) Quais sa˜o os valores de δ que sustentam o perfil (M,C) em um jogo infinitamente
+repetido?
+(c) Quais sa˜o os valores de δ que sustentam o perfil (T,L) em um jogo infinitamente
+repetido?
+3. Considere o dilema do prisoneiro abaixo, infinitamente repetido com δ < 1. Os jogadores
+adotam uma puni¸ca˜o por T per´ıodos para sustentar o perfil (a ,a ), em que toda vez que
+1 2
+houver um desvio do perfil (a ,a ) os jogadores jogam (F,f) por T per´ıodos. Temos que
+1 2
+δ ´e o fator de desconto tal que se δ > δ enta˜o as estrat´egias levam a` implementa¸ca˜o do
+T T
+equil´ıbrio desejado.
+J
+2
+m f
+M 4, 4 -1, 5
+J
+1
+F 5, -1 1, 1
+(a) Sendo T = 1, qual ´e o fator de desconto que sustenta o perfil (M,m) em todo
+per´ıodo?
+(b) Sendo T = 2, qual ´e o fator de desconto que sustenta o perfil (M,m) em todo
+per´ıodo?
+1
+(c) Compare os valores dos itens (a) e (b). Qual a diferen¸ca entre eles e qual a intui¸ca˜o
+por tr´as disso?
+4. Considere uma empresa (jogador 1) que produz um medicamento patenteado que ´e ne-
+cessa´rio para tratar um consumidor (jogador 2). Este medicamento tem seu prec¸o ta-
+belado pelo governo, de modo que seu pre¸co ´e p = 8. O pre¸co ´e fixo, mas a qualidade
+do medicamento depende do processo de fabrica¸ca˜o. O processo de fabricac¸˜ao ”bom”(B)
+custa 5 `a firma e gera um valor de 10 ao consumidor. O processo de fabrica¸ca˜o ”ruim”(R)
+custa 0 a` firma e gera um valor de 5 ao consumidor. O consumidor pode escolher comprar
+ou na˜o comprar ao pre¸co p, e esta decis˜ao deve ser tomada antes que o processo de fa-
+brica¸ca˜o seja revelado. Por´em, ap´os o consumo, a verdadeira qualidade do medicamento
+´e revelada ao consumidor. A escolha do processo de fabricac¸˜ao, e portanto do custo de
+produ¸ca˜o, ´e feita antes que a firma saiba se o consumidor ira´ comprar ou n˜ao.
+(a) Desenhe a ´arvore do jogo e a matriz deste jogo, e encontre todos os Equil´ıbrios de
+Nash.
+(b) Suponha agora que o jogo se repete duas vezes. (O consumidor aprende a qualidade
+do produto em cada per´ıodo somente se consumir.) Suponha que cada jogador
+tenta maximizar a soma de seus payoffs. Encontre todos os equil´ıbrios perfeitos em
+subjogos deste jogo.
+(c) Suponha agora que o jogo se repete infinitas vezes. Suponha que cada jogador tenta
+maximizar a soma descontada de seus payoffs de esta´gio, onde o fator de desconto
+´e δ ∈ (0,1). Qual ´e o intervalo de fatores de desconto para o qual o processo de
+fabrica¸ca˜o bom sera´ utilizado como parte de um EPS?
+(d) Grupos de defesa dos consumidores esta˜o pressionando por um pre¸co menor para o
+medicamento, digamos 5. A firma quer se aproximar do governo e argumentar que
+se o pre¸co regulado for reduzido para 5, isso pode ter consequˆencias graves tanto
+para os consumidores quanto para a firma. Vocˆe consegue construir um argumento
+formal, usando os paraˆmetros fornecidos, para apoiar a firma? E para apoior os
+consumidores?
+5. Duas pessoas va˜o dividir uma pizza. O jogador 1 prop˜oe a divis˜ao (x,1−x) para cada,
+e o jogador 2 decide se aceita a proposta ou na˜o. Encontre e justifique o EPS desse jogo.
+6. Considere uma Prestadora que oferece um contrato de prestac¸˜ao de servic¸os para uma
+Contratante. A empresa Prestadora pode ser de dois tipos: uma empresa Confi´avel, que
+possui um comportamento profissional e honra seus compromissos na data correta, ou
+uma empresa Na˜o-confia´vel, que atrasa a presta¸c˜ao do servi¸co para barganhar melhores
+condi¸co˜es no contrato.
+Apenas a Prestadora conhece seu verdadeiro tipo. A Contratante sabe apenas qual ´e
+a probabilidade, dadas as caracter´ısticas desse tipo de empresa e o local em que ela
+atua, de a Prestadora ser do tipo Confia´vel ou do tipo N˜ao-confia´vel. Digamos que a
+probabilidade de a Prestadora ser do tipo Confia´vel seja p e a probabilidade dela ser do
+tipo Na˜o-confia´vel seja (1−p).
+Seja qual for o tipo da Prestadora, ela possui duas a¸co˜es poss´ıveis: Oferecer ou Na˜o
+oferecer o contrato `a Contratante. Se a Prestadora decidir n˜ao oferecer o contrato, nada
+acontece e nenhum dos dois jogadores perde ou ganha nada. Se a Prestadora oferecer
+2
+o contrato a` Contratante, esta possui duas alternativas: Contratar ou Na˜o contratar a
+Prestadora. Se a Contratante decide na˜o aceitar o contrato, nada acontece e a Prestadora
+gastou 1 para elaborar o contrato, que ´e perdido qualquer que seja o seu tipo. Se, por
+outro lado, a Contratante aceita o contrato, a Prestadora tem um ganho l´ıquido de 1,
+tamb´em independentemente do seu tipo.
+Por´em, a recompensa da Contratante vai variar de acordo com o tipo da Prestadora,
+caso ela decida Contratar: 2, no caso de a Prestadora ser do tipo Confia´vel, e –2, se a
+Prestadora for do tipo N˜ao-confi´avel, uma vez que, o Contratante pagara´ mais caro pelo
+servi¸co ou tera´ algum custo decorrente do conflito durante a prestac¸˜ao do servi¸co. Se
+decidir rejeitar o contrato, a recompensa da Contratante ser´a zero, independentemente
+do tipo da Prestadora.
+Modele essa intera¸ca˜o como uma a´rvore de decisa˜o e encontre o Equil´ıbrio Perfeito Baye-
+siano desse jogo.
+3

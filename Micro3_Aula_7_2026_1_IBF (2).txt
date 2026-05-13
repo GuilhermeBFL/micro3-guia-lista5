@@ -1,0 +1,222 @@
+• Mostar que Equilíbrio de Nash pode ter estratégias fracamente
+dominadas
+• Identificar a relação entre EIEED e Equilíbrio de Nash
+• Introdução oligopólio de Bertrand
+• Uma companhia tem três acionistas
+• Acionista 1 detém 25% das ações
+• Acionista 2 detém 35% das ações
+• Acionista 3 detém 40% das ações
+A companhia recebeu ofertas de duas outras companhias, designadas A e B, para ser
+adquirida. Há uma terceira opção, designada C, que é declinar ambas as ofertas.
+Em assembleia, os acionistas irão votar simultaneamente em uma das três opções. Há
+um total de 100 votos, alocados de acordo com participação acionária. Cada acionista
+deve escolher uma das três opções e usar todos os seus votos a favor desta opção.
+A votação é tal que a opção que obtiver mais votos será implementada.
+As preferências dos acionistas são:
+Acionista 1 (25%) : 𝐴 ≻ 𝐵 ≻ 𝐶
+Acionista 2 (35%): 𝐵 ≻ 𝐶 ≻ 𝐴
+Acionista 3 (40%): 𝐶 ≻ 𝐵 ≻ 𝐴
+O payoff de um acionista é 2 se a sua alternativa preferida for implementada, 1 se a
+segunda preferida for implementada, e 0 se a sua pior alternativa for implementada.
+Por exemplo, se as escolhas forem (𝐴, 𝐵, 𝐶) então 𝐶 será implementada e os payoffs
+serão (0,1,2).
+Se as escolhas forem (𝐵, 𝐶, 𝐵), então 𝐵 será implementada e os payoffs serão (1,2,1)
+Como representar este jogo usando matrizes?
+Jogador 2
+Jogador 1
+Jogador 3
+Como representar este jogo usando matrizes?
+Quais os equilíbrios de Nash? Obtendo as melhores respostas do jogador 1:
+Quais os equilíbrios de Nash? Obtendo as melhores respostas do jogador 2:
+Quais os equilíbrios de Nash? Obtendo as melhores respostas do jogador 3:
+Quais os equilíbrios de Nash? (A,A,A), (B,B,B), (C,C,C), (A, C,C), (B,B,C).
+Em particular votar sinceramente, (A,B,C), não é equilíbrio.
+Vimos que um equilíbrio pode envolver estratégias fracamente dominadas.
+Quando perguntamos a melhor reposta de um jogador para uma dada ação do
+seu oponente, não estamos considerando o “risco” de que o oponente escolha
+outra coisa. Lembre-se a melhor resposta considera a estratégia do oponente
+como dada.
+Considere dominância estrita. Por EIEED entenderemos eliminação iterada de
+estratégias estritamente dominadas
+∗
+Proposição: Seja 𝒔 um equilíbrio de Nash de um jogo em forma estratégica.
+∗
+Então, para cada jogador 𝑖, a sua estratégia 𝑠 sobrevive todas as iterações de
+𝑖
+EIEED.
+Por que?
+Proposição: Em um jogo finito, se há um único perfil de estratégias que
+sobrevive EIEED, então este perfil é um equilíbrio de Nash.
+Quais os resultados previstos pelo modelo de Cournot?
+Em diversos mercados, as firmas competem mais em preço que em quantidade
+ofertada.
+Quais os resultados previstos por um modelo de competição oligopolista em
+preços?
+Vamos introduzir hoje o modelo de Bertrand.
+Quando cada um deles deve ser utilizado?
+Considere dois tipos de indústria
+1. É mais difícil ajustar a quantidade produzida do que o preço
+2. É mais difícil ajustar o preço do que a quantidade produzida
+Exemplos de setor “Cournot”
+▪ Automobilística
+▪ A decisão estratégica está na quantidade
+Exemplos de setor “Bertrand”
+▪ Software
+▪ A decisão estratégica está no preço
+Um mercado é composto por duas empresas
+• Empresa 1 e Empresa 2: duopólio
+▪As empresas fabricam produtos homogêneos
+• Os consumidores não percebem diferenças na qualidade dos produtos
+• Os consumidores tomam sua decisão de aquisição com base somente no preço
+• As empresas definirão o preço a praticar e toda a demanda irá para a mais barata
+• Caso o preço seja o mesmo, ambas empresas dividirão a demanda igualmente
+O objetivo de cada empresa é maximizar seu próprio lucro
+• O lucro de cada empresa é a recompensa de cada empresa
+• O lucro é calculado pela diferença entre a receita e o custo
+▪ Demanda do mercado
+▪ Receita da empresa 1 e 2
+(equivalente para 1 e 2)
+▪ Custo da empresa 1 e 2
+(equivalente para 1 e 2)
+R
+R
+0
+C
+C
+0
+1
+1
+, s
+1
+1
+,
+=
+=
+s
+e
+=
+=
+e
+q
+p
+p
+p
+c
+c
+p
+=
+
+1
+
+1
+2
+
+1
+
+
+2
+1
+A
+q
+q
+q
+q
+
+p
+,
+− b
+, s e
+, s
+2
+s e
+, s e
+p
+2
+e
+
+p
+p
+p
+p
+1
+1
+1
+p
+1
+
+
+=
+=
+p
+p
+p
+p
+2
+2
+2
+2
+Qual seria a função de recompensa nesse caso (função lucro)?
+Qual é o equilíbrio de Nash?
+Paradoxo de Bertrand
+▪ Um duopólio se comporta como se estivesse em concorrência perfeita
+▪ Hipóteses: (i) produtos homogêneos; (ii) decisão simultânea; e (iii) capacidade
+produtiva irrestrita
+L
+1
+=
+ (
+(
+0
+p
+p
+,
+1
+1
+s
+−
+−
+e
+c
+c
+p
+)
+)
+1
+
+
+
+(
+(
+2
+p
+A
+A
+2
+−
+−
+b
+b
+
+
+p
+p
+1
+1
+)
+)
+,
+,
+s e
+s e
+p
+p
+1
+1
+
+=
+p
+p
+2
+2
+p = p = c
+1 2

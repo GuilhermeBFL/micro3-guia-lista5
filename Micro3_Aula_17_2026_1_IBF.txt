@@ -1,0 +1,184 @@
+Microeconomia III
+Aula 17
+SPE em jogos de informação imperfeita
+Insper.edu.br
+Isabela Brandão Furtado
+Objetivos de Aprendizagem
+• Equilíbrio de Nash perfeito em subjogos em jogos de informação imperfeita
+• Jogos de informação imperfeita: Equilíbrio de Nash vs. SPE
+Logo Insper
+2
+Recaptulando: Subjogo
+Qualquer parte de um jogo na forma extensiva que obedece as
+Subjogo
+condições abaixo
+Inicia-se em um único nó de decisão
+Contém todos os nós sucessores ao qual se iniciou
+Contém todos os nós de um conjunto de informação
+Determinaremos os subjogos sempre avaliando do nó terminal ao nó inicial
+Os subjogos que não são o próprio jogo são chamados de subjogos próprios
+Logo Insper
+3
+Recaptulando: Subjogo
+Considere o jogo abaixo na forma estendida
+E
+B
+SJ 3
+F
+C
+SJ 4
+SJ 2
+A
+D
+SJ 1
+Quantos subjogos existem nesse jogo?
+Quantos subjogos próprios existem nesse jogo?
+Logo Insper
+4
+Recaptulando: Equilíbrio Perfeito em Subjogos (SPE)
+Combinação de estratégias que seja simultaneamente (i)
+Equilíbrio de
+Nash perfeito
+equilíbrio de Nash para o jogo na sua totalidade e (ii) equilíbrio
+em subjogos
+de Nash para cada subjogo
+Melhor resposta em todas as situações
+Nem todo equilíbrio de Nash é um equilíbrio perfeito
+Todo equilíbrio perfeito é um equilíbrio de Nash
+Logo Insper
+5
+Recaptulando: De volta ao jogo da Batalha dos Sexos
+Considere o jogo de Batalha dos sexos sequencial que vimos na última aula. Represente esse jogo na
+forma normal.
+a) Faça a matriz de payoffs. Quais são os equilíbrios de Nash?
+b) Obtenha os SPE?
+c) O que há de diferente no resultado desses conceitos de equilíbrios?
+A
+T F
+C C
+t f t f
+2,1 0,0 0,0 1,2
+Logo Insper
+6
+Mais uma vez, o jogo da Batalha dos Sexos
+Considere o jogo de Batalha dos sexos voluntário. Nele, Alex primeiro decide se quer ou não
+participar da tentativa de coordenar um encontro. Se ele aceita participar, Alex e Chris jogam o jogo
+simultâneo.
+𝑥
+A
+0
+1) Escreva a matriz desse jogo na forma normal.
+Y N
+Quais são os NE?
+𝑥
+1 A 2) Obtenha os NE do subjogo que se inicia nono nó
+1,5 ; 1,5
+𝑥 , ou seja, quando Alex ele aceita entrar no jogo
+1
+e Alex e Chris jogam o jogo de coordenação
+T F
+simultâneo.
+𝑥 C C 𝑥
+2 3
+3) Para cada um dos NE do subjogo que se inicia
+em 𝑥 , qual é a melhor resposta de Alex no nó 𝑥
+1 0
+t f t f
+4) Quais são os SPE desse jogo?
+2,1 0,0 0,0 1,2
+Logo Insper
+7
+Movimentos estratégicos
+Movimentos Ações adotadas pelos jogadores que visam alterar a
+estratégicos
+ordem em que os jogadores jogam e/ou as recompensas
+Objetivo é tornar uma ameaça ou promessa crível
+Logo Insper
+8
+Exemplo 2
+Logo Insper
+9
+Exemplo 2
+Logo Insper
+10
+Investimento Estratégico
+Duopólio de Cournot simétrico. Custo marginal de $1 por ton, demanda
+inversa:
+1
+𝑃 = 2 − 𝑞 + 𝑞
+1 2
+3
+Maquinário novo:
+•funciona somente para a firma 1
+•custa $0.7M por ano
+•reduz o custo marginal a $0.5 por ton
+Vale a pena?
+Logo Insper
+11
+Investimento Estratégico
+Duopólio de Cournot simétrico. Custo marginal de $1 por ton, demanda
+inversa:
+1
+𝑃 = 2 − 𝑞 + 𝑞
+1 2
+3
+Maquinário novo:
+• funciona somente para a firma 1
+• custa $0.7M por ano
+• reduz o custo marginal a $0.5 por ton
+Vale a pena?
+Logo Insper
+12
+Investimento Estratégico
+Duopólio de Cournot simétrico. Custo marginal de $1 por ton, demanda
+inversa:
+1
+𝑃 = 2 − 𝑞 + 𝑞
+1 2
+3
+Maquinário novo:
+• funciona somente para a firma 1
+• custa $0.7M por ano
+• reduz o custo marginal a $0.5 por ton
+Vale a pena?
+Vamos responder pensado como Contadores, como Economistas que
+tiveram apenas Micro II e como Economistas que tiveram Micro III.
+Logo Insper
+13
+Investimento Estratégico: Resposta do Contador
+Resposta do contador (ignoram curva de demanda inversa e
+interação estratégica) :
+• Produz 1 ton por ano, economiza $0.5 por ton por ano
+• Economiza $0.5 M por ano em custo variável
+• Custo fixo = $0.7 > $0.5
+• Não vale a pena.
+Logo Insper
+14
+Investimento Estratégico: Resposta de Micro II
+Economistas que só tiveram micro II ignoram interação estratégica...
+Logo Insper
+15
+Investimento Estratégico: Resposta de Micro III
+Economistas que usam teoria dos jogos para responder não ignoram
+nada...
+Logo Insper
+16
+Tente em casa: forma alternativa mais prática!
+Considere:
+𝑎 = 2, 𝑏 = 13 , 𝑐 = 𝑐 = 1
+1 2
+• Se a firma 1 investir, 𝑐 = ½
+1
+Resolva para uma curva de demanda genérica e custos c1
+e c2 genéricos
+𝑃 = 𝑎 − 𝑏(𝑞1 + 𝑞2)
+• Ache as melhores-respostas
+• Calcule o lucro em cada situação: a variação do lucro
+compensa o invesmento de 0.7?
+Logo Insper
+17
+Próxima aula
+APS
+Equilíbrio Perfeito em Subjogo
+Logo Insper
+18

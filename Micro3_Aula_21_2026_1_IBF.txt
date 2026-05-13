@@ -1,0 +1,242 @@
+Microeconomia III
+Aula 21
+Jogos (infinitamente) repetidos- Estratégia Tit for tat e Barganha
+Insper.edu.br
+Isabela Brandão Furtado
+Objetivos de aprendizagem
+• Estratégia tit fot tat
+• Barganha
+Logo Insper
+2
+Retomando aula passada
+Logo Insper
+3
+Retomando aula passada
+𝑢(𝑠𝑒𝑔𝑢𝑖𝑟 𝑐𝑜𝑜𝑝𝑒𝑟𝑎çã𝑜) ≥ 𝑢(𝑑𝑒𝑠𝑣𝑖𝑜)
+2 3 2 3
+2 + 𝛿2 + 𝛿 2 + 𝛿 2 + ⋯ ≥ 3 + 𝛿0 + 𝛿 0 + 𝛿 0
+2
+≥ 3 + 0
+1 + δ
+2 ≥ 3 1 + 𝛿
+2 ≥ 3 + 3δ
+δ ≥ 1/3
+Logo Insper
+4
+Dilema dos prisioneiros: grimm trigger vs tit-for-tat
+• Grim trigger é bastante punitivo: se desvia, punição para sempre
+• Podemos sustentar uma estratégia mais ”amigável”como SPE?
+Logo Insper
+5
+Dilema dos prisioneiros: tit-for-tat
+Logo Insper
+6
+Dilema dos prisioneiros: tit-for-tat
+Vamos confirmar se há incentivos para desviar da cooperação:
+𝑢(seguir cooperação) ≥ 𝑢(desvio)
+2 3 2 3 4
+2 + 𝛿2 + 𝛿 2 + 𝛿 2 + ⋯ ≥ 3 − 1𝛿 + 3𝛿 − 1𝛿 + 3𝛿 +. . .
+2
+2 4 2 4
+≥ (3 + 3𝛿 + 3𝛿 + ⋯) − δ(1 + 𝛿 + 𝛿 …)
+1 − 𝛿
+2 3 𝛿
+≥ −
+1 − 𝛿 1 − 𝛿2 1 − 𝛿2
+2 3 − 𝛿
+≥
+1 − 𝛿 1 − 𝛿 1 + 𝛿
+3 − 𝛿
+2 ≥
+1 + 𝛿
+2 + 2𝛿 ≥ 3 − 𝛿
+1
+𝛿 ≥
+3
+Logo Insper
+7
+Dilema dos prisioneiros: tit-for-tat
+Vamos confirmar se há incentivos para seguir estratégia:
+𝑢(seguir estratégia) ≥ 𝑢(voltar cooperação)
+2 3 4 2 3
+3 − 1𝛿 + 3𝛿 − 1𝛿 + 3𝛿 +. . . ≥ 2 + 𝛿2 + 𝛿 2 + 𝛿 2 + ⋯
+3 − 𝛿 2
+≥
+1 + 𝛿 1 − 𝛿
+1
+𝛿 ≤
+3
+Logo Insper
+8
+Dilema dos prisioneiros: tit-for-tat
+• Para ter incentivos a continuar cooperando no caminho do
+equilíbrio: 𝛿 ≥ 1/3
+• Para ter incentivos a não voltar a cooperar se o oponente
+traiu (ou seja, off equilibrium path): 𝛿 ≤ 1/3
+• Concluímos que tit-for-tat não é EPS sempre que 𝛿 ≠ 1/3
+Logo Insper
+9
+Barganha
+Jogo do Ultimato
+Dois agentes negociam a divisão de um surplus unitário.
+Jogador 1 possui total poder de barganha:
+Ele irá propor uma divisão do surplus 𝑥 , 1 − 𝑥 , 𝑥 ∈ 0,1 , a qual o
+1 1 1
+jogador 2 pode somente (A)ceitar ou (R)ejeitar.
+Se a oferta for aceita, o jogo termina e os termos da oferta são
+implementados.
+Se a oferta for rejeitada, o jogo termina e nenhum jogador recebe qualquer
+fração do surplus.
+Logo Insper
+11
+Jogo do Ultimato
+Logo Insper
+12
+Jogo do Ultimato
+Conjunto de estratégias do jogador 1:
+S = [0,1] onde cada 𝑠 ∈ S representa a oferta (𝑥 , 1 − 𝑥 ).
+1 1 1 1 1
+Conjunto de estratégias do jogador 2:
+𝑆 = {𝑠 ∶ [0,1] → {𝐴, 𝑅}}, onde para cada 𝑥 ∈ [0,1], 𝑠 𝑥 é a decisão
+2 2 1 2 1
+de aceitar ou rejeitar a oferta (𝑥 , 1 − 𝑥 ).
+1 1
+Logo Insper
+13
+Jogo do Ultimato
+Por indução retroativa, o jogador 2 aceita 𝑥 sempre que 𝑥 < 1.
+1 1
+No caso de indiferença, isto é, 𝑥 = 1 , por ora iremos assumir que o
+1
+jogador 2 irá aceitar a oferta.
+∗
+Assim, temos: s (𝑥 ) = A para cada 𝑥 [0,1].
+2 1 1
+∗
+Logo, por indução retroativa, o jogador 1 irá propor: s = 1. Portanto, o
+1
+∗ ∗
+perfil de estratégias (s , s ) é um equilíbrio de Nash consistente com
+1 2
+indução retroativa
+Logo Insper
+14
+Barganha com ofertas alternadas com T=2
+Suponha, agora, que há mais um período de negociação quando o
+jogador 2 rejeita a oferta de 1.
+Especificamente, o jogador 2 fará uma contra-oferta neste segundo
+período, a qual o jogador 1 poderá aceitar ou rejeitar.
+Se houver acordo no segundo período, os payoffs dos jogadores serão,
+no entanto, multiplicados por seus respectivos fatores de desconto 𝛿
+𝑖
+∈ (0,1), 𝑖 = 1,2
+Logo Insper
+15
+Barganha com T=2
+Logo Insper
+16
+Barganha com T=2
+Prosseguindo com a indução retroativa, simplificaremos a árvore de decisão levando
+em conta o comportamento no segundo período.
+Indução retroativa no segundo período implica que jogador 2 oferta 1 𝑠 2 = 1 e
+2
+jogador 1 aceita qualquer oferta.
+Logo Insper
+17
+Barganha com T=2
+Prosseguindo com a indução retroativa, simplificaremos a árvore de decisão levando em
+conta o comportamento no segundo período.
+Indução retroativa no segundo período implica que jogador 2 oferta 1 𝑠 2 = 1 e jogador 1
+2
+aceita qualquer oferta.
+Por indução retroativa, o jogador 1 irá oferecer no primeiro período (1 − 𝛿 , 𝛿 ) e o
+2 2
+jogador 2 irá aceitar qualquer oferta tal que 1 − 𝑥 ≥ 𝛿 .
+1 2
+Logo Insper
+18
+Payoff: 𝑣 = 𝛿 𝑇−4 (𝑥) Payoff: 𝑣 = 𝛿 𝑇−4 1 − 𝑥
+1 2
+Offers: p1 should accept anything that:
+T-3 (even) 𝑣 ≥ 𝛿 𝑇−3 1 − 𝛿 + 𝛿 2
+1
+P2 makes the Accepts: 𝒙 ∗ = 𝜹 − 𝜹 𝟐 + 𝜹 𝟑 𝛿 𝑇−4 𝑥 = 𝛿 𝑇−3 − 𝛿 𝑇−2 + 𝛿 𝑇−1
+offer 𝒙 ∗ = 𝜹 − 𝜹 𝟐 + 𝜹 𝟑
+Receives : 𝑣 = 𝛿 𝑇−4 𝜹 − 𝜹 𝟐 + 𝜹 𝟑 Receives: 𝑣 = 𝛿 𝑇−4 (1 − 𝛿 + 𝛿 2 − 𝛿 3 )
+1 2
+Payoff: 𝑣 = 𝛿 𝑇−3 (𝑥) Payoff: 𝑣 = 𝛿 𝑇−3 1 − 𝑥
+1 2
+Offers: p2 should accept anything that:
+T-2 (odd) 𝑣 ≥ 𝛿 𝑇−2 1 − 𝛿 Accepts: (1 − 𝑥 ∗ ) = 𝛿 − 𝛿 2
+2
+P1 makes the 𝛿 𝑇−3 1 − 𝑥 = 𝛿 𝑇−2 − 𝛿 𝑇−1
+offer 𝒙 ∗ = 𝟏 − 𝜹 + 𝜹 𝟐
+Receives : 𝑣 = 𝛿 𝑇−3 1 − 𝛿 + 𝛿 2 Receives: 𝑣 = 𝛿 𝑇−3 (𝛿 − 𝛿 2 )
+1 2
+Payoff: 𝑣 = 𝛿 𝑇−2 (𝑥) Payoff: 𝑣 = 𝛿 𝑇−2 1 − 𝑥
+1 2
+Offers: p1 should accept anything that:
+T-1 (even)
+𝑇−1
+𝑣 ≥ 𝛿
+1
+P2 makes the
+Accepts: 𝑥 ∗ = 𝛿 𝛿 𝑇−2 𝑥 = 𝛿 𝑇−1
+offer
+∗
+𝑥 = 𝛿
+Receives : 𝑣 = 𝛿 𝑇−2 𝛿 =𝛿 𝑇−1 Receives: 𝑣 = 𝛿 𝑇−2 1 − 𝛿
+1 2
+T (odd) Payoff: 𝑣 = 𝛿 𝑇−1 (𝑥) Payoff: 𝑣 = 𝛿 𝑇−1 1 − 𝑥
+1 2
+P1 makes the Offers: 𝑥 ∗ = 1 Accepts: (1 − 𝑥 ∗ ) = 0
+offer Receives: 𝑣 = 𝛿 𝑇−1 Receives: 𝑣 = 0
+1 2
+Barganha com T finito
+Um jogo de barganha com horizonte finito estende o modelo de Rubinstein para
+T períodos.
+Dois jogadores alternam ofertas sobre como dividir um excedente de 1.
+A cada período, o proponente faz uma oferta 𝑥 ​; se rejeitada, o jogo continua com
+𝑡
+fator de desconto 𝛿
+A indução retroativa implica:
+𝑇
+1+𝛿
+∗
+Parcela de equilíbrio do Jogador 1 no período 1: 𝑥 =
+1
+1+𝛿
+𝑇
+𝛿+𝛿
+∗
+Parcela de equilíbrio do Jogador 2 no período 1 𝑥 = ​.
+1
+1+𝛿
+Proposição: Em qualquer equilíbrio perfeito em subjogos, os jogadores chegam a
+um acordo na primeira rodada.
+Logo Insper
+21
+Barganha com T infinito
+Quando 𝑇 → ∞, a "vantagem artificial do primeiro a mover" desaparece.
+Os payoffs de equilíbrio convergem para:
+1 𝛿
+∗ ∗
+lim 𝑣 = , lim 𝑣 = .
+1 2
+1 + 𝛿 1 + 𝛿
+𝑇→∞ 𝑇→∞
+Para qualquer 0 < 𝛿 < 1, o primeiro a mover mantém uma vantagem devido ao
+desconto.
+Quando os jogadores se tornam muito pacientes (𝛿 → 1):
+1
+lim 𝑣∗ = lim 𝑣 ∗ = .
+1 2
+2
+𝛿→1 𝛿→1
+Intuição:
+• Quanto maior o horizonte, menor a vantagem de timing.
+• Quanto mais pacientes os jogadores, mais eles valorizam igualmente os payoffs
+futuros.
+• O jogo se aproxima de uma divisão justa e simétrica do excedente.
+Logo Insper
+22
