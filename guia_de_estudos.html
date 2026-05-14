@@ -22,23 +22,24 @@
     --vermelho-claro: #fee2e2;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: 'Segoe UI', Arial, sans-serif; color: #1f2937; background: #f3f4f6; line-height: 1.7; }
-  .topo { background: linear-gradient(135deg, #1e3a5f 0%, #1a6bb5 100%); color: white; padding: 2rem 2.5rem; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; color: #1f2937; background: #f3f4f6; line-height: 1.8; }
+  .page-wrap { max-width: 900px; margin: 0 auto; }
+  .topo { background: linear-gradient(135deg, #1e3a5f 0%, #1a6bb5 100%); color: white; padding: 2.5rem 2.5rem; }
   .topo h1 { font-size: 2rem; font-weight: 800; }
-  .topo p { opacity: 0.85; margin-top: 0.4rem; font-size: 1.05rem; }
-  .indice { background: white; margin: 1.5rem 2.5rem; border-radius: 12px; padding: 1.5rem 2rem; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+  .topo p { opacity: 0.85; margin-top: 0.5rem; font-size: 1.05rem; }
+  .indice { background: white; margin: 2rem 1.5rem; border-radius: 12px; padding: 1.8rem 2rem; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
   .indice h2 { color: var(--azul); font-size: 1.1rem; margin-bottom: 1rem; }
   .indice ol { padding-left: 1.4rem; }
-  .indice li { margin: 0.35rem 0; }
+  .indice li { margin: 0.45rem 0; }
   .indice a { color: var(--azul); text-decoration: none; font-weight: 500; }
   .indice a:hover { text-decoration: underline; }
-  .secao { margin: 1.5rem 2.5rem; }
-  .card { background: white; border-radius: 12px; padding: 1.8rem 2rem; margin-bottom: 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
-  h2.titulo-secao { font-size: 1.6rem; color: var(--azul); border-bottom: 3px solid var(--azul); padding-bottom: 0.5rem; margin-bottom: 1.2rem; }
-  h3.subtitulo { font-size: 1.2rem; font-weight: 700; margin: 1.2rem 0 0.7rem; color: var(--cinza); }
-  h4 { font-size: 1rem; font-weight: 700; margin: 1rem 0 0.5rem; }
-  p { margin-bottom: 0.8rem; }
-  .caixa { border-radius: 10px; padding: 1.2rem 1.5rem; margin: 1rem 0; }
+  .secao { margin: 0 1.5rem 2.5rem; }
+  .card { background: white; border-radius: 12px; padding: 2.2rem 2.5rem; margin-bottom: 2rem; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+  h2.titulo-secao { font-size: 1.6rem; color: var(--azul); border-bottom: 3px solid var(--azul); padding-bottom: 0.6rem; margin-bottom: 1.6rem; }
+  h3.subtitulo { font-size: 1.2rem; font-weight: 700; margin: 1.8rem 0 0.9rem; color: var(--cinza); }
+  h4 { font-size: 1rem; font-weight: 700; margin: 1.2rem 0 0.6rem; }
+  p { margin-bottom: 1rem; }
+  .caixa { border-radius: 10px; padding: 1.3rem 1.6rem; margin: 1.2rem 0; }
   .caixa-azul { background: var(--azul-claro); border-left: 4px solid var(--azul); }
   .caixa-verde { background: var(--verde-claro); border-left: 4px solid #16a34a; }
   .caixa-laranja { background: var(--laranja-claro); border-left: 4px solid #ea580c; }
@@ -46,56 +47,59 @@
   .caixa-amarelo { background: var(--amarelo-claro); border-left: 4px solid #d97706; }
   .caixa-vermelho { background: var(--vermelho-claro); border-left: 4px solid #dc2626; }
   .caixa-cinza { background: #f1f5f9; border-left: 4px solid #64748b; }
-  .badge { display: inline-block; padding: 0.2rem 0.7rem; border-radius: 99px; font-size: 0.78rem; font-weight: 700; margin-bottom: 0.7rem; }
+  .badge { display: inline-block; padding: 0.2rem 0.7rem; border-radius: 99px; font-size: 0.78rem; font-weight: 700; margin-bottom: 0.9rem; }
   .badge-azul { background: var(--azul); color: white; }
   .badge-verde { background: #16a34a; color: white; }
   .badge-laranja { background: #ea580c; color: white; }
   .badge-roxo { background: #7c3aed; color: white; }
-  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
-  th { background: var(--azul); color: white; padding: 0.6rem 0.9rem; text-align: center; }
-  td { padding: 0.5rem 0.9rem; text-align: center; border: 1px solid #e5e7eb; }
+  table { width: 100%; border-collapse: collapse; margin: 1.2rem 0; font-size: 0.95rem; }
+  th { background: var(--azul); color: white; padding: 0.7rem 1rem; text-align: center; }
+  td { padding: 0.6rem 1rem; text-align: center; border: 1px solid #e5e7eb; }
   tr:nth-child(even) td { background: #f8fafc; }
   td.dest { background: #fef9c3; font-weight: 700; }
   td.ne { background: #dcfce7; font-weight: 700; border: 2px solid #16a34a; }
   td.desvio { background: #fee2e2; font-weight: 700; }
-  .formula { background: #1e293b; color: #e2e8f0; border-radius: 8px; padding: 1rem 1.5rem; font-family: 'Courier New', monospace; font-size: 0.95rem; margin: 1rem 0; overflow-x: auto; }
+  .formula { background: #1e293b; color: #e2e8f0; border-radius: 10px; padding: 1.4rem 1.8rem; font-family: 'Courier New', monospace; font-size: 0.97rem; line-height: 2; margin: 1.4rem 0; overflow-x: auto; white-space: pre; }
   .formula .destaque { color: #fbbf24; font-weight: bold; }
-  .arvore { font-family: monospace; font-size: 0.9rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.2rem 1.5rem; margin: 1rem 0; line-height: 1.9; white-space: pre; overflow-x: auto; }
-  .exercicio { border: 2px solid #e5e7eb; border-radius: 10px; padding: 1.2rem 1.5rem; margin: 1rem 0; }
+  .formula .eq { color: #86efac; }
+  .formula .step { display: block; padding: 0.1rem 0; }
+  .arvore { font-family: monospace; font-size: 0.9rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 1.4rem 1.8rem; margin: 1.2rem 0; line-height: 2; white-space: pre; overflow-x: auto; }
+  .exercicio { border: 2px solid #e5e7eb; border-radius: 10px; padding: 1.5rem 1.8rem; margin: 1.4rem 0; }
   .exercicio.facil { border-color: #16a34a; }
   .exercicio.medio { border-color: #d97706; }
   .exercicio.dificil { border-color: #dc2626; }
-  .tag-ex { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 0.5rem; }
+  .tag-ex { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 0.7rem; }
   .tag-facil { color: #16a34a; }
   .tag-medio { color: #d97706; }
   .tag-dificil { color: #dc2626; }
-  .gabarito-bloco { background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 1.2rem 1.5rem; margin: 0.8rem 0; }
-  .gabarito-bloco h4 { color: #166534; margin-bottom: 0.6rem; }
-  .cola { background: #1e293b; color: #f1f5f9; border-radius: 12px; padding: 1.8rem 2rem; }
+  .gabarito-bloco { background: #f0fdf4; border: 1.5px solid #86efac; border-radius: 10px; padding: 1.4rem 1.8rem; margin: 1.2rem 0; }
+  .gabarito-bloco h4 { color: #166534; margin-bottom: 0.8rem; }
+  .cola { background: #1e293b; color: #f1f5f9; border-radius: 12px; padding: 2rem 2.2rem; }
   .cola h3 { color: #fbbf24; margin-bottom: 1rem; font-size: 1.2rem; }
-  .cola-item { margin: 0.5rem 0; }
+  .cola-item { margin: 0.6rem 0; }
   .cola code { background: #334155; color: #86efac; padding: 0.15rem 0.4rem; border-radius: 4px; font-family: 'Courier New', monospace; font-size: 0.9rem; }
-  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-  @media (max-width: 700px) { .grid2 { grid-template-columns: 1fr; } .secao, .indice { margin: 1rem; } }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+  @media (max-width: 700px) { .grid2 { grid-template-columns: 1fr; } .secao, .indice { margin: 1rem 0.8rem; } }
   .secao-revisao { background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%); border: 1px solid #bae6fd; }
   .num-secao { display: inline-block; background: var(--azul); color: white; width: 2rem; height: 2rem; border-radius: 50%; text-align: center; line-height: 2rem; font-weight: 800; margin-right: 0.5rem; font-size: 0.9rem; }
-  hr.sep { border: none; border-top: 2px solid #e5e7eb; margin: 1.5rem 0; }
+  hr.sep { border: none; border-top: 2px solid #e5e7eb; margin: 2rem 0; }
   .seta { color: var(--azul); font-weight: bold; }
-  ul, ol { padding-left: 1.5rem; margin-bottom: 0.8rem; }
-  li { margin-bottom: 0.3rem; }
+  ul, ol { padding-left: 1.5rem; margin-bottom: 1rem; }
+  li { margin-bottom: 0.4rem; }
   .eq-destaque { font-size: 1.1rem; font-weight: 700; color: var(--azul); }
   .passo { counter-increment: passo; }
   .passo::before { content: "Passo " counter(passo) ": "; font-weight: 700; color: #1a6bb5; }
   ol.passos { list-style: none; padding: 0; counter-reset: passo; }
-  ol.passos li { padding: 0.5rem 0 0.5rem 0; border-bottom: 1px dashed #e5e7eb; }
-  .aviso { background: #fffbeb; border: 1.5px solid #fcd34d; border-radius: 8px; padding: 0.8rem 1.2rem; margin: 0.8rem 0; font-size: 0.93rem; }
-  .lista5-resp { background: white; border-radius: 12px; padding: 1.8rem 2rem; margin-bottom: 2rem; box-shadow: 0 2px 12px rgba(0,0,0,.1); border-top: 4px solid var(--azul); }
-  .lista5-resp h3 { color: var(--azul); font-size: 1.25rem; border-bottom: 1px solid #e5e7eb; padding-bottom: 0.5rem; margin-bottom: 1rem; }
-  .passo-lista { background: #f8fafc; border-radius: 8px; padding: 0.8rem 1.2rem; margin: 0.6rem 0; border-left: 3px solid var(--azul); }
-  .passo-lista strong { display: block; color: #1a6bb5; margin-bottom: 0.2rem; }
+  ol.passos li { padding: 0.6rem 0 0.6rem 0; border-bottom: 1px dashed #e5e7eb; }
+  .aviso { background: #fffbeb; border: 1.5px solid #fcd34d; border-radius: 8px; padding: 1rem 1.4rem; margin: 1.2rem 0; font-size: 0.93rem; }
+  .lista5-resp { background: white; border-radius: 12px; padding: 2rem 2.2rem; margin-bottom: 2.5rem; box-shadow: 0 2px 12px rgba(0,0,0,.1); border-top: 4px solid var(--azul); }
+  .lista5-resp h3 { color: var(--azul); font-size: 1.25rem; border-bottom: 1px solid #e5e7eb; padding-bottom: 0.6rem; margin-bottom: 1.4rem; }
+  .passo-lista { background: #f8fafc; border-radius: 8px; padding: 1rem 1.4rem; margin: 1rem 0; border-left: 3px solid var(--azul); }
+  .passo-lista strong { display: block; color: #1a6bb5; margin-bottom: 0.4rem; }
 </style>
 </head>
 <body>
+<div class="page-wrap">
 
 <div class="topo">
   <h1>Guia de Estudos — Microeconomia III</h1>
@@ -189,7 +193,7 @@ payoff(cooperar P1) + payoff(EN bom P2) ≥ payoff(melhor desvio P1) + payoff(EN
 <p>Considere o jogo simultâneo abaixo, repetido por 2 períodos (sem desconto).</p>
 <table>
   <tr><th></th><th>E</th><th>F</th></tr>
-  <tr><td><strong>A</strong></td><td class="ne">3, 3</td><td>0, 4</td></tr>
+  <tr><td><strong>A</strong></td><td>3, 3</td><td>0, 4</td></tr>
   <tr><td><strong>B</strong></td><td>4, 0</td><td class="ne">1, 1</td></tr>
 </table>
 <p><strong>(a)</strong> Quais são os EN do jogo-base?<br>
@@ -421,16 +425,28 @@ EPS: J1 propõe (1−δ₂, δ₂). J2 aceita.
 <hr class="sep">
 <div class="badge badge-laranja">Aprofundamento</div>
 <h3 class="subtitulo">Barganha com T finito e T infinito</h3>
-<p>Com T períodos alternando ofertas e mesmo δ para ambos:</p>
+<p>Com T períodos alternando ofertas e mesmo δ para ambos — use sempre indução retroativa:</p>
 <div class="formula">
-T finito — J1 começa:
-  x₁* = (1 + δᵀ) / (1 + δ)    (parcela de J1 no período 1)
+<span class="destaque">Regra geral (indução retroativa, J1 propõe primeiro):</span>
 
-T → ∞:
-  x₁* → 1/(1+δ),   x₂* → δ/(1+δ)
+  T=1  J1 propõe → J1 fica com 1          (J2 aceita qualquer ≥ 0)
 
-Quando δ → 1 (jogadores pacientes):
-  x₁* → 1/2,  x₂* → 1/2  (divisão justa!)
+  T=2  J2 propõe no período 2 → J2 ficaria com 1
+        J1 aceita se receber ≥ δ·1 = δ
+        Então J1 propõe no período 1: dar δ a J2, J2 aceita
+        → J1 = 1 − δ
+
+  T=3  J2 propõe no período 2 (com T=2 pela frente para J1)
+        J2 fica com 1−(1−δ) = δ no período 2
+        J1 aceita no período 3 se receber ≥ δ·δ = δ²
+        J1 propõe no período 1: dar δ·δ a J2 → dar δ² a J2
+        → J1 = 1 − δ²  → J1 = 1 − δ + δ²   <span class="eq">[verificar: 1−0.6+0.36 = 0.76]</span>
+
+<span class="destaque">T → ∞ (jogo de Rubinstein):</span>
+  x₁* = 1/(1+δ)     (J1, que propõe primeiro)
+  x₂* = δ/(1+δ)     (J2)
+
+  Quando δ → 1:   x₁* → 1/2,  x₂* → 1/2  (divisão igualitária)
 </div>
 
 <div class="caixa caixa-roxo">
@@ -1050,34 +1066,118 @@ Contratar é preferível se:  4p' − 2 > 0  →  p' > 1/2
 
 <div class="gabarito-bloco">
 <h4>Tópico 1 — Exercício Fácil</h4>
-<p><strong>(a)</strong> NA tabela: BR de J1: se J2 joga E → B (4&gt;3); se J2 joga F → B (1&gt;0). <strong>B domina A.</strong><br>
-BR de J2: se J1 joga A → E (3&gt;0); se J1 joga B → F (1&gt;0). Mas B domina para J1, então J2 joga F dado J1 joga B.<br>
-<strong>Dois EN: (A,E) com (3,3) e (B,F) com (1,1).</strong></p>
-<p><strong>(b)</strong> Como há dois EN, a repetição abre espaço para cooperação. Mas mesmo sem cooperação, qualquer sequência de EN é EPS.</p>
-<p><strong>(c)</strong> Sim! (A,E) pode ser sustentado no período 1. Estratégia: período 1 = (A,E); período 2 = (A,E) se cooperou, (B,F) se desviou. Verificação para J1: seguir = 3+3=6; desviar (jogando B) = 4+1=5. 6 &gt; 5 ✓. Simétrico para J2.</p>
+<p><strong>(a)</strong> BR de J1: se J2 joga E → max(3,4)=4 → B; se J2 joga F → max(0,1)=1 → B. <strong>B domina estritamente A.</strong><br>
+BR de J2: se J1 joga A → max(3,4)=4 → F; se J1 joga B → max(0,1)=1 → F. <strong>F domina estritamente E.</strong><br>
+<strong>Único EN: (B,F) com payoffs (1,1).</strong> (A,E) NÃO é EN — J1 sempre quer desviar de A para B.)</p>
+<p><strong>(b)</strong> O jogo-base tem apenas 1 EN. Pelo teorema dos jogos repetidos finitos: o único EPS é jogar (B,F) em ambos os períodos. O efeito fim-de-jogo impede cooperação.</p>
+<p><strong>(c)</strong> <strong>Não.</strong> Como há apenas 1 EN, não existe mecanismo carrot-and-stick. No período 2 (último), sempre se joga (B,F) independente do período 1 — a promessa de recompensa futura é vazia. Portanto, (A,E) não pode ser sustentado no período 1 em nenhum EPS.</p>
 </div>
 
 <div class="gabarito-bloco">
 <h4>Tópico 1 — Exercícios Difíceis</h4>
-<p><strong>Exercício 1(a):</strong> BR de J1: B domina (8≥6, 5≥−1, 1≥−2). BR de J2: dada J1 joga B: max(0,−1,1)=1 → R. <strong>EN: (B,R) com (1,1) e (M,C) com (5,5).</strong></p>
-<p><strong>Exercício 1(b):</strong> Sim. Estratégia carrot-and-stick: (T,L) no período 1; (M,C) se cooperou, (B,R) se desviou. Verificação J1: seguir = 8+5=13; desviar (B,dado L) = 8+1=9 → erro, recalcular: (8 no período 1 = desviar para B, mas J2 joga L: payoff 8) + (1 no período 2, punição via (B,R)) = 9 &lt; 13 ✓. J2: seguir = 8+5=13; desviar (R, dado T joga T) = 10+1=11 &lt; 13 ✓.</p>
-<p><strong>Exercício 1(c):</strong> Condição J1: 8+δ·5 ≥ 8+δ·1 → 5δ ≥ 5δ → sempre? Não. Recalcule: desviar (B, dado L) = 8+δ·1; seguir (T,L) = 8+δ·5 → mesmos payoffs no período 1 (8=8)... Espera: desvio de J1 dado J2 joga L é B com payoff 8. Mas J1 também ganha 8 jogando T dado L (payoff = 8). Verificar: T,L dá J1=8; desviar para B dado L: J1=8 também! Então J1 é indiferente em período 1. Precisa verificar J2: seguir T=8, desviar para R dado T: J2 ganha 10. Então J2 quer desviar! Para T=2: 8+δ·5 vs 10+δ·1 → 5δ−δ &gt; 10−8 → 4δ &gt; 2 → δ &gt; 1/2.</p>
+<p><strong>Exercício 1(a) — ENs do jogo-base:</strong></p>
+<p>Matriz: T=(8,8; 2,9; 0,10), M=(9,2; 5,5; 0,0), B=(10,0; 0,0; 1,1)</p>
+<p>BR de J1: dado L→B(10); dado C→M(5); dado R→B(1). | BR de J2: dado T→R(10); dado M→C(5); dado B→R(1).<br>
+Cruzamento das BRs: (B,R): J1-BR dado R é B ✓; J2-BR dado B é R ✓. (M,C): J1-BR dado C é M ✓; J2-BR dado M é C ✓.<br>
+<strong>Dois EN: (M,C) com (5,5) e (B,R) com (1,1).</strong></p>
+<p><strong>Exercício 1(b) — Cooperação em (T,L):</strong><br>
+Sim. Estratégia carrot-and-stick: P1=(T,L); P2=(M,C) se cooperou, (B,R) se desviou.<br>
+Verificação J1: seguir = 8(P1) + 5(P2) = 13; desviar (B dado L) = <strong>10</strong>(P1) + 1(punição) = 11. 13 &gt; 11 ✓<br>
+Verificação J2: seguir = 8(P1) + 5(P2) = 13; desviar (R dado T) = <strong>10</strong>(P1) + 1(punição) = 11. 13 &gt; 11 ✓</p>
+<p><strong>Exercício 1(c) — δ mínimo para T=2:</strong><br>
+Condição J1: 8 + δ·5 ≥ 10 + δ·1 → 4δ ≥ 2 → <strong>δ ≥ 1/2</strong><br>
+(Por simetria, a condição de J2 é idêntica: 8+δ·5 ≥ 10+δ·1 → δ ≥ 1/2.)</p>
+<p><strong>Exercício 2(a-c) — T=3 períodos:</strong><br>
+Com T=3, pode-se usar (M,C) em P2 e P3 como cenoura (vs (B,R) como punição). Condição J1 em P1:<br>
+seguir = 8+δ·5+δ²·5; desviar = 10+δ·1+δ²·1 → 8+5δ+5δ² ≥ 10+δ+δ² → 4δ+4δ² ≥ 2 → 2δ(1+δ) ≥ 1.<br>
+Solução: δ² + δ − 1/2 = 0 → δ = (−1+√3)/2 ≈ <strong>0,366</strong>. Menor que δ=1/2 de T=2 → punição mais longa facilita cooperação ✓</p>
 </div>
 
 <div class="gabarito-bloco">
-<h4>Tópico 2 — Exercício Fácil (Dilema dos Prisioneiros)</h4>
+<h4>Tópico 2 — Exercício Fácil (Dilema dos Prisioneiros clássico)</h4>
+<p>EN do jogo-base: (Trair, Trair) com payoffs (0, 0).</p>
 <div class="formula">
-Cooperar: payoff = 3/(1−δ)
-Desviar: 5 + δ·0/(1−δ) = 5
-Condição: 3/(1−δ) ≥ 5 → 3 ≥ 5−5δ → δ ≥ 2/5 = 0,4
+U(cooperar)  = 3 / (1−δ)
+
+U(desviar)   = 5 + δ·0/(1−δ)  =  5    [após desvio, EN forever = (0,0)]
+
+Condição:
+  3/(1−δ)  ≥  5
+  3        ≥  5 − 5δ
+  5δ       ≥  2
+  <span class="destaque">δ  ≥  2/5  =  0,4</span>
 </div>
+</div>
+
+<div class="gabarito-bloco">
+<h4>Tópico 2 — Exercício Difícil 1 (Dilema da Lista 5 — matriz Q3)</h4>
+<p>Matriz: (M,m)=4, (F,m)=5, (M,f)=−1, (F,f)=1. EN do jogo-base: (F,f) com payoffs <strong>(1,1)</strong> — atenção, não é (0,0)!</p>
+<p><strong>(a) Grim Trigger (T→∞):</strong></p>
+<div class="formula">
+U(cooperar M)  = 4 / (1−δ)
+
+U(desviar F)   = 5  +  δ·1/(1−δ)   [NE payoff = 1, não 0]
+
+Condição:
+  4/(1−δ)  ≥  5 + δ/(1−δ)
+  (4−δ)/(1−δ)  ≥  5
+  4−δ  ≥  5 − 5δ
+  4δ  ≥  1
+  <span class="destaque">δ  ≥  1/4</span>
+</div>
+<p><strong>(b) Punição T=1 período:</strong></p>
+<div class="formula">
+U(desviar T=1) = 5 + δ·1 + δ²·4/(1−δ)
+
+Condição: 4/(1−δ) ≥ 5 + δ + 4δ²/(1−δ)
+
+Multiplicando por (1−δ):
+  4  ≥  5(1−δ) + δ(1−δ) + 4δ²
+  4  ≥  5 − 5δ + δ − δ² + 4δ²
+  4  ≥  5 − 4δ + 3δ²
+  3δ² − 4δ + 1  ≤  0
+  (3δ−1)(δ−1)  ≤  0
+  <span class="destaque">δ  ≥  1/3  ≈  0,333</span>
+</div>
+<p><strong>(c) Ordem dos δ mínimos:</strong> Grim Trigger (1/4 = 0,25) &lt; T=2 (≈0,264) &lt; T=1 (1/3 ≈ 0,333).<br>
+Punição mais longa → ameaça mais severa → jogadores menos pacientes já são dissuadidos → δ mínimo menor.</p>
 </div>
 
 <div class="gabarito-bloco">
 <h4>Tópico 3 — Exercício Fácil (Ultimato)</h4>
 <p><strong>(a)</strong> J2 aceita qualquer x ≤ 1 (aceita se 1−x ≥ 0).<br>
 <strong>(b)</strong> J1 propõe x=1 (fica com tudo).<br>
-<strong>(c)</strong> (0.5, 0.5) poderia ser sustentada como EN se J2 ameaçasse rejeitar qualquer oferta &lt; 0.5 — mas essa ameaça não é crível (na hora H, J2 prefere 0.3 a 0). O EPS único é x=1.</p>
+<strong>(c)</strong> (0.5, 0.5) poderia ser EN se J2 ameaçasse rejeitar qualquer oferta &lt; 0.5 — mas essa ameaça não é crível (na hora H, J2 prefere 0.3 a 0). O EPS único é x=1.</p>
+</div>
+
+<div class="gabarito-bloco">
+<h4>Tópico 3 — Exercícios Difíceis (Barganha com períodos alternados)</h4>
+<p><strong>Exercício 1 — 2 períodos, δ=0,8:</strong></p>
+<div class="formula">
+P2 (J2 propõe): J2 ficaria com 1; J1 aceita qualquer ≥ 0.
+
+P1 (J1 propõe): J2 aceita se receber ≥ δ·1 = 0,8
+  → J1 oferece 0,8 a J2; J1 fica com  1 − 0,8 = 0,2
+
+<span class="destaque">EPS: J1 propõe (0,2 ; 0,8). J2 aceita. Acordo no período 1.</span>
+Intuição: J2 tem poder de fazer contra-oferta, então consegue mais.
+</div>
+<p><strong>Exercício 2 — T=3 períodos, δ=0,6:</strong></p>
+<div class="formula">
+P3 (J1 propõe novamente): J1 fica com 1.
+
+P2 (J2 propõe): J1 aceita se ≥ δ·1 = 0,6
+  → J2 oferece 0,6 a J1; J2 fica com  1 − 0,6 = 0,4
+
+P1 (J1 propõe): J2 aceita se ≥ δ·0,4 = 0,24
+  → J1 oferece 0,24 a J2; J1 fica com  1 − 0,24 = 0,76
+
+<span class="destaque">EPS: J1 propõe (0,76 ; 0,24). J2 aceita. Acordo no período 1.</span>
+
+Verificação pela fórmula T=3:
+  x₁ = 1 − δ + δ²  =  1 − 0,6 + 0,36  =  0,76  ✓
+</div>
+<p>Comparação: T=1 → J1=1,0; T=2 → J1=0,2; T=3 → J1=0,76. Propor tem vantagem: T ímpar favorece J1 (propõe), T par favorece J2.</p>
 </div>
 
 <div class="gabarito-bloco">
@@ -1151,5 +1251,6 @@ Condição: 3/(1−δ) ≥ 5 → 3 ≥ 5−5δ → δ ≥ 2/5 = 0,4
   Guia gerado para Micro III — Lista 5 | Insper 2026/S1 | Prof. Isabela Brandão Furtado
 </div>
 
+</div><!-- end .page-wrap -->
 </body>
 </html>
